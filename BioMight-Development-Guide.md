@@ -11,7 +11,7 @@ BioMight’s Java classes mimics biological component.  They run in the Web Cont
 
 The EJB component runs under the JEE Application server and contains the core programming logic that creates the biological components and stores the information in the database.  This model allows one to distribute work between the Web Container and the EJB Container.  
  
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/webClientEJBAssociation.png
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/webClientEJBAssociation.png)
 
 ## **BioMight Process Model**
 Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The BioMightWeb project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.
@@ -38,7 +38,7 @@ In the screen capture below, we see some examples of BioMight’s client Java cl
 
 As there are a pair of AdductorMagnus Muscles in the human body, we create a collection and make the call to the EJB (Enterprise Java Bean) from the collection class.
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
 
 ### The Create Method
 The create() method calls upon the getComponents() method in the BioMightBean (the base EJB) to get its information from the database.   Every Java class (in the web client) uses to get its X3D data to draw the object.   

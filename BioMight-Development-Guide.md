@@ -16,7 +16,7 @@ BioMight is a Web JEE (Java Enterprise Edition) application that is currently se
 BioMight’s Java classes mimics biological component.  They run in the Web Container (Client Code) that runs on the Application server.   These Java class get data from the user via the web page, package it up, and then send it to the EJB component for processing.  
 The EJB component runs under the JEE Application server and contains the core programming logic that creates the biological components and stores the information in the database.  This model allows one to distribute work between the Web Container and the EJB Container.   
 
-![](https://github.com/SurferJim/BioMight/tree/master/docs/images/DeployMod.png)
+![](https://github.com/SurferJim/BioMight/docs/images/DeployMod.png)
 
 BioMight Process Model
 Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The BioMightWeb project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.

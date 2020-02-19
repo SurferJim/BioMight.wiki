@@ -1,4 +1,4 @@
-# # BioMight Development Guide
+# BioMight Development Guide
 Version 1.2
 Copyright 2020 James Nason, BioMight Inc 
 
@@ -9,9 +9,9 @@ BioMight is a Web JEE (Java Enterprise Edition) application that is currently se
 
 BioMight’s Java classes mimics biological component.  They run in the Web Container (Client Code) that runs on the Application server.   These Java class get data from the user via the web page, package it up, and then send it to the EJB component for processing.  
 
-The EJB component runs under the JEE Application server and contains the core programming logic that creates the biological components and stores the information in the database.  This model allows one to distribute work between the Web Container and the EJB Container.   
-
-
+The EJB component runs under the JEE Application server and contains the core programming logic that creates the biological components and stores the information in the database.  This model allows one to distribute work between the Web Container and the EJB Container.  
+ 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/webClientEJBAssociation.png
 
 ## **BioMight Process Model**
 Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The BioMightWeb project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.
@@ -36,12 +36,11 @@ All classes also have a generate() method.   This calls upon the associated gene
 ## **BioMight Web Details**
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as BrachialArtery.java.  
 
-
-
 As there are a pair of AdductorMagnus Muscles in the human body, we create a collection and make the call to the EJB (Enterprise Java Bean) from the collection class.
 
-### The Create Method
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png
 
+### The Create Method
 The create() method calls upon the getComponents() method in the BioMightBean (the base EJB) to get its information from the database.   Every Java class (in the web client) uses to get its X3D data to draw the object.   
 Notice the getComponents() method has a parameter Constants. AdductorMagnuMuscleRef.   This is used as the primary key to retrieve the data from the database.  Ensure that this constant is properly set in the Constants.java file, or your data will not be returned from the database.
 

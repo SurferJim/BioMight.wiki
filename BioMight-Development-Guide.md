@@ -24,6 +24,7 @@ The BioMightUtility project has methods that are used by the Web and EJB project
 BioMight organizes its components into parent-child relationship.  In the Body view, the Body.java class sits at the top, with head, neck, chest, stomach as child objects.   The Head.java class has child objects named eyes, ears, nose, etc.  
 In this hierarchy there are also pairs.  For instance, most humans have a pair of arms and legs, and a multitude of thoracic vertebrae.  When there is one instance of an object, that object does all the needed work, for example, retrieving and writing the data for the object to/from the database.  Where there is a pair, or a collection of objects, the collection class gets the data and then calls upon the Java object to be created using that data.     
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/classParenrChild.png)
 
 There are just over five-thousand Java client-based classes in the BioMightWeb library.  Fortunately, they all work the same.   Each has a set of methods; constructors(), create(), generate(), getX3D() and an execute() methods/functions.
 All Java classes in the Web Client library contain a call to the getComponents() method that is contained in the BioMightBean EJB.  This method gets the data from the database that it uses to construct itself and its X3D representation. 
@@ -33,6 +34,7 @@ All classes also have a generate() method.   This calls upon the associated gene
 
 ## **BioMight Web Details**
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as BrachialArtery.java.  
+
 
 
 As there are a pair of AdductorMagnus Muscles in the human body, we create a collection and make the call to the EJB (Enterprise Java Bean) from the collection class.
@@ -45,6 +47,8 @@ Notice the getComponents() method has a parameter Constants. AdductorMagnuMuscle
 We see that the Java class then uses a loop to process the data that has been returned from the database, and constructs AdductorMagnusMuscle objects to represent them.
 
 An instance of AdductorMagnusMuscle will be created to represent the muscles in the right and left leg.  These are represented in the database as AdductorMagnusMuscle:01 and AdductorMagnusMuscle:02 records.
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/class1.png)
 
 Next we highlight the portion of the create() class that runs through the records that were retrieved from the database.   The records are in the form of BioMightTransform objects.  These objects model the Transform object defined in the X3D specification.   A transform object defines a basic X3D object and when put into an X3D viewer will render a 3D image.
 For this example, more than one row will come back from the database.  As you can see from the Java code it builds a collection of AdductorMagnusMuscle (an ArrayList).   Please note the initProperty() method is called to set up an object that allows it to be seen in the JSP (web interface) and access it (it holds database keys for lookup). 

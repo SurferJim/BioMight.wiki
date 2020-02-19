@@ -1,29 +1,25 @@
-BioMight Development Guide
+# # BioMight Development Guide
 Version 1.2
+Copyright 2020 James Nason, BioMight Inc 
 
-
-
-
-
-
-
-
-
-Spring 2020
-Introduction
+## **Introduction**
 BioMight is a Web JEE (Java Enterprise Edition) application that is currently set up to run on the TomEE application server.  It uses MySQL as its database and uses a JDBC connection as the data conduit.  Below is a typical, but simplified, deployment model that could be used for any Web application.  TomEE provides the Application Server and a lightweight JEE Application server under one program.
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
 
 BioMight’s Java classes mimics biological component.  They run in the Web Container (Client Code) that runs on the Application server.   These Java class get data from the user via the web page, package it up, and then send it to the EJB component for processing.  
 The EJB component runs under the JEE Application server and contains the core programming logic that creates the biological components and stores the information in the database.  This model allows one to distribute work between the Web Container and the EJB Container.   
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
 
-BioMight Process Model
+
+## **BioMight Process Model**
 Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The BioMightWeb project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.
+
 The BioMightEJBClient contains the glue that allows the client code to talk with the code on the JEE Application Server.   It contains declarations for each method that exists in the corresponding EJBs.  It is a way to present a listing of what’s available.
+
 The BioMightUtility project has methods that are used by the Web and EJB projects such as drawing graphics, and defining common data objects that are used to pass information between the two application layers. Lastly, the BioMightEJB project which contains the code to create the objects by getting their database info.
 
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DevSlides.png)
 
 BioMight organizes its components into parent-child relationship.  In the Body view, the Body.java class sits at the top, with head, neck, chest, stomach as child objects.   The Head.java class has child objects named eyes, ears, nose, etc.  
 In this hierarchy there are also pairs.  For instance, most humans have a pair of arms and legs, and a multitude of thoracic vertebrae.  When there is one instance of an object, that object does all the needed work, for example, retrieving and writing the data for the object to/from the database.  Where there is a pair, or a collection of objects, the collection class gets the data and then calls upon the Java object to be created using that data.     
@@ -31,16 +27,21 @@ In this hierarchy there are also pairs.  For instance, most humans have a pair o
 
 There are just over five-thousand Java client-based classes in the BioMightWeb library.  Fortunately, they all work the same.   Each has a set of methods; constructors(), create(), generate(), getX3D() and an execute() methods/functions.
 All Java classes in the Web Client library contain a call to the getComponents() method that is contained in the BioMightBean EJB.  This method gets the data from the database that it uses to construct itself and its X3D representation. 
+
 All classes also have a generate() method.   This calls upon the associated generateXXXX() method that resides in one of the Java objects (Server Code) that run in the EJB container such as the BioMightVascularBean, BioMightSkeletalBean, or the BioMightMuscularBean.   
-BioMight Web Details
+
+
+## **BioMight Web Details**
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as BrachialArtery.java.  
 
 
 As there are a pair of AdductorMagnus Muscles in the human body, we create a collection and make the call to the EJB (Enterprise Java Bean) from the collection class.
 
-The Create Method
+### The Create Method
+
 The create() method calls upon the getComponents() method in the BioMightBean (the base EJB) to get its information from the database.   Every Java class (in the web client) uses to get its X3D data to draw the object.   
 Notice the getComponents() method has a parameter Constants. AdductorMagnuMuscleRef.   This is used as the primary key to retrieve the data from the database.  Ensure that this constant is properly set in the Constants.java file, or your data will not be returned from the database.
+
 We see that the Java class then uses a loop to process the data that has been returned from the database, and constructs AdductorMagnusMuscle objects to represent them.
 
 An instance of AdductorMagnusMuscle will be created to represent the muscles in the right and left leg.  These are represented in the database as AdductorMagnusMuscle:01 and AdductorMagnusMuscle:02 records.
@@ -50,7 +51,7 @@ For this example, more than one row will come back from the database.  As you ca
  
 
 
-AdductorMagnus Object Creation
+### AdductorMagnus Object Creation
 Whereas, the AdductorMagnusMuscles class creates a bunch of AdductorMagnus Muscle objects.  The AdductorMagnusMuscle class builds the actual muscle by calling upon the MuscleTissue class.
 
 We see the create() method for this class below.  It calls upon the MuscleTissue() class, passing in parameter for the current Muscle, AdductorMagnus. 
@@ -60,22 +61,22 @@ The generate() method calls upon the corresponding generateMagnusMuscle() method
 The AdductorMagnus muscles attach to the pelvis and attach to the associated femur in either the left or right leg.  Please note the BioMightBean points to the appropriate EJB,  BioMightMuscularBeanRemote.   Arteries and Veins generate methods will call upon the BioMightVascularBeanRemote.  
 
 
-The EJB Methods
+## The EJB Methods
 In the BioMightMuscularBean EJB, we see the generateAdductorMagnus() method that the AdductorMagnus.java client class calls to build the actual muscle.  The EJB method first performs validations and if the objects are null, it sets up default values.  The startPos (start position) that is defined in the Client Java class and here in the EJB, should have the same value.
 
 Below, we see how the component gets generated by the various Java classes.
 
-Declare Instruction Set
+### Declare Instruction Set
 In the EJB, we set up a starting point and then supply a set of instructions to create the biological component.  Looking up Adductor Magnus muscles via Google web search we see that there are a pair of AdductorMagnus muscles, one for each leg.   When the Client class calls getComponents(), the database will find two references for the AdductorMagnus muscles.
 In the database their key (comp_id) will appear as AdductorMagnus:01 and AdductorMagnus:02 and we look for those specific references here to create it.  We will provide instructions for creating each one by looking at the parent ID.
 
 The code below handles the second AdductorMagnus muscle. There are commands for move, scale, and rotate. 
 
-Get X3D
+### Get X3D
 Every Java class also has a getX3D() method.   In this example, the X3D is created by getting the X3D from the individual AdductorMagnus muscles.   The getX3D() method will ultimately work in a few ways.   Based on the constant passed in, it may get the Transform XML data directly and return it, or it will drill down deeper into the biological models to get the X3D from the objects that comprise it.   
 
 
-Example2
+## Example2
 Below we see the constructors and create() method for the Liver.  There is only one liver in the body, so this method gets its data from via the database directly.   There is not a collection class for the Liver.   As in most all cases, the method calls the getComponents() method in the BioMightBean to get the data to construct the Liver object.  This brings back a list of Transform  objects.
 
 

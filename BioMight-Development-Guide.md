@@ -16,6 +16,8 @@ The EJB component runs under the JEE Application server and contains the core pr
 ## **BioMight Process Model**
 Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The BioMightWeb project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/ProjectGlance.png)
+
 The BioMightEJBClient contains the glue that allows the client code to talk with the code on the JEE Application Server.   It contains declarations for each method that exists in the corresponding EJBs.  It is a way to present a listing of what’s available.
 
 The BioMightUtility project has methods that are used by the Web and EJB projects such as drawing graphics, and defining common data objects that are used to pass information between the two application layers. Lastly, the BioMightEJB project which contains the code to create the objects by getting their database info.

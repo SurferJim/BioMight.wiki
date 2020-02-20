@@ -55,7 +55,7 @@ An instance of AdductorMagnusMuscle will be created to represent the muscles in 
 Next we highlight the portion of the create() class that runs through the records that were retrieved from the database.   The records are in the form of BioMightTransform objects.  These objects model the Transform object defined in the X3D specification.   A transform object defines a basic X3D object and when put into an X3D viewer will render a 3D image.
 For this example, more than one row will come back from the database.  As you can see from the Java code it builds a collection of AdductorMagnusMuscle (an ArrayList).   Please note the initProperty() method is called to set up an object that allows it to be seen in the JSP (web interface) and access it (it holds database keys for lookup). 
  
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusCreateDBRecords.png)
 
 ### AdductorMagnus Object Creation
 Whereas, the AdductorMagnusMuscles class creates a bunch of AdductorMagnus Muscle objects.  The AdductorMagnusMuscle class builds the actual muscle by calling upon the MuscleTissue class.

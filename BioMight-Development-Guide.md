@@ -14,7 +14,7 @@ The EJB component runs under the JEE Application server and contains the core pr
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/webClientEJBAssociation.png)
 
 ## BioMight Process Model
-Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The **BioMightWeb** project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.  This provides the capability to send your defined values for the various component properies.
+Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The **BioMightWeb** project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.  This provides the capability to set the values for the component properties providing a way for the BioMight engine to generate uniqueness.
 
 The **BioMightEJBClient** contains the glue that allows the client code to talk with the code on the JEE Application Server.   It contains declarations for each method that exists in the corresponding EJBs.  It is a way to present a listing of what’s available.  
 
@@ -22,7 +22,7 @@ The **BioMightUtility** project has methods that are used by the Web and EJB pro
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DevSlides.png)
 
-**BioMight** organizes its components into parent-child hierarchial relationship.  For instance, in the _Body_ view, the **Body** Java class sits at the top, with **Head, Neck, Chest,** and **Stomach** as child objects.   The **Head** Java class has child objects such as **Eyes, Ears, Nose, Eyebrow, Hair,** etc.
+**BioMight** organizes its components into parent-child hierarchial relationship.  For instance, in the _Body_ view, the **Body** Java class sits at the top, with **Head, Neck, Chest,** and **Stomach** as child objects, as the **Head** Java class has child objects such as **Eyes, Ears, Nose, Eyebrow, Hair,** etc.
   
 In this hierarchy there are also pairs.  For instance, most humans have a pair of arms and legs, and a multitude of thoracic vertebrae.  When there is one instance of an object, that object does all the needed work, for example, retrieving and writing the data for the object to/from the database.  Where there is a pair, or a collection of objects, the collection class gets the data and then calls upon the Java object to be created using that data.     
 
@@ -30,28 +30,27 @@ In this hierarchy there are also pairs.  For instance, most humans have a pair o
 
 There are just over five-thousand Java client-based classes in the **BioMightWeb** library.  Fortunately, they all work the same.   Each has a set of methods; _constructors(), create(), generate(), getX3D()_ and an _execute()_ methods/functions.
 
-All Java classes in the Web Client library contain a call to the _getComponents()_ method that is contained in the **BioMightBean** EJB.  This method gets the data from the database that it uses to construct itself and its X3D representation. 
+All Java classes in the Web Client library contain a call to the _getComponents()_ method that is contained in the **BioMightBean** EJB.  This method gets the data from the database that it uses to construct itself, based on its peroperties, as well as data for its X3D representation. 
 
-All classes also have a _generate()_ method.   This calls upon the associated _generateXXXX()_ method that resides in one of the Java objects (Server Code) that run in the EJB container such as the **BioMightVascularBean**, **BioMightSkeletalBean**, or the **BioMightMuscularBean**.   
+All Web Client classes also have a _generate()_ method.   This calls upon the associated _generateXXXX()_ method that resides in one of the EJB Java objects (Server Code) that run in the EJB container such as the **BioMightVascularBean**, **BioMightSkeletalBean**, or the **BioMightMuscularBean**.   
 
 
 ## BioMight Web Snapshot
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
 
-
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
 
 ## **Creating Muscles**
-Let's jump in and take a look at how BioMight assembles the Adductor Magnus muscles, and the underlying muscle tissues.    
-As there are a pair of **AdductorMagnus** muscles in the human body, we create a collection Class and make the call to the EJB (Enterprise Java Bean) from the collection Class, **AdductorMagnusMuscles** .
+Let's jump in and take a look at how BioMight assembles the Adductor Magnus muscles, and the underlying muscle tissues.  As there are a pair of **AdductorMagnus** muscles in the human body, one in each leg, we create a collection Class and make the call to the EJB (Enterprise Java Bean) from the collection Class, **AdductorMagnusMuscles** .
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusClass.png)
 
 ### The Create Method
-The _create()_ method calls upon the _getComponents()_ method in the **BioMightBean **(the base EJB) to get its information from the database.   Every Java class (in the web client) uses to get its X3D data to draw the object.   
-Notice the _getComponents()_ method has a parameter Constants. **AdductorMagnuMuscleRef**.   This is used as the primary key to retrieve the data from the database.  Ensure that this constant is properly set in the **Constants.java** file, or your data will not be returned from the database.
+The _create()_ method calls upon the _getComponents()_ method in the **BioMightBean **(the base EJB) to get its associated information from the database.   Every Java class (in the web client) uses to get its X3D data to draw the object.   
 
-We see that the Java class then uses a loop to process the data that has been returned from the database, and constructs **AdductorMagnusMuscle** objects to represent them.
+Notice the _getComponents()_ method has a parameter **Constants.AdductorMagnuMuscleRef**.   This is used as the primary key to retrieve the data from the database.  Ensure that this constant is properly set (and spelled) in the **Constants.java** file, or your data will not be returned from the database.
+
+We see that the Java class then uses a loop to process the data that has been returned from the database, and constructs the **AdductorMagnusMuscle** objects to represent the set.
 
 An instance of **AdductorMagnusMuscle** will be created to represent the muscles in the right and left leg.  These are represented in the database as _AdductorMagnusMuscle:01_ and _AdductorMagnusMuscle:02_ records.
 

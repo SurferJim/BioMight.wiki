@@ -28,5 +28,7 @@ The user will be able to rotate, move, and zoom in/zoom out of the model.    The
 
 BioMight will offer with release 1.0, the ability to move in and out of each anatomical component.  The interior features of organs and glands will be visible and accessible as shown in the screen capture below.  As in competitive products, the basic model should also switchable between genders, with the female model having a lighter bone structure, and child-bearing features.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/OrganFlyThrough.png)
+
 ### Fly-Throughs
 BioMight release 1.0 also comes with several pre-programmed template animations that are staged across the Digestive, Respiratory, Vascular, Immune and other biosystems.  These templates may be adapted to create custom animations in minutes, or just viewed in classroom 

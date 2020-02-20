@@ -36,9 +36,11 @@ All classes also have a generate() method.   This calls upon the associated gene
 ## **BioMight Web Details**
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as BrachialArtery.java.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+
 As there are a pair of AdductorMagnus Muscles in the human body, we create a collection and make the call to the EJB (Enterprise Java Bean) from the collection class.
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusClass.png)
 
 ### The Create Method
 The create() method calls upon the getComponents() method in the BioMightBean (the base EJB) to get its information from the database.   Every Java class (in the web client) uses to get its X3D data to draw the object.   

@@ -3,11 +3,11 @@ Version 1.2
 Copyright 2020 James Nason, BioMight Inc 
 
 ## **Introduction**
-BioMight is a Web JEE (Java Enterprise Edition) application that is currently set up to run on the TomEE application server.  It uses MySQL as its database and uses a JDBC connection as the data conduit.  Below is a typical, but simplified, deployment model that could be used for any Web application.  TomEE provides the Application Server and a lightweight JEE Application server under one program.
+**BioMight** is a Web JEE (Java Enterprise Edition) application that is currently set up to run on the **TomEE** application server.  It uses **MySQL** as its database and uses a **JDBC** connection as the data conduit.  Below is a typical, but simplified, deployment model that could be used for any Web application.  TomEE provides the Application Server and a lightweight JEE Application server under one program.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
 
-BioMight’s Java classes mimics biological component.  They run in the Web Container (Client Code) that runs on the Application server.   These Java class get data from the user via the web page, package it up, and then send it to the EJB component for processing.  
+BioMight’s Java classes mimic biological components.  They run in the Web Container (Client Code) that runs on the Application server.   These Java class gather data/input from the user via the web page, package it up, and then send it to the EJB component for processing.  
 
 The EJB component runs under the JEE Application server and contains the core programming logic that creates the biological components and stores the information in the database.  This model allows one to distribute work between the Web Container and the EJB Container.  
  
@@ -18,20 +18,20 @@ Below, we show the Java projects, or libraries that comprise the application.  T
 
 The** BioMightEJBClient** contains the glue that allows the client code to talk with the code on the JEE Application Server.   It contains declarations for each method that exists in the corresponding EJBs.  It is a way to present a listing of what’s available.  
 
-The BioMightUtility project has methods that are used by the Web and EJB projects such as drawing graphics, and defining common data objects that are used to pass information between the two application layers. As one is aware, these objects are all _Serializable _as they have to be transmitted across the network.  Lastly, the **BioMightEJB **project which contains the code to create the objects by generating and persisting the database info.
+The **BioMightUtility** project has methods that are used by the Web and EJB projects such as drawing graphics, and defining common data objects that are used to pass information between the two application layers. As one is aware, these objects are _Serializable_ as they are transmitted across the network.  Lastly, the **BioMightEJB** project which contains the code to create the 3D objects by generating and persisting the datapoints to the database.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DevSlides.png)
 
-BioMight organizes its components into parent-child relationship.  For instance, in the Body view, the Body.java class sits at the top, with head, neck, chest, stomach as child objects.   The Head.java class has child objects named eyes, ears, nose, etc.
+BioMight organizes its components into parent-child hierarchial relationship.  For instance, in the Body view, the Body.java class sits at the top, with Head, Neck, Chest, and Stomach as child objects.   The Head.java class has child objects such as eyes, ears, nose, eyebrow, hair, etc.
   
 In this hierarchy there are also pairs.  For instance, most humans have a pair of arms and legs, and a multitude of thoracic vertebrae.  When there is one instance of an object, that object does all the needed work, for example, retrieving and writing the data for the object to/from the database.  Where there is a pair, or a collection of objects, the collection class gets the data and then calls upon the Java object to be created using that data.     
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/classParenrChild.png)
 
-There are just over five-thousand Java client-based classes in the BioMightWeb library.  Fortunately, they all work the same.   Each has a set of methods; constructors(), create(), generate(), getX3D() and an execute() methods/functions.
-All Java classes in the Web Client library contain a call to the getComponents() method that is contained in the BioMightBean EJB.  This method gets the data from the database that it uses to construct itself and its X3D representation. 
+There are just over five-thousand Java client-based classes in the BioMightWeb library.  Fortunately, they all work the same.   Each has a set of methods; _constructors(), create(), generate(), getX3D()_ and an _execute()_ methods/functions.
+All Java classes in the Web Client library contain a call to the _getComponents()_ method that is contained in the **BioMightBean** EJB.  This method gets the data from the database that it uses to construct itself and its X3D representation. 
 
-All classes also have a generate() method.   This calls upon the associated generateXXXX() method that resides in one of the Java objects (Server Code) that run in the EJB container such as the BioMightVascularBean, BioMightSkeletalBean, or the BioMightMuscularBean.   
+All classes also have a _generate()_ method.   This calls upon the associated _generateXXXX()_ method that resides in one of the Java objects (Server Code) that run in the EJB container such as the **BioMightVascularBean**, **BioMightSkeletalBean**, or the **BioMightMuscularBean**.   
 
 
 ## **BioMight Web Details**
@@ -82,6 +82,8 @@ Below, we see how the component gets generated by the various Java classes.
 ### Declare Instruction Set
 In the EJB, we set up a starting point and then supply a set of instructions to create the biological component.  Looking up Adductor Magnus muscles via Google web search we see that there are a pair of AdductorMagnus muscles, one for each leg.   When the Client class calls getComponents(), the database will find two references for the AdductorMagnus muscles.
 In the database their key _(comp_id)_ will appear as AdductorMagnus:01 and AdductorMagnus:02 and we look for those specific references here to create it.  We will provide instructions for creating each one by looking at the parent ID.
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioMightMuscularBean.png)
 
 The code below handles the second AdductorMagnus muscle. There are commands for move, scale, and rotate. 
 

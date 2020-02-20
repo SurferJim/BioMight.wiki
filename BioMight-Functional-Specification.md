@@ -6,7 +6,7 @@
 
 
 # Introduction
-**BioMight** is an internet-based biological animation engine that allows subscribers to build detailed, interactive 3D models of the human body.  The animations are customizable and storable, allowing one to build models that reflect the attributes of particular individuals.  BioMight provides all the components you need to build a biological world, and then provides the tools to travel through and explore it.
+**BioMight** is an internet-based biological animation engine that allows users to build detailed, interactive 3D models of the human body.  The animations are customizable and storable, allowing one to build models that reflect the attributes of particular individuals.  BioMight provides all the components you need to build a biological world, and then provides the tools to travel through and explore it.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/CellImage.png)
 

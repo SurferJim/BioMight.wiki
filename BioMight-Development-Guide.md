@@ -22,7 +22,7 @@ The **BioMightUtility** project has methods that are used by the Web and EJB pro
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DevSlides.png)
 
-BioMight organizes its components into parent-child hierarchial relationship.  For instance, in the Body view, the Body.java class sits at the top, with Head, Neck, Chest, and Stomach as child objects.   The Head.java class has child objects such as eyes, ears, nose, eyebrow, hair, etc.
+**BioMight** organizes its components into parent-child hierarchial relationship.  For instance, in the _Body_ view, the **Body** Java class sits at the top, with **Head, Neck, Chest,** and **Stomach** as child objects.   The **Head** Java class has child objects such as **Eyes, Ears, Nose, Eyebrow, Hair,** etc.
   
 In this hierarchy there are also pairs.  For instance, most humans have a pair of arms and legs, and a multitude of thoracic vertebrae.  When there is one instance of an object, that object does all the needed work, for example, retrieving and writing the data for the object to/from the database.  Where there is a pair, or a collection of objects, the collection class gets the data and then calls upon the Java object to be created using that data.     
 

@@ -36,13 +36,13 @@ All classes also have a _generate()_ method.   This calls upon the associated _g
 
 
 ## BioMight Web Snapshot
-In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as _BrachialArtery, DeepBrachailArtery,_ and _AnteriorUlnarRecurrentArtery_ .  
+In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
 
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
 
 ## **Creating Muscles**
-Let's jump in and take a look at how BioMight assembles the AdductorMagnus muscles, and the underlying muscle tissues.    
+Let's jump in and take a look at how BioMight assembles the Adductor Magnus muscles, and the underlying muscle tissues.    
 As there are a pair of **AdductorMagnus** muscles in the human body, we create a collection Class and make the call to the EJB (Enterprise Java Bean) from the collection Class, **AdductorMagnusMuscles** .
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusClass.png)
@@ -63,29 +63,29 @@ For this example, more than one row will come back from the database.  As you ca
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusCreateDBRecords.png)
 
 ### AdductorMagnus Object Creation
-Whereas, the **AdductorMagnusMuscles **class creates a bunch of AdductorMagnus Muscle objects.  The **AdductorMagnusMuscle **class builds the actual muscle by calling upon the MuscleTissue class.
+Whereas, the **AdductorMagnusMuscles** class creates a bunch of AdductorMagnus Muscle objects.  The **AdductorMagnusMuscle** class builds the actual muscle by calling upon the MuscleTissue class.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/class2.png)
 
-We see the _create() _method for this class below.  It calls upon the MuscleTissue() class, passing in parameter for the current Muscle, AdductorMagnus. 
+We see the _create() _method for this class below.  It calls upon the **MuscleTissue** object's constructor, passing in the parameter for the current Muscle, AdductorMagnus. 
 
-Note: Before we get the data from the muscle tissue data from the database, the generate() method can be called to create the data for the MuscleTissue, based on the parameters the user passes in through the web interface.  (For now, I turn it on until the component looks how I want it, and then I set the flag to false – it saves all those updates to the database and makes running the application much faster)
+Note: Before we get the data from the muscle tissue data from the database, the _generate()_ method can be called to create the data for the MuscleTissue, based on the parameters the user passes in through the web interface.  (For now, I turn it on until the component looks how I want it, and then I set the flag to false – it saves all those updates to the database and makes running the application much faster)
 
-The generate() method calls upon the corresponding _generateMagnusMuscle()_ method in the BioMightMuscularBean EJB.  In the example below, we first set up the coordinates for the initial points by calling the _createCylinderInPlane()_ method.  (For now,we are mostly using octogons. As the model is perfected, we can produce better shapes.)   (Give me an octogon and a starting point, and I can create a tube by pushing the points and connecting them)  
+The _generate()_ method calls upon the corresponding _generateMagnusMuscle()_ method in the **BioMightMuscularBean** EJB.  In the example below, we first set up the coordinates for the initial points by calling the _createCylinderInPlane()_ method.  (For now,we are mostly using octogons. As the model is perfected, we can produce better shapes.)   (Give me an octogon and a starting point, and I can create a tube by pushing the points and connecting them)  
 
-The AdductorMagnus muscles attach to the pelvis and attach to the associated femur in either the left or right leg.  Please note the **BioMightBean **points to the appropriate EJB,  **BioMightMuscularBeanRemote**.   Arteries and Veins generate methods will call upon the **BioMightVascularBeanRemote**.  
+The AdductorMagnus muscles attach to the pelvis and attach to the associated femur in either the left or right leg.  Please note the **BioMightBean** points to the appropriate EJB,  **BioMightMuscularBeanRemote**.   Arteries and Veins generate methods will call upon the **BioMightVascularBeanRemote**.  
 
 
 ## The EJB Methods
-In the **BioMightMuscularBean **EJB, we see the_ generateAdductorMagnus()_ method that the AdductorMagnus.java client class calls to build the actual muscle.  The EJB method first performs validations and if the objects are null, it sets up default values.  The startPos (start position) that is defined in the Client Java class and here in the EJB, should have the same value.
+In the **BioMightMuscularBean** EJB, we see the_ generateAdductorMagnus()_ method that the **AdductorMagnus** Java client class calls to build the actual muscle.  The EJB method first performs validations and if the objects are null, it sets up default values.  The startPos (start position) that is defined in the Client Java class and here in the EJB, should have the same value.
 
 Below, we see how the component gets generated by the various Java classes.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/class4.png)
 
 ### Declare Instruction Set
-In the EJB, we set up a starting point and then supply a set of instructions to create the biological component.  Looking up Adductor Magnus muscles via Google web search we see that there are a pair of AdductorMagnus muscles, one for each leg.   When the Client class calls getComponents(), the database will find two references for the AdductorMagnus muscles.
-In the database their key _(comp_id)_ will appear as AdductorMagnus:01 and AdductorMagnus:02 and we look for those specific references here to create it.  We will provide instructions for creating each one by looking at the parent ID.
+In the EJB, we set up a starting point and then supply a set of instructions to create the biological component.  Looking up Adductor Magnus muscles via Google web search we see that there are a pair of AdductorMagnus muscles, one for each leg.   When the Client class calls _getComponents()_, the database will find two references for the AdductorMagnus muscles.
+In the database their key _(comp_id)_ will appear as _AdductorMagnus:01_ and _AdductorMagnus:02_ and we look for those specific references here to create it.  We will provide instructions for creating each one by looking at the parent ID.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioMightMuscularBean.png)
 
@@ -96,21 +96,21 @@ Every Java class also has a _getX3D()_ method.   In this example, the X3D is cre
 
 
 ## Example2
-Below we see the constructors and _create()_ method for the Liver.  There is only one liver in the body, so this method gets its data from via the database directly.   There is not a collection class for the **Liver**.   As in most all cases, the method calls the_ getComponents()_ method in the BioMightBean to get the data to construct the Liver object.  This brings back a list of Transform  objects.
+Below we see the constructors and _create()_ method for the Liver.  There is only one liver in the body, so this method gets its data from via the database directly.   There is not a collection class for the **Liver**.   As in most all cases, the method calls the_ getComponents()_ method in the **BioMightBean** to get the data to construct the Liver object.  This brings back a list of Transform  objects.
 
 
-We run through the Transform objects that are returned from the database. One row will be returned by default (Liver:01), and for that object we are going to create the EpitheliumTissue.  If the view level asks for more detail (as seen in the Else-Block), we will drill down to get the X3D from the subcomponent objects.  Again, we the generate() method that will be called when we want to create or update an object.
+We run through the Transform objects that are returned from the database. One row will be returned by default (Liver:01), and for that object we are going to create the **EpitheliumTissue**.  If the view level asks for more detail (as seen in the Else-Block), we will drill down to get the X3D from the subcomponent objects.  Again, we the _generate()_ method that will be called when we want to create or update an object.
 
 
 **Generate the Liver**
-Below we see the _generateLiver()_ method that calls upon the **BioMightBean **(EJB) to create or update the object.   The liver starts at -17.75in on the Y axis for me.  After setting up the octagon, the generateLiver() method in the EJB is called.
+Below we see the _generateLiver()_ method that calls upon the **BioMightBean** (EJB) to create or update the object.   The liver starts at -17.75in on the Y axis for me.  After setting up the octagon, the _generateLiver()_ method in the EJB is called.
 
 
 
 
-Below we see the generateLiver() method that was created in the BioMightBean EJB.  The model is the same; create an octagon and provide an instruction set to create the biological representation.
+Below we see the _generateLiver()_ method that was created in the **BioMightBean** EJB.  The model is the same; create an octagon and provide an instruction set to create the biological representation.
 
-Most EJB’s method call the generateFacedComponents() method creates the rows in the database based upon the set of starting points and the instruction set that is put together in the generate method.
+Most EJB’s method call the _generateFacedComponents()_ method creates the rows in the database based upon the set of starting points and the instruction set that is put together in the generate method.
 
 
 Putting it together
@@ -119,23 +119,25 @@ Below, are the steps needed to create, or overwrite a new BioMight component.
 
 BioMight Web Code
 Pick the Java class that you are going to make your copy, or duplicate from.   Copy and paste the Collection class and the Child class using the Ctrl-C and Ctrl-V or mouse-based copy and paste.  This will give you two new files.   If older versions of the files exist, delete them.
+
 Perform a rename operation by using the Ctrl-F option which brings up the following Dialog window. Put the name of the Old Class in the Find box, and the new Java Class name in the Replace box.  Use the “Replace All” feature and will do everything at once.  Always make sure the “Case Sensitive Flag” is on as shown below.   You will have to perform a find and replace on the lowercase name in the Collection classes only.
 
-Each BioMight component has a generate() method. Ensure that you set the bGenerate flag to true when working on a component so that its generate() method is called. Also make sure the call to getComponents()  has the proper Constant defined.  As a later note, the constant, defined in Constants.java, will match up with the comp_type field/element in the SQL biocomp database table 
+Each BioMight component has a generate() method. Ensure that you set the **bGenerate** flag to true when working on a component so that its _generate()_ method is called. Also make sure the call to _getComponents()_  has the proper Constant defined.  As a later note, the constant, defined in _Constants.java_, will match up with the comp_type field/element in the SQL biocomp database table 
 
 EJB Client Code 
-Set up the remote method call in the MuscularEJBClient, VascularEJBClient, or SkeletalEJBClient.   This mechanism allows the Web Client Java classes to talk to EJB beans.  
+Set up the remote method call in the **MuscularEJBClient**, **VascularEJBClient**, or **SkeletalEJBClient**.   This mechanism allows the Web Client Java classes to talk to EJB beans.  
 
 
 EJB Code 
-Add the generateXXXX() method to the proper EJB class whether it be MuscularBean, VascularBean, SkeletalBean, etc.    If you are working on a vein, make a copy of the generateArtery as veins and arteries pretty much follow the same path.  
+Add the _generateXXXX()_ method to the proper EJB class whether it be MuscularBean, VascularBean, SkeletalBean, etc.    If you are working on a vein, make a copy of the _+generateArtery_ method, as corresponding veins and arteries pretty much follow the same path.  
 
-Database Rows
-Component Table - There needs to be a record for each instance of BioMight component that you are creating.  Below we see an example of the Brachial Artery.   Also, we see the Endothelium row that the generate() method constructed.
+## Database Rows
 
-Group Table – This stores the relationship from a view perspective.  For instance, there is only one Brachial Artery in the left arm of the human body.   But, we can access the Brachial Artery from the Arm.java of from Arteries.java.  The parent to child relationship is stored in the group table.  If the rows are not in the group table, the component database table rows will not be picked up in the getComponents() method query in the base BioMightBean EJB.  
+**Component Table** - There needs to be a record for each instance of BioMight component that you are creating.  Below we see an example of the Brachial Artery.   Also, we see the Endothelium row that the generate() method constructed.
 
-Exporting the Libraries
+**Group Table** – This stores the relationship from a view perspective.  For instance, there is only one Brachial Artery in the left arm of the human body.   But, we can access the Brachial Artery from the Arm.java of from Arteries.java.  The parent to child relationship is stored in the group table.  If the rows are not in the group table, the component database table rows will not be picked up in the getComponents() method query in the base BioMightBean EJB.  
+
+## Exporting the Libraries
 Whenever you make changes to the BioMightEJB methods, such as generateFemoralArtery(), where you would update the instructions for graphic operations such as Rotate, Scale, Translate, etc. you will need to export and deploy the library so that your changes appear in the BioMight application.
 Start by moving your mouse over the BioMightEJB project and click the mouse to select the Export option as shown below.   
 

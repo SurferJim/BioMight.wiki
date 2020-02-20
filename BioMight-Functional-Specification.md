@@ -8,6 +8,8 @@
 # Introduction
 **BioMight** is an internet-based biological animation engine that allows subscribers to build detailed, interactive 3D models of the human body.  The animations are customizable and storable, allowing one to build models that reflect the attributes of particular individuals.  BioMight provides all the components you need to build a biological world, and then provides the tools to travel through and explore it.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/CellImage.png)
+
 For the patient subscriber, **BioMight** will serve up a 3D model of the individual based on their biological data ranging from blood pressure, to ion concentrations in the heart, to platelet levels in the blood, and even cholesterol uptake in the intestines.   As the user drills into the model, they configure each component, and BioMight renders it into an interactive X3D model that can be taken to a physician’s office or hospital when medical attention is desired, as their entire medical record can be brought forward and visualized.   
 
 For the educator, BioMight will compliment classroom life sciences coursework in K-12 and academia.  Educational subscribers will be able to take their students into the inner workings of the human body.   With BioMight, they can dive into the skeletal, digestive, and muscular systems, test the efficiency of a muscle’s output by varying the number of mitochondria in the tissues, or decrease the blood flow to unsustainable levels so that the virtual avatar passes out.   

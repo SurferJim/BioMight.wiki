@@ -148,6 +148,7 @@ Using the modeler, the user will be able to select a set of cells and embellish 
 # Vascular System
 BioMight’s release 1.0 offers a working vascular system that can animate the movement of blood and constituent components through it.  It contains representations for the heart and major vessels.  BioMight provides five preprogrammed paths through the model; the respiratory loop, the hepatic loop, the lower extremities, the upper extremities, and a complete body route.  The routes can be traveled by blood cells, viruses, as well as bacteria.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VascularSystem.png)
 
 ## Vascular System Scenario
 A medical liaison at the World Health Organization needs to inform the public about a new immunization via their website.   The immunization protects the population from the recent strain of flu that has been transmitted in other areas of the globe.  
@@ -179,7 +180,7 @@ Drilling into the Aorta artery, the user instructs BioMight to compose the blood
 # Skeletal System 
 The first version of BioMight will contain all the bones in the adult human female and male models.   Embryonic and child development models will be added in a future release.   Through the BioMight interface, one can view all the bones, drill into individual bones, and dive into the composite elements such as osteons and canaliculi.
 
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/SkeletalSystem.png)
 
 
 # Skeletal System Scenario

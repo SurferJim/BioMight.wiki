@@ -65,7 +65,7 @@ Functional Specification
 # BioMight Palette
 The BioMight Palette is where the user assembles the 3D components from the BioMight libraries and instructs them to interact like actors on a stage.  Here, one can adjust the position and scale of each object relative to each other.  In reality, one cannot yet view a virus with the naked eye, but through BioMight the virus can be viewed being hoisted up the nostril of a breathing human 3D model by scaling and orienting the objects into the desired configurations.  
 
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioPalette.png)
 
 In the right pane is where the user controls the sequences of the animation in respect to time.   The user selects the component, and then tells BioMight what to do with that object over the given stretch of time.  These time settings are written into the X3D model by the BioMight engine for each participating actor.  A placeholder image of each scene appears under the clock and allows for easy selection of each timed interval.  Fade-in and Fade-outs can be inter-layered between scenes allowing for smooth, visually appealing transitions.
 
@@ -76,7 +76,7 @@ When the configurations have been completed, BioMight will assemble the time-seq
 # BioMight Viewer
 BioMight components are available through the BioMight view page.   This web page allows the user to view components, set their characteristics, and instruct them to carry out actions.  Appearing just above the 3D object are a set of icons that take the user to the various libraries; Body, Systems, Organs, Tissues, Cells, Bacteria, Viruses, Pathways, DNA, Chemistry, and Elements.
 
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioMightView.png)
 
 ## X3D View
 In the left pane appears the X3D rendered object.  The user can invoke a full screen view from within the X3D viewer allowing for more aesthetic viewing.  Controls are provided for movement through the virtual world.   
@@ -92,10 +92,9 @@ The right pane allows the user to invoke actions in the model, such as walk, che
 # Digestive System
 BioMight’s release 1.0 offers a working digestive system that supports a number of capabilities.  The mouth can chew, swallow and excrete saliva.   The muscles in the esophagus display movement as food moves through it, the stomach excretes gastric juice during digestive processing.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DigestiveSystem.png)
+
 Even though each component of the system can be individually accessed, here the system can be programmed to act as a unified whole.  The model will allow implements from the library to enter through the mouth and proceed through all the digestive steps until excretion.  
-
-
-
 
 ## Digestive System Scenario
 A pharmaceutical marketing director wishes to create a custom animation for a new drug his company is developing.  It will be placed on the corporate web site and when visitors view the page, the animation will play educating them on its aspects.  The drug is designed to be absorbed through the intestine.  
@@ -106,18 +105,10 @@ The director decides to use BioMight and begins by designing the virtual medicat
 ## Customize the model
 After the medication has been put together, the user selects a male subject, sets the hair style, the hair color, the eye color, and the skin tone.  The capsule is then added into the virtual world alongside the human model.  The start position and orientation is specified.  Some portions of the body are set to be transparent so that the viewer can see the effects going inside the body as the medication passes through.  As each component is customized, the user adds them to the BioMight palette, as this is the stage where the actors act out the animation sequence.
 
-
-
 ## Choose Medicine’s Path 
 The director wishes to have the medication trek through the digestive tract.   Through the palette, he will be able to adjust and tune these parameters so that the timing meets his needs.  For instance; spend 3 seconds in the mouth, 4 seconds moving through the esophagus, 7 seconds in the stomach, and then a span 5 seconds to the selected target area in the jejunum.   
 
 The director begins building the animation by selecting the medication from the middle pane, and then choosing the span of time on the clock.  He selects 2 seconds, and enters the start and end position.   BioMight offers the option for taking a straight path, curved, or elliptical paths to reach the destination.   This time information is then sent to the BioMight engine and it builds this time sequence into the component so that when the animation is run, in real time, every component knows where and what it is supposed to be doing at a given point in time.
-
-	
-
-
-
-
 
 ## Configure Actors and Actions
 The BioMight model will be capable of basic chewing action, and swallowing capability.   The amount of time the BioMight model chews or swallows will be configurable by the user.  Each component in BioMight, as in real-life, has properties and actions.  For instance, the esophagus will squeeze food down its channel. The esophagus will also release secretions as the food travels along.   Through the interface, the user will choose whether or not these actions take place in the animation they are building.  
@@ -125,25 +116,16 @@ The BioMight model will be capable of basic chewing action, and swallowing capab
 In addition to specifying the pathway, and the time spent traversing the path, the user will be able to set the color and skins of the various interacting components. They can also set the number and frequency of the various components that appear in the biological animation they are constructing.   As the path is customized, the 3D human model is configured to behave the way the animator intends.   
 
 At this point, the pill has come close to the mouth, so the director will instruct BioMight to open the 3D mouth so that the medication may be ingested.  The user drills into the Body model, and accesses the Head, and then accesses the mouth.   He chooses “Eat” from the methods menu and sets values that determine how long it takes for the mouth to open, how long it stays open, and when it closes.  These actions will now be affixed to the timeline of the current project.
-.  
-
-
-
 
 ## Setup Camera 
 Using the palette, the animator instructs the camera to follow the medication into the mouth using a start and end position that is pre-calculated based upon the user’s chosen path.  The user has the option to customize the camera’s direct route.    When the capsule is swallowed, the camera will follow the medication it as it is pushed through the esophagus.  
 
 When it reaches the stomach, the camera will swing to outside of the stomach wall and then film the scene as the capsule swishes through the gastric juices of digestive chamber.    This is done by moving the camera from inside the chamber of the stomach to just outside it, where the action can be viewed.  The director drills down into the Body model and chooses the Stomach.  He then uses the method list to set the color of the whole stomach to translucent.  This allows the camera to capture the inner workings of the stomach as it unleashes its digestive enzymes on the capsule.
 
-
 ## Target Delivery
 The marketing director then instructs the camera to once again, to follow the medication as it travels through the intestinal tract where it observes the capsule breaking apart from the secreted enzymes.  When the medication arrives at the intestinal lumen, the camera will zoom into the layers of the intestinal wall; the submucosa, serosa, the muscular layer, and finally reach the target of this drug, the mucosa.  
 
 Using the modeler, the user will be able to select a set of cells and embellish or highlight them such that they can be readily seen and allow the compounds to dispense and absorb into the surrounding tissues.   Below, we see the layer of the intestinal wall has been made transparent and molecules of the drug are seen flowing across the boundary, completing the animation scene.
-
-
-
-
 
 # Vascular System
 BioMight’s release 1.0 offers a working vascular system that can animate the movement of blood and constituent components through it.  It contains representations for the heart and major vessels.  BioMight provides five preprogrammed paths through the model; the respiratory loop, the hepatic loop, the lower extremities, the upper extremities, and a complete body route.  The routes can be traveled by blood cells, viruses, as well as bacteria.
@@ -160,13 +142,11 @@ She configures BioMight to administer the shot into the right arm.    There is n
 The user will set the starting position and then choose the path and speed at which the syringe moves to the target, the angle of injection, and delivery of the contents.  She instructs the camera to follow behind the syringe, and then swing and dive into the needle, following the contents into the vein.
 
 
-
 ## Travel the Bloodstream
 The camera is programmed by the medial liaison to follow the medication as it gets caught up in the flow of the blood stream.  BioMight has a nearly complete representation of the circulatory system and can send the camera into any one of the arteries, veins, or tributaries of a capillary.   
+
 The liaison decides that the medication will travel through the brachial vein, through the Subclavian vein, into the Innominate, and lastly hover above the chamber of the heart in the Aorta.   Using the palette, sections of time are selected from the clock, the BioMight component is selected, and the position and orientation information is specified.
 A section of the brachial vein within the bicep is selected as the starting juncture, and a section of the aorta artery is selected as the destination.   Using this data, BioMight presents the default route map.   The user has the option to extend or customize the chosen path as needed.
-
-
 
 
 ## Set up Vaccination Interplay
@@ -189,13 +169,8 @@ A spinal surgeon is attempting to repair a few crushed cervical vertebrae in a p
 ## Setup the Stage
 Using BioMight, the surgeon drills into the 4th and 5th cervical vertebra and shows the patient the blood vessels, nerves and other tissues that will be affected by the operation.  We see the thyroid, trachea and esophagus all nearby.  The surgeon then selects the injured vertebrae and applies the “Crack Bone” method.   A number of fracture-types are available in scrollable 3Dicons.   The fracture is applied, and the individual fragments are added to the palette.  BioMight is configured to show the shattered bone fragments dispersed into the surrounding tissues.
 
-
-
-
 ## Setup Actors and Actions
 After the surgeon has set up the model with the patient’s information, she configures BioMight to replicate the reconstruction effort by moving the broken shards of bone back into their near original position.   After the surgery, the new data can then be exported and loaded into the patients personal X3D model updating their body’s model based on the surgical procedure.
-
-
 
 
 Note:  In a future release, BioMight will have the capability to import the x-ray data directly into its database.  For release 1.0, the user will have the option of disfiguring a bone, cracking a bone, and inflicting disease through the selection of skins and the applying dimensional changes to the 3D composite.
@@ -212,9 +187,6 @@ A researcher has developed a new corticosteroid inhalant that does not require a
 Configure the Medication
 The researcher begins by putting together the medication.   She decides to show some chemical compounds interacting in the bronchial tubes.   She selects BioMight’s chemistry library and builds a ball and stick model (please ignore the inaccuracies in this molecular representation).  
 
-
-
-
 Set the Actors and Actions
 After the medication is setup and added to the palette, the researcher selects the Chest body component.
 
@@ -222,51 +194,32 @@ The researcher starts by positioning the medication in the lower trachea. The en
 
 The camera starts off ten units from the center of the chest. The camera will drive straight forward through the central wall of the body until it intersects the trachea, and from there, it will follow the pathway down a branch of a bronchial tube until it the reaches the capillaries in the alveoli.   It will be programmed to follow the molecular inhalant.
 
-
-
-
 Drug Delivery
 The camera follows the medicines journey through the air pathways.  As shown, the researcher chooses the cross section view, allowing for maximum viewing of the target area. 
 Inside the Bronchial tube the camera will follow the tubule until it reaches the inflamed cilia
 At the chosen destination, the chemical compound will be found coating the inside of the tubes, and opening the airways for clearer breathing.
 
-
-
-
-
 # Nervous System 
 Release 1.0 of BioMight will offer a near complete representation of the Nervous System.   It will allow users to explore a variety of nerves that span the human body.   Template pathways will be preprogrammed to take the user on a strip through the nervous system if desired.   The preprogrammed path will go from the brain stem to the end of each of the extremities.
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/NervousSystem.png)
 
 In addition, the nervous system models will allow one to dive into the internals and program the components to simulate vital processing.  The Synaptic cleft and Synaptic vesicle are modeled after their real life counterparts allowing them to send electrochemical messages across the synapse.
-
-
-
-
 
 Nervous System Scenario
 An eye surgeon is interested in detailing a procedure for optic-nerve reattachment.  The surgeon and client have a sit down to discuss the procedure and the pros/cons of the operation.  Using the BioMight application, the surgeon sets up the model to resemble the patient’s anatomy.    
 
-
-
-
-
 Set the Stage
 Using the BioMight palette, the surgeon drills into the head model, and customizes it to match the patient’s characteristics.   He moves in behind the eyes and uses the display filter option to disable generation the pre-frontal lobe of the brain so that we get an unobstructed view of the detached retina.  The x-ray and MRI data help the subscriber to replicate the injury at a granular level of detail.  
   
-
 Build Animation
 To animate the scene, the surgeon decides to drill into the optic nerve as he wants to show the dead connection.   Using the palette, he sets the starting and ending position for the camera’s opening scene.   The camera will hover above the detached optic nerve and then dive infinitely close to it.  When the camera covers ¾ of the screen with the nerve, the X3D inline-load option will be invoked to pull in higher resolution model.    This takes us from the Tissue composition level to the Cellular level, and allows the broken neurons to be placed into the viewframe.
-
-
-
-
 
 # Muscular System 
 Release 1.0 of BioMight will offer a near complete representation of the Muscular System, containing representations for every muscle in the human body.   Each of these muscles can be customized via its physical properties like size and shape, as well as appearance by applying variety of muscle-oriented skins (graphic textures).  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MuscularSystem.png)
+
 The user will also be able to drill into the muscle tissue models and be able to manipulate the endomysium, perimysium and epimysium layers.
-
-
 
 
 Muscle System Scenario
@@ -282,11 +235,10 @@ Using the BioMight palette
 # Endocrine System
 Release 1.0 of BioMight will offer a near complete representation of the Endocrine System.  Most parts of the endocrine system were covered through the creation of the individual glands and organs.  From the system level, the units can be modeled as an integrated whole, with the user being able to set parameters that involve the pituitary gland sending chemokines to the Adrenal glands to produce adrenalin.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EndocrineOrgans.png)
+
 Endocrine System Scenario
 An endocrine scientist is studying the effects of autoimmune hepatitis, wherein the body’s immune system attacks healthy hepatic cells deeming them foreign invaders.  The scientist wants to demonstrate the theoretical model to his peers.  He makes use of BioMight to illustrate the process.
-
-
-
 
 Set up the Stage
 Using the BioMight palette the user sets up the stage for the animation chooing the components from the BioMight libraries.
@@ -304,12 +256,8 @@ A professor of immunology wishes to illustrate the human body’s natural immuni
 Set up the Stage
 Using the BioMight palette, the user will drill into the Cells library and creates a collection of dendritic cells.   These will be the cells that catch ‘first scent’ of the biological marker.     The user then drills into the library and selects the spleen.  The Splenic artery is added running though the pulp of the organ.   
 
-
-
-
 Setup the Actors and Actions
 After the spleen and dendritic cells have been added to the palette, they are sized and placed into their starting locations.   Using the clock and the location and orientation inputs, the animation is programmed.   The Bacterial Cell will travel through the Splenic artery where it will touch off a dendritic cell that is hanging along the fibrin mesh.  
-
 
 
 Dendritic Cell Interaction
@@ -360,16 +308,7 @@ She decides to use an avatar for the journey, and creates a representation of he
 
 After the actors are on the stage, she sets up the initial animation by positioning them into their starting positions and setting their scale in perspective to one another.  Then, she selects the first 5 seconds of time from the animation clock, and directs her avatar to zoom into the cellular model as described in the scenario above.   After she breaks the barrier of the Cellular wall she heads straight towards the endoplasmic reticulum.
 
-
-	l	
-
- 
-
 After reaching the Endoplasmic Reticulum, she decides to run through the cavern.  In her class presentation, she will describe to the students the various components that comprise the cellular structure and how they function in the overall mechanics of the cell.  
-
-
-
-
 
 
 

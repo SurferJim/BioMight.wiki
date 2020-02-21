@@ -30,11 +30,13 @@ The Simulation could show the drug moving through a 3D representation of a vein.
 One could set the erythrocyte count higher or lower, select the color and texture of the platelets, the white blood cells, from the many models stored in the BioMight database. One could also wish to view the drug working its way through a transparent body, looking as you would see a person in real perspective.  The model could zoom in when the drug reaches its target
 
 
-# Future Release
+## Future Release
 The BioMight engine has the ability to visualize normal human body processes, as well as portray the body under the attack from injury and disease.  The engine has the ability to inflict, and it knows how pharmacological agents act upon repressing or curing.
 
 
-Users will be able to set the background colors and patterns, lighting, etc. thereby customizing their animations.  BioMight will never generate duplicate content.  One can program the same simulation, but chaos and chance will produce subtle differences in the model.  For example, the program could use the position of the Sun and Moon to produce gravitational effects on the molecules in your body as in day to day life processes.Deployment Diagram
+Users will be able to set the background colors and patterns, lighting, etc. thereby customizing their animations.  BioMight will never generate duplicate content.  One can program the same simulation, but chaos and chance will produce subtle differences in the model.  For example, the program could use the position of the Sun and Moon to produce gravitational effects on the molecules in your body as in day to day life processes.
+
+## Deployment Diagram
 Appearing below is a simplified deployment diagram.  It portrays the basic system architecture minus firewalls, redundancy, etc.  
 
 

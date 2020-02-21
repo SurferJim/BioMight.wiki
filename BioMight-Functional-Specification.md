@@ -203,6 +203,8 @@ Note:  In a future release, BioMight will have the capability to import the x-ra
 # Respiratory System
 Release 1.0 of BioMight will contain a nearly complete model of the Respiratory System.  It allows inhalants, viruses, and other bacterial to enter and travel its pathways.  It contains a working nose, trachea, bronchi, bronchioles, and alveoli.  The user will even be able to view the exchange of gases at the cellular membrane level, providing for a wide range of animations.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/RespiratorySystem.png)
+
 Respiratory System Scenario
 A researcher has developed a new corticosteroid inhalant that does not require a nebulizer to deliver medication to young patients.  The researcher wants to show how their product differs from the leading medication, and present to other researcher its effectiveness in delivery when compared to current methods.   
 
@@ -344,6 +346,8 @@ Release 1.0 of BioMight will offer a nearly complete representation of the Cell 
 
 Cell System Scenario
 A student wishes to explain basic eucaryote cellular composition to her high school science class.  She wishes to design a animation where she flies through the cell wall, rides the channels of the endoplasmic reticulum, flies through an endosome, and then travels through the lipid layer of the cholesterol wall before breaking backing to the outside, and as she flies out into the distance, she observes calcium-ion pumps operating on the surface of the cell membrane.
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/CellImage.png)
 
 Set up the Stage
 Using the BioMight palette, the student grabs a basic cell from BioMight’s Cells library.  Many different cell types are available; dendritic, macrophage, B1, Duct cell, basophils, eosinophils, neuron, etc.  She selects her cell, configures it to her liking for the presentation, and places it on the palette.

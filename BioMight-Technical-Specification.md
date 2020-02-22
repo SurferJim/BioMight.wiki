@@ -79,21 +79,16 @@ Divide this world it by feet or meters and it is easy for a computer to represen
 
 BioMight’s simulations do not need to focus on the entire virtual world to illustrate biological inner workings.  Imagine again, the 3D grid above, sectioned by feet or meters.   Roughly, each of the cubes contains a component of the human body.  Now, we will label each cube according to an XYZ vector system; X11, X12, X13...Y11, Y12, Y13…, etc.  Each piece knows its position in the BioMight virtual world, and it can query the virtual world or other components to find out who is living next door.  At this level of detail we are abstracting the human body.
 
+
 Say we focus on the BioMight’s model of a left torso.  This would be held in cube position X5, Y30, and Z2.  When this viewing area is selected, BioMight brings that portion of the Virtual world under view.  It takes the selected cube, and sections it into inches and centimeters, and labels each section according to its position.  Within this cube, we are abstracting at the Organ and Gland level.  
 
 In BioMight, everything is built from blocks inside blocks.  BioMight is always working with one block at a time, even though the given box is comprised of a number of smaller boxes.
 These logical constructs limit the domain of the virtual world, by breaking it into smaller upon smaller worlds, with each world readily managed.
 
-
-
-
-
-
 ## Abstracting the Human Body
 When working at the abstraction level of the human body, BioMight’s default configuration shows the body encased with skin.  One can use the transparency tool to apply a translucent color scheme if desired, allowing on to view the muscles and organs underneath
 
-
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body10.png)
 
 When the transparency tool is applied, the BioMight engine recalculates the display exposing the 3D representations underlying the top level.  At this level of abstraction, will be about 150 x 150 pixels.   
 

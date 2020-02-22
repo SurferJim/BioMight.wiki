@@ -96,7 +96,6 @@ Using the view window, one can also use reveal/un-reveal tool to allow one to se
 
 
 
-
 The human body model will allow for human models from 1 foot in length to 11 feet tall.  
 
 The center point is the bridge of the nose, where it meets the forehead.  
@@ -124,8 +123,7 @@ Hip runs from 28 to 44 to top of knee
 When one drills down to the System level of abstraction, one can view components such as the organs such as the stomach or liver, and be able to make out the larger arteries, folds, ridges, and other surface structures that comprise it.  
 
 
-
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body100.png)
 
 If one applies the translucent tool at this level, the view one receives depends upon the organ one is viewing.  In the case of the digestive system, where many of organs are hallow tubes, one will see the inside wall of the respective organ.  When one is looking a solid structure such as the liver, one will receive a cross sectional view.
 
@@ -137,6 +135,7 @@ When one zooms into the tissue level, one can view variations on the four basic 
 BioMight will not have a single representation of a Stomach wall; it will on the other hand dynamically create representations based on configuration parameters.  It will use a genetic model to create a balance and structure that flows through the organ as invivio.
 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body1000.png)
 
 
 
@@ -160,6 +159,9 @@ BioMight can render each of the basic periodic elements that are part of the hum
 ## Assembling and Traversing the Models
 “Just picking objects from a palette does not an animation make.”  Even though BioMight will offer a database pack full of representations from which one can build their custom animations, it will also be intelligent enough to assist the user in assembling accurate animations.  It will use its underlying knowledge base and expert system awareness to put all the BioMight objects into the proper context.
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body11.png)
+
 Each of the layers of abstraction will have several models for a component depending up the current size, resolution and distance (camera distance from actual objects being viewed) parameters.  As the zoom tool is used, BioMight will respond by selecting the set of 3D mesh coordinates, that satisfy the view parameters.  Each of these models will be very similar to each other due to the fact that they are materializing the same object.   The difference is in the
 
 Say we put hundred of these pieces in a database.  Each one will have a scale associated with it.  For instance, the stomach will be able to be seen a different magnifications and levels. 
@@ -182,7 +184,8 @@ We cannot create any of the models in the human body based on mathematical formu
 
 The human body is a composite.  Nerves, blood vessels, and lymph course throughout the body, interlacing soft tissue and following the canals laid out by the hard tissue.  
 
- 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body101.png) 
 
 Determine the number of cubes BioMight will have, and then you’ll know the scope.  
 

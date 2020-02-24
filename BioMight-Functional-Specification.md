@@ -313,6 +313,7 @@ After the biomarker, the DNA chain, and the prostate are assembled on the stage,
 # Chemical & Pharma
 Release 1.0 of BioMight will offer a standard chemical and pharmaceutical library that contains a variety of well known organic compounds. In the library, one will find representations for amino acids, the sugars, carbohydrates, proteins, nucleic acids, and many more.  Rather than storing that data internally, the BioMight engine reaches out and integrates with the Protein Data Bank and other well known repositories to get is molecular counterparts
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/AminoAcidCollect.png)
 
 ## Chemical & Pharma Scenario
 A biotech company

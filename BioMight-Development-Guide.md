@@ -1,8 +1,4 @@
-# BioMight Development Guide
-Version 1.2
-Copyright 2020 James Nason, BioMight Inc 
-
-## Introduction
+# Introduction
 **BioMight** is a Web JEE (Java Enterprise Edition) application that is currently set up to run on the **TomEE** application server.  It uses **MySQL** as its database and uses a **JDBC** connection as the data conduit.  Below is a typical, but simplified, deployment model that could be used for any Web application.  TomEE provides the Application Server and a lightweight JEE Application server under one program.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
@@ -160,3 +156,9 @@ Now, we see that the server is Started and Synchronized.  You are ready to test 
 
 
 
+
+
+
+### BioMight Development Guide
+**Version 1.2**
+**Copyright 2020 James Nason, BioMight Inc** 

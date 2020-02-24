@@ -654,6 +654,8 @@ It is covered by the sternum, and by the origins of the Sternohyoidei and Sterno
 # Vascular System
 From the top-level vascular system view, one can observe the major components that comprise the system.  Below, one can see that the notation property of BioMight enabled.  When turned on, text descriptions and connecting lines are shown depicting the respective parts of the diagram.    
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VascularSystem.png)
+
 From this view, one can also animate the model using the animate tool, or manipulate its orientation in 3D space, or even use the Sizing tool to affect the representations dimensions.  
 
 For each of the components, the user will be able to enable, disable, or accent their view.  For instance, if one wishes to view only the veins, the artery view can be disabled.  If one wishes to accent a certain component, they can choose from a range of graphic effects in which one attention can be drawn.  
@@ -788,6 +790,7 @@ For our example, the user would select smooth muscle tissue and then drill down 
 # Muscular System
 BioMight has knowledge of each muscle, muscle groups, their interactions, and their location in the human composition.  Shown below is a representation of the muscle groups with BioMight’s notion mode, toggled on.    
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MuscularSystem.png)
 
 ## Decomposition Tool- Head
 BioMight can render each of the facial muscles…
@@ -851,21 +854,15 @@ BioMight presents an internal
 # Nervous System
 The Nervous System may be view as two parts, central and peripheral, with the central nervous system containing the brain, and spinal cord and the peripheral connecting with the rest of the body. 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/NervousSystem.png)
+
 The nerves may be arranged in two groups, cerebrospinal and sympathetic.  The cerebrospinal nerves are forty-three in number on either side—twelve cranial, attached to the brain, and thirty-one spinal, to the medulla spinalis. They are associated with the functions of the special and general senses and with the voluntary movements of the body.  The sympathetic nerves transmit the impulses which regulate the movements of the viscera, determine the caliber of the blood vessels, and control the phenomena of secretion..  Appearing below is a representation of the human’s nervous system.  
-
-
-
-
 
 
 ## Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window
 The Brain – Decomposition Tool
 Clicking on the brain from the top-level Nervous System view activates the brain detail view.  Here one can view different representations of BioMight’s model.  The illustration in the upper portion show the brain colored coded by major brain structures.  In the illustration appearing below, the user has selected a monochrome color scheme and has added enabled the detailed notation option.  
-
-
-
-
 
 
 Appearing below are two other representations of BioMight’s Brain model.  In the top view, one has used the “realism” theme and applied the cross section tool elucidate the inner structures, while in the lower model, the usr
@@ -931,75 +928,52 @@ Using the Decomposition the tool, one can view the details of the skull.  One ca
 
 
 
-
-
-
-
-
-
 The occipital bone (Figs. 129, 130), situated at the back and lower part of the cranium, is trapezoid in shape and curved on itself. It is pierced by a large oval aperture, the foramen magnum, through which the cranial cavity communicates with the vertebral canal.
 
-The Vertebral Column
-The Cervical Vertebrae
-The Thoracic Vertebrae
-The Lumbar Vertebrae
-The Sacral and Coccygeal Vertebrae
+# The Vertebral Column
 
-The Thorax
-The Sternum
-The Ribs
-The Costal Cartilages
+## The Cervical Vertebrae
+## The Thoracic Vertebrae
+## The Lumbar Vertebrae
+## The Sacral and Coccygeal Vertebrae
+
+## The Thorax
+## The Sternum
+## The Ribs
+## The Costal Cartilages
 
 
-The Skull
+## The Skull
 
 
 The Extremeties
 
 The Lower Extremity
 
-The Foot
-The Tarsus
-The Metatarsus
-The Phalanges
-Decomposition Tool – Vertebral Column
+## The Foot
+### The Tarsus
+### The Metatarsus
+### The Phalanges
+
+### Decomposition Tool – Vertebral Column
 The vertebral column is a flexuous and flexible column, formed of a series of bones called vertebræ.   The vertebræ are thirty-three in number, and are grouped under the names cervical, thoracic, lumbar, sacral, and coccygeal, according to the regions they occupy; there are seven in the cervical region, twelve in the thoracic, five in the lumbar, five in the sacral, and four in the coccygeal. 
 
-Decomposition Tool
+### Decomposition Tool
 Using the decomposition tool, one can view the detail of all --- bones in the human body.  
 
-
-
-
-
-Decomposition Tool
+### Decomposition Tool
 Below is another example of the Decomposition tool and the theme selections available in BioMight.
 
-
-
-
-
-
-Cross Section Tool (Bone)
+### Cross Section Tool (Bone)
 BioMight will allow the user to dive into the details of Bone structure.
 
-
-
-
-
-
-
-
-
-
-
-Cross Section Tool (Bone)
+### Cross Section Tool (Bone)
 Using the Disease Tool in a Bone Cross section view, one can introduce Osteoporosis as shown below.   The tool allows one to view the results of the disease at the onset as well as when progressed.
 
 
 
 
-Urinary System
+# Urinary System
 
 
 Decomposition Tool – Kidney
@@ -1007,27 +981,11 @@ BioMight’s kidney model.   Consists of two million nephrons.    The kidneys ar
  
 The kidneys are located on the posterior wall of the abdomen at waist level. Each kidney is roughly 10 cm long and 5 cm wide, and is encased in a fibrous outer capsule called the renal capsule.
 
-
-
-
-
-
-
-
-
-
-Decomposition Tool – Kidney Substructures
+### Decomposition Tool – Kidney Substructures
 BioMight’s Kidney model
 
 
-
-
-
-
-
-
-
-Disease Tool – Kidney
+### Disease Tool – Kidney
 BioMight’s kidney model
 
 
@@ -1078,110 +1036,58 @@ Next, one c
 
 
 
-BioMight Composite View
+## BioMight Composite View
 BioMight’s composite view allows one to view the body by component, rather than by system.  Whereas you have the ability to view each of BioMight’s individual systems, one can also view the collection of systems and how the relate symbiotically to each other.
 
 Using a configuration menu, one can interactively choose the components one wishes to see.  For instance, if one is viewing the head, one can enable the skull, the muscle, the arteries, and veins, to get a view of how they weave together to make a functioning unit.   Based on the level of abstraction one is currently viewing the option menu choices will adapt accordingly.
 
 
-The Upper Body
+## The Upper Body
 BioMight’s eye model
 
 
-Composite Tool – The Head
+## Composite Tool – The Head
 Moving behind the external
 
 
-Composite Tool – The Shoulder
+## Composite Tool – The Shoulder
+
+## Composite Tool – The Forearm
+
+
+## Composite Tool – The Hand
+
+## The Lower Body
+
+
+### Composite Tool – The Torso
 
 
 
-
-
-
-
-
-
-
-Composite Tool – The Forearm
-
-
-
-
-
-
-
-
-Composite Tool – The Hand
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The Lower Body
-
-
-Composite Tool – The Torso
-
-
-
-
-
-
-Tissues
+# Tissues
 Next, one could venture to the Tissue Knowledge Library to specify the type of tissues they wish their selected hormones to interact with.    In our BioMight animation, one would have selected smooth muscle tissue.
 
 
-
-
-Cellular System
+# Cellular System
 BioMight’s Cellular System allows one to select from BioMight’s library of cell representations.  From here, user’s will be able to add individual cells to their animations/illustrations or a bind them into a collective that represents a portion of cells bound in the body.     BioMight offers numerous cell types and color schemes, containing varying levels of detail, such that one can create professional quality work that best fits the presentation or animation being developed.
-
-
-
- 
-
 
 BioMight will be able to render all cell types found in the human body.   If one wishes to zoom in Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window 
 
-
-
-
-Decomposition Tool
+### Decomposition Tool
 Drilling down into the White Blood Cell collection, one can select from a variety of themes applied to BioMight’s representative cellular models.  Shown in the top frame, is a science theme, while below illustrative cartoon is presented.
-
-
-
-
-
 
 BioMight also understands the hierarchy 
 
 
-
-
- The Cell
+# The Cell
 In addition to selecting, constructing, and adapting from the cell collection, BioMight also allows one to drill down into the Cellular model.  Shown below, BioMight’s cross section tool has been used to open up the model.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/CellImage.png)
 
 
 
-
-The Cellular Membrane
+## The Cellular Membrane
 The Cellular membrane is a selectively permeable layer that surrounds cells.  BioMight’s Cellular membrane model is comprised of a number of components, just as in vivio.  
 
 BioMight’s cellular membrane model can assume different appearances through the application of themes.   Themes are pre-built color schemes as well as look and feel elements that change the appearance of the model, but not the underlying data model.  
@@ -1202,7 +1108,7 @@ To display a model that takes on a more detailed animation, one can
 
 
 
-The Endoplasmic Reticulum
+## The Endoplasmic Reticulum
 BioMight’s Endoplasmic Reticulum model can be used to show processes such as assembly of proteins and their movement through the ER’s assembly line.  Utilizing the Configuration tool, one can set parameters, such as the number of ribosome’s that appear, the size and depth of the channels, and the number of grooved chambers.  Using the palette tool, one can also adjust the colors and hues presented in the model.
 
 
@@ -1210,7 +1116,7 @@ BioMight’s Endoplasmic Reticulum model can be used to show processes such as a
 
 
 
-The Golgi 
+## The Golgi 
 Shown below are a few representations of the Golgi themes that may be selected. 
 
 
@@ -1218,7 +1124,7 @@ Shown below are a few representations of the Golgi themes that may be selected.
 
 
 
- The Mitochondrion
+## The Mitochondrion
 BioMight offers several pre-built templates of mitochondria that allow the user to get up and running quickly.  Each of these can further adapted by the user by utilizing BioMight tools and configurability options.  
 
 Show below, are two representations. In the top illustration, the user has chosen to color the “powerhouse of the cell”, a transparent purple.   Also, the user has only applied the cross section tool to a section of the model, versus the bottom depiction where it was applied symmetrically across the horizontal plane.  
@@ -1227,27 +1133,16 @@ In the lower illustration, the user has enabled BioMight’s scale tool, which a
 
 
 
+### The Nuclear Envelope
+BioMight offers
 
 
-
-
-
-
-The Nuclear Envelope
+### Calcium-Ion Channel
 BioMight offers
 
 
 
-Calcium-Ion Channel
-BioMight offers
-
-
-
-
-
-
-
- The Cellular Assembler
+## The Cellular Assembler
 The Cellular Assembler allows one to construct and group cells using a variety of cell types.  One will be able to create a single cell, or group of independent cells, or even assemble them into tissues.  
 
 
@@ -1257,7 +1152,7 @@ As with other areas of BioMight, filtering may be applied such that the data set
 
 
 
- Cell Types
+### Cell Types
 Muscle Cells
 Epithelial Cell
 White Blood Cells
@@ -1275,18 +1170,18 @@ Gonadotrops
 Adipose
 
 
- Cell Components
+Cell Components
 Pathogens
 Next, one could venture to 
 
 
-Bacteria
+# Bacteria
 
 
 
 
 
-Viruses
+# Viruses
 The virus tool…
 
 
@@ -1355,7 +1250,7 @@ Alkanes
 
 
 
-Proteins
+## Proteins
 BioMight’s protein database is derived from information in the Protein Data Bank (PDB), whose coordinates are the standard for representing molecular protein models. BioMight will be able to read and render PDB defined images. 
 
 
@@ -1392,16 +1287,6 @@ Histodine
 
 
 
-
-
-
-
-
-
-
-
-
-
 Carbohydrates
 
 
@@ -1412,18 +1297,18 @@ Lipids
 
 
 
-DNA & RNA
+# DNA & RNA
 The DNA and RNA subsystem allows one to work with base pairs within a nucleotide chain, as well as apply affects utilizing the BioMight Toolset.  BioMight offers the traditional ball and stick representation, as well as a number of others.    
 
 
 
-The Decomposition Tool
+## The Decomposition Tool
 Using BioMight’s Decomposition Tool, one can construct..
 
  
 
 
-The DNA & RNA Assemblers
+## The DNA & RNA Assemblers
 
 Using BioMight’s assembler, one can construct, 
 
@@ -1431,7 +1316,7 @@ Using BioMight’s assembler, one can construct,
 
 
 
-DNA Components
+## DNA Components
 Guanine
 Cysteine
 Thymine
@@ -1522,7 +1407,7 @@ This tool contains a wizard that walks one through creating a snapshot of a BioM
 
 
 
-Tutoring BioMight
+# Tutoring BioMight
 Suppose a researcher has generated new data on a particular protein that is currently housed in BioMight’s knowledgebase.   To construct a model that extends beyond the current capabilities of the system, the user can enable BioMight’s tutor mode.   
 
 While operating in tutelage mode, the BioMight expert system is invoked.  The expert system drills down and collects the details of the new data and allows the user to configure BioMight to use it.  Their personal web session will allow use of the new information, while the rest of BioMight will work as usual not affecting the core knowledge base.
@@ -1536,7 +1421,7 @@ For those that participate in adapting BioMight’s knowledge base and model con
  
 
 
-Tissue Assembler
+### Tissue Assembler
 The Cellular Assembler allows one to construct cells
 
 
@@ -1582,7 +1467,7 @@ There are well over a million synthetic organic compounds.  Spatial Orientation 
 ****
 
 
-User Adaptation
+# User Adaptation
 BioMight will also provide configuration options for the user, much like an internet portal.   For instance, when a scientific researcher enters the site, they will most likely be offered a different set of services than that of an educator who uses BioMight to instruct a high school biology class.  Based on the user defined parameters, BioMight will offer information in a customizable, intelligent manner.
 
 
@@ -1596,12 +1481,9 @@ SVG
 RDF
 
 
-
-
-
-
 Performance
-We should investigate the Fire Fox model of distributed processing, where each user is connected to each other and they share computing power.  
+We should investigate the distributed processing, where each user is connected to each other and they share computing power.
+  
 Operations
 
 Web Servers
@@ -1613,9 +1495,6 @@ Databases
 Application Monitoring
 
 Application Support
-
-Pay Pal
-
 
 
 We must create representations of each type of structure in the body.  

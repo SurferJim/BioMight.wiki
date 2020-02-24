@@ -41,8 +41,7 @@ Users will be able to set the background colors and patterns, lighting, etc. the
 ## Deployment Diagram
 Appearing below is a simplified deployment diagram.  It portrays the basic system architecture minus firewalls, redundancy, etc.  
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
-
+B
 # BioMight 3D Modeling
 To build a precise model of the human body, we would have to replicate it atom by atom, process by process, and essentially we would end up with such an exact simulation that it would be a replica.  Fortunately, for BioMight to be successful, it will only need to generate displays that are aesthetically pleasing to the perceptibility of the human eye.  
 
@@ -565,97 +564,76 @@ Here, one is examining pancreatic functioning.  As one scrolls over the parts, t
 
 
 ## Decomposition Tool – Adrenal Gland
-The pair of adrenal glands are located on top of both kidneys. Adrenal glands work hand-in-hand with the hypothalamus and pituitary gland.
+The pair of adrenal glands are located on top of both kidneys. Adrenal glands work hand-in-hand with the hypothalamus and pituitary gland.  Can we scan the images in?  Apply an algorithm to render them?  Grab the Biological data points from the Adam project.  
 
-
-Can we scan the images in?  Apply an algorithm to render them?  Grab the Biological data points from the Adam project.  
 
 ## Decomposition Tool – Hypothalamus
 BioMight’s 
 
 
+### Decomposition Tool – Hypothalamus Structures
+BioMight’s 
 
+### Decomposition Tool –Pituitary
+BioMight’s 
 
+### Decomposition Tool –Pituitary Structures
+BioMight’s 
 
+### Decomposition Tool – Thyroid 
+BioMight’s 
 
-
-## Decomposition Tool – Hypothalamus Structures
+### Decomposition Tool – Thyroid Tissue
 BioMight’s 
 
 
-
-## Decomposition Tool –Pituitary
+### Decomposition Tool – ParaThyroids
 BioMight’s 
 
 
-
-
-
-
-## Decomposition Tool –Pituitary Structures
-BioMight’s 
-
-
-
-## Decomposition Tool – Thyroid 
-BioMight’s 
-
-
-
-
-
-
-## Decomposition Tool – Thyroid Tissue
-BioMight’s 
-
-
-
-## Decomposition Tool – ParaThyroids
-BioMight’s 
-
-
-## Decomposition Tool – Testis Gland
+### Decomposition Tool – Testis Gland
 BioMight’s 
 
 
 
 
-## Decomposition Tool – Ovary
+### Decomposition Tool – Ovary
 BioMight’s 
 
 
 
-# Pathways, Processes and Cascades
+## Pathways, Processes and Cascades
 
 
 
-# Lymphatic System
+## Lymphatic System2
 BioMight’s Lymphatic system top-level view allows one to see the major components of the system.  Shown below is a presentation of BioMight’s ------ theme.  Also, in this theme, the user has applied BioMight’s Phenotype tool to select a middle aged Caucasian woman,  with dark brown hair. The Phenotype tool allows one to select items such as gender, age, ethnicity, body type, metabolism, etc.
 
 
-## Decomposition Tool - Lymph Node
+### Decomposition Tool - Lymph Node
 
 
 
-## Decomposition Tool - Spleen
+### Decomposition Tool - Spleen
 The spleen is situated principally in the left hypochondriac region, but its superior extremity extends into the epigastric region; it lies between the fundus of the stomach and the diaphragm. It is the largest of the ductless glands, and is of an oblong, flattened form, soft, of very friable consistence, highly vascular, and of a dark purplish color.
 
 The size and weight of the spleen are liable to very extreme variations at different periods of life, in different individuals, and in the same individual under different conditions. In the adult it is usually about 12 cm. in length, 7 cm. in breadth, and 3 or 4 cm. in thickness, and weighs about 200 grams
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Spleen.png)
 
-## Decomposition Tool – Spleen Tissue
+
+### Decomposition Tool – Spleen Tissue
 The Spleen
 
-
-## Decomposition Tool – Thoractic Duct
+### Decomposition Tool – Thoractic Duct
 The thoracic duct conveys the greater part of the lymph and chyle into the blood. It is the common trunk of all the lymphatic vessels of the body, excepting those on the right side of the head, neck, and thorax, and right upper extremity, the right lung, right side of the heart, and the convex surface of the liver. In the adult it varies in length from 38 to 45 cm. and extends from the second lumbar vertebra to the root of the neck. It begins in the abdomen by a triangular dilatation, the cisterna chyli, which is situated on the front of the body of the second lumbar vertebra, to the right side of and behind the aorta, by the side of the right crus of the diaphragm. 
 
-## Decomposition Tool – Thymus
+### Decomposition Tool – Thymus
 The thymus is a temporary organ, attaining its largest size at the time of puberty, when it ceases to grow, gradually dwindles, and almost disappears. If examined when its growth is most active, it will be found to consist of two lateral lobes placed in close contact along the middle line, situated partly in the thorax, partly in the neck, and extending from the fourth costal cartilage upward, as high as the lower border of the thyroid gland. 
 
 It is covered by the sternum, and by the origins of the Sternohyoidei and Sternothyreoidei. Below, it rests upon the pericardium, being separated from the aortic arch and great vessels by a layer of fascia. In the neck it lies on the front and sides of the trachea, behind the Sternohyoidei and Sternothyreoidei. The two lobes generally differ in size; they are occasionally united, so as to form a single mass; and sometimes separated by an intermediate lobe. The thymus is of a pinkish-gray color, soft, and lobulated on its surfaces. It is about 5 cm. in length, 4 cm. in breadth below, and about 6 mm. in thickness. At birth it weighs about 15 grams, at puberty it weighs about 35 grams; after this it gradually decreases to 25 grams at twenty-five years, less than 15 grams at sixty, and about 6 grams at seventy years.
 
-# Vascular System
+## Vascular System
 From the top-level vascular system view, one can observe the major components that comprise the system.  Below, one can see that the notation property of BioMight enabled.  When turned on, text descriptions and connecting lines are shown depicting the respective parts of the diagram.    
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VascularSystem.png)
@@ -664,12 +642,7 @@ From this view, one can also animate the model using the animate tool, or manipu
 
 For each of the components, the user will be able to enable, disable, or accent their view.  For instance, if one wishes to view only the veins, the artery view can be disabled.  If one wishes to accent a certain component, they can choose from a range of graphic effects in which one attention can be drawn.  
 
-
-
-
-
-
-## Decomposition Tool (Arteries/Veins)
+### Decomposition Tool (Arteries/Veins)
 If the user was to click on one of the arteries or veins in the model using the Decomposition Tool, an illustration presented below may be displayed, based on the theme configuration parameter.  
 
 In addition, one can apply effects to the model.  For instance, one can use a puncture tool to punch a hole in an artery and observe the effects.  From this detail level, one would be able to see the seepage of blood into the surrounding fluids, obviously, based on the configuration of the current model.
@@ -711,87 +684,83 @@ There will be a section of endothelium cells that surround the cell
 Get the, previous section, current section, and the forward section
 
 
-## The Pericardium
+### The Pericardium
 The inner sac, or serous pericardium, is a delicate membrane which lies within the fibrous sac and lines its walls; it is composed of a single layer of flattened cells resting on loose connective tissue. The heart invaginates the wall of the serous sac from above and behind, and practically obliterates its cavity, the space being merely a potential one.
 
-## The Heart 
+### The Heart 
 Clicking on the heart with the zoom tool opens a variety of illustrations produced through the application of various BioMight’s themes.
   
 
-## Cross Section Tool (Heart)
+### Cross Section Tool (Heart)
 While viewing the heart in detail mode, one can use the cross section tool to open a window to the organs inner workings.
 	
 	
-## Coronary Arteries
+### Coronary Arteries
 The coronary arteries are the network of blood vessels that carry oxygen- and nutrient-rich blood to the cardiac muscle tissue.  The blood leaving the left ventricle exits through the aorta, the body’s main artery. Two coronary arteries, referred to as the "left" and "right" coronary arteries, emerge from the beginning of the aorta, near the top of the heart.
+
 The initial segment of the left coronary artery is called the left main coronary. This blood vessel is approximately the width of a soda straw and is less than an inch long. It branches into two slightly smaller arteries: the left anterior descending coronary artery and the left circumflex coronary artery. The left anterior descending coronary artery is embedded in the surface of the front side of the heart. The left circumflex coronary artery circles around the left side of the heart and is embedded in the surface of the back of the heart.
 Just like branches on a tree, the coronary arteries branch into progressively smaller vessels. The larger vessels travel along the surface of the heart; however, the smaller branches penetrate the heart muscle. The smallest branches, called capillaries, are so narrow that the red blood cells must travel in single file. 
 
-
-## Superior Vena Cava
-
+### Superior Vena Cava
 The superior vena cava is one of the two main veins bringing de-oxygenated blood from the body to the heart. Veins from the head and upper body feed into the superior vena cava, which empties into the right atrium of the heart.
-Inferior Vena Cava
+
+### Inferior Vena Cava
 The inferior vena cava is one of the two main veins bringing de-oxygenated blood from the body to the heart. Veins from the legs and lower torso feed into the inferior vena cava, which empties into the right atrium of the heart.
 
-## Aorta
+### Aorta
 The aorta is the main trunk of a series of vessels which convey the oxygenated blood to the tissues of the body for their nutrition. It commences at the upper part of the left ventricle, where it is about 3 cm. in diameter, and after ascending for a short distance, arches backward and to the left side, over the root of the left lung; it then descends within the thorax on the left side of the vertebral column, passes into the abdominal cavity through the aortic hiatus in the diaphragm, and ends, considerably diminished in size (about 1.75 cm. in diameter), opposite the lower border of the fourth lumbar vertebra, by dividing into the right and left common iliac arteries. Hence it is described in several portions, viz., the ascending aorta, the arch of the aorta, and the descending aorta, which last is again divided into the thoracic and abdominal aortæ.
 
 
-## Pulmonary Artery
+### Pulmonary Artery
 The pulmonary artery is the vessel transporting de-oxygenated blood from the right ventricle to the lungs. A common misconception is that all arteries carry oxygen-rich blood. It is more appropriate to classify arteries as vessels carrying blood away from the heart.
-Pulmonary Vein
+
+###Pulmonary Vein
 The pulmonary vein is the vessel transporting oxygen-rich blood from the lungs to the left atrium. A common misconception is that all veins carry de-oxygenated blood. It is more appropriate to classify veins as vessels carrying blood to the heart.
 
-##Right Atrium
+### Right Atrium
 The right atrium receives de-oxygenated blood from the body through the superior vena cava (head and upper body) and inferior vena cava (legs and lower torso). The sinoatrial node sends an impulse that causes the cardiac muscle tissue of the atrium to contract in a coordinated, wave-like manner. The tricuspid valve, which separates the right atrium from the right ventricle, opens to allow the de-oxygenated blood collected in the right atrium to flow into the right ventricle.
 
-## Right Ventricle
-
+### Right Ventricle
 The right ventricle receives de-oxygenated blood as the right atrium contracts. The pulmonary valve leading into the pulmonary artery is closed, allowing the ventricle to fill with blood. Once the ventricles are full, they contract. As the right ventricle contracts, the tricuspid valve closes and the pulmonary valve opens. The closure of the tricuspid valve prevents blood from backing into the right atrium and the opening of the pulmonary valve allows the blood to flow into the pulmonary artery toward the lungs.
-## Left Atrium
 
+### Left Atrium
 The left atrium receives oxygenated blood from the lungs through the pulmonary vein. As the contraction triggered by the sinoatrial node progresses through the atria, the blood passes through the mitral valve into the left ventricle.
-## Left Ventricle
 
+### Left Ventricle
 The left ventricle receives oxygenated blood as the left atrium contracts. The blood passes through the mitral valve into the right ventricle. The aortic valve leading into the aorta is closed, allowing the ventricle to fill with blood. Once the ventricles are full, they contract. As the left ventricle contracts, the mitral valve closes and the aortic valve opens. The closure of the mitral valve prevents blood from backing into the left atrium and the opening of the aortic valve allows the blood to flow into the aorta and flow throughout the body.
-## Papillary Muscles
 
+### Papillary Muscles
 The papillary muscles attach to the lower portion of the interior wall of the ventricles. They connect to the chordae tendineae, which attach to the tricuspid valve in the right ventricle and the mitral valve in the left ventricle. The contraction of the papillary muscles opens these valves. When the papillary muscles relax, the valves close.
-##Chordae Tendineae
 
+### Chordae Tendineae
 The chordae tendineae are tendons linking the papillary muscles to the tricuspid valve in the right ventricle and the mitral valve in the left ventricle. As the papillary muscles contract and relax, the chordae tendineae transmit the resulting increase and decrease in tension to the respective valves, causing them to open and close. The chordae tendineae are string-like in appearance and are sometimes referred to as "heart strings."
-## Tricuspid Valve
 
+### Tricuspid Valve
 The tricuspid valve separates the right atrium from the right ventricle. It opens to allow the de-oxygenated blood collected in the right atrium to flow into the right ventricle. It closes as the right ventricle contracts, preventing blood from returning to the right atrium; thereby, forcing it to exit through the pulmonary valve into the pulmonary artery.
-## Mitral Value
 
+### Mitral Value
 The mitral valve separates the left atrium from the left ventricle. It opens to allow the oxygenated blood collected in the left atrium to flow into the left ventricle. It closes as the left ventricle contracts, preventing blood from returning to the left atrium; thereby, forcing it to exit through the aortic valve into the aorta.
-## Pulmonary Valve
 
+### Pulmonary Valve
 The pulmonary valve separates the right ventricle from the pulmonary artery. As the ventricles contract, it opens to allow the de-oxygenated blood collected in the right ventricle to flow to the lungs. It closes as the ventricles relax, preventing blood from returning to the heart.
-## Aortic Valve
 
+### Aortic Valve
 The aortic valve separates the left ventricle from the aorta. As the ventricles contract, it opens to allow the oxygenated blood collected in the left ventricle to flow throughout the body. It closes as the ventricles relax, preventing blood from returning to the heart.
-##Decomposition Tool – Pericardium
 
+### Decomposition Tool – Pericardium
 The pericardium is a conical fibro-serous sac, in which the heart and the roots of the great vessels are contained. It is placed behind the sternum and the cartilages of the third, fourth, fifth, sixth, and seventh ribs of the left side, in the mediastinal cavity. The Blood Composition Tool
 When the user drills into the vascular assembly, the Blood Composition Tool will be enabled.  Here, one can specify through configuration parameters, the concentration of the blood, from the serum albumin, to white and red blood cells.  
 
-## The Disease Tool
+### The Disease Tool
 There are several diseases that plague the vascular system, the number one being heart disease.  Using BioMight’s disease tool, one can clog an artery with plaques, wear down the heart muscles from a Staph infection, and apply a number of aliments.
-
 
 ### Cross Section Tool (Vascular)
 Shown below is a cross section representation of a vascular channel.   The user has annotated the channel with various elements from BioMight’s libraries to show what happens when an injury occurs.  Using the Pathogen tool, bacteria has been added and from the Cellular library, leukocytes have been added.   From the structure library, fibrin strands have been incorporated as well.  
 
-
-## Vessel Assembler
+### Vessel Assembler
 For our example, the user would select smooth muscle tissue and then drill down to the Vessels Assembler library.  From here, they can select the components they wish to include in their animation.
 
-
-
-# Muscular System
+## Muscular System
 BioMight has knowledge of each muscle, muscle groups, their interactions, and their location in the human composition.  Shown below is a representation of the muscle groups with BioMight’s notion mode, toggled on.    
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MuscularSystem.png)
@@ -799,17 +768,15 @@ BioMight has knowledge of each muscle, muscle groups, their interactions, and th
 ## Decomposition Tool- Head
 BioMight can render each of the facial muscles…
 
-
-
-## Decomposition Tool- The Arm
+### Decomposition Tool- The Arm
 Activation the tool in this component of BioMight opens a window 
 
 
-## Decomposition Tool – Muscle Tissue
+### Decomposition Tool – Muscle Tissue
 Using the Cross Section tool, one can drill down into the details of BioMight’s Muscle System model.  When activated, a library of views that allow one to choose the level of detail one wishes to use in their animation appears.  Using the BioMight animate one can animate the models, and the configuration engine can be used allow the user to change the colors and perspectives.
 	 
 
-# Respiratory System
+## Respiratory System
 The BioMight Respiratory System will allow one to view and interact with details of the respiratory system.  Shown below is a top-level view of the organs and structures that comprise the system.  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/RespiratorySystem.png)
@@ -818,46 +785,51 @@ The BioMight Respiratory System will allow one to view and interact with details
 Using BioMight’s Encyclopedia mode, one is delivered a plethora of information custom configured to the user’s level of expertise defined their profile, and stored as configuration parameters.   For example, the information delivered to the 
 
 
-## Decomposition Tool –Nose External
+### Decomposition Tool – Nose External
 BioMight presents an external view of the nose as it does with 
 
 
 
-## Decomposition Tool –Nose Internal
+### Decomposition Tool – Nose Internal
 BioMight presents an internal
 
 
-## Decomposition Tool – The Trachea
+### Decomposition Tool – The Trachea
 The trachea is a central conducting airway between the larynx and principal bronchi.  It is 4.5 inches long and ¾ inches in diameter. Consists of a supporting layer of connective and muscular tissue in which are embedded from16 to 20 U-shaped rings of hard cartilage that encircle the front of the tube.  
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Trachea.png)
 
 ## Decomposition Tool – Lungs
 Using the Cross Section tool…. The lungs are a pair of cone shaped, highly elastic and spongy organs located in the chest. They are the main organs of the respiratory system.  The lungs stretch from your collarbones down to the edge of your rib cage, and are composed of units called lobes.  The right lung has three lobes, while the left lung has only two.
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BronchiAll.png)
 
 The lungs are the essential organs of respiration; they are two in number, placed one on either side within the thorax, and separated from each other by the heart and other contents of the mediastinum. The substance of the lung is of a light, porous, spongy texture; it floats in water, and crepitates when handled, owing to the presence of air in the alveoli; it is also highly elastic; hence the retracted state of these organs when they are removed from the closed cavity of the thorax. The surface is smooth, shining, and marked out into numerous polyhedral areas, indicating the lobules of the organ: each of these areas is crossed by numerous lighter lines.
 
 Each lung is conical in shape, and presents for examination an apex, a base, three borders, and two surfaces.   4  The apex (apex pulmonis) is rounded, and extends into the root of the neck, reaching from 2.5 to 4 cm.. The base (basis pulmonis) is broad, concave, and rests upon the convex surface of the diaphragm, which separates the right lung from the right lobe of the liver, and the left lung from the left lobe of the liver, the stomach, and the spleen. Since the diaphragm extends higher on the right than on the left side, the concavity on the base of the right lung is deeper than that on the left. Laterally and behind, the base is bounded by a thin, sharp margin which projects for some distance into the phrenicocostal sinus of the pleura, between the lower ribs and the costal attachment of the diaphragm. 
 
-Part of a secondary lobule from the depth of a human lung, showing parts of several primary lobules. 1, bronchiole; 2, respiratory bronchiole; 3, alveolar duct; 4, atria; 5, alveolar sac; 6, alveolus or air cell: m, smooth muscle; a, branch pulmonary artery; v, branch pulmonary vein; s, septum between secondary lobules. Camera drawing of one 50 μ section. X 20 diameters. (Miller.) (See enlarged image)
-   Each bronchiole divides into two or more respiratory bronchioles, with scattered alveoli, and each of these again divides into several alveolar ducts, with a greater number of alveoli connected with them. Each alveolar duct is connected with a variable number of irregularly spherical spaces, which also possess alveoli, the atria. With each atrium a variable number (2–5) of alveolar sacs are connected which bear on all parts of their circumference alveoli or air sacs. (Miller.)   26  The alveoli are lined by a delicate layer of simple squamous epithelium, the cells of which are united at their edges by cement substance. Between the squames are here and there smaller, polygonal, nucleated cells. Outside the epithelial lining is a little delicate connective tissue containing numerous elastic fibers and a close net-work of blood capillaries, and forming a common wall to adjacent alveoli (Fig. 975).   27
+Part of a secondary lobule from the depth of a human lung, showing parts of several primary lobules. 1, bronchiole; 2, respiratory bronchiole; 3, alveolar duct; 4, atria; 5, alveolar sac; 6, alveolus or air cell: m, smooth muscle; a, branch pulmonary artery; v, branch pulmonary vein; s, septum between secondary lobules.
 
-Schematic longitudinal section of a primary lobule of the lung (anatomical unit); r. b., respiratory bronchiole; al. d., alveolar duct; at., atria; a. s., alveolar sac; a, alveolus or air cell; p. a.: pulmonary artery: p. v., pulmonary vein; l., lymphatic; l. n., lymph node. (Miller.) (See enlarged image)
- 
-Section of lung of pig embryo, 13 cm. long, showing the glandular character of the developing alveoli (J. M. Flint.) X 70. a. Interstitial connective tissue. b. A bronchial tube. c. An Alveolus. l. lymphatic clefts. q. Pleura. (See enlarged image)
-   The fetal lung resembles a gland in that the alveoli have a small lumen and are lined by cubical epithelium (Fig. 976). After the first respiration the alveoli become distended, and the epithelium takes on the characters described above.   28 Vessels and Nerves.—The pulmonary artery conveys the venous blood to the lungs; it divides into branches which accompany the bronchial tubes and end in a dense capillary net-work in the walls of the alveoli. In the lung the branches of the pulmonary artery are usually above and in front of a bronchial tube, the vein below.   29  The pulmonary capillaries form plexuses which lie immediately beneath the lining epithelium, in the walls and septa of the alveoli and of the infundibula. In the septa between the alveoli the capillary net-work forms a single layer. The capillaries form a very minute net-work, the meshes of which are smaller than the vessels themselves; their walls are also exceedingly thin. The arteries of neighboring lobules are independent of each other, but the veins freely anastomose.   30  
+   Each bronchiole divides into two or more respiratory bronchioles, with scattered alveoli, and each of these again divides into several alveolar ducts, with a greater number of alveoli connected with them. Each alveolar duct is connected with a variable number of irregularly spherical spaces, which also possess alveoli, the atria. With each atrium a variable number (2–5) of alveolar sacs are connected which bear on all parts of their circumference alveoli or air sacs. (Miller.)   26  The alveoli are lined by a delicate layer of simple squamous epithelium, the cells of which are united at their edges by cement substance. Between the squames are here and there smaller, polygonal, nucleated cells. Outside the epithelial lining is a little delicate connective tissue containing numerous elastic fibers and a close net-work of blood capillaries, and forming a common wall to adjacent alveoli 
+
+The fetal lung resembles a gland in that the alveoli have a small lumen and are lined by cubical epithelium (Fig. 976). After the first respiration the alveoli become distended, and the epithelium takes on the characters described above.   28 Vessels and Nerves.—The pulmonary artery conveys the venous blood to the lungs; it divides into branches which accompany the bronchial tubes and end in a dense capillary net-work in the walls of the alveoli. In the lung the branches of the pulmonary artery are usually above and in front of a bronchial tube, the vein below.   29  The pulmonary capillaries form plexuses which lie immediately beneath the lining epithelium, in the walls and septa of the alveoli and of the infundibula. In the septa between the alveoli the capillary net-work forms a single layer. The capillaries form a very minute net-work, the meshes of which are smaller than the vessels themselves; their walls are also exceedingly thin. The arteries of neighboring lobules are independent of each other, but the veins freely anastomose.   30  
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BronchiLobar.png)
 
 The pulmonary veins commence in the pulmonary capillaries, the radicles coalescing into larger branches which run through the substance of the lung, independently of the pulmonary arteries and bronchi. After freely communicating with other branches they form large vessels, which ultimately come into relation with the arteries and bronchial tubes, and accompany them to the hilus of the organ. Finally they open into the left atrium of the heart, conveying oxygenated blood to be distributed to all parts of the body by the aorta.   31  The bronchial arteries supply blood for the nutrition of the lung; they are derived from the thoracic aorta or from the upper aortic intercostal arteries, and, accompanying the bronchial tubes, are distributed to the bronchial glands and upon the walls of the larger bronchial tubes and pulmonary vessels. Those supplying the bronchial tubes form a capillary plexus in the muscular coat, from which branches are given off to form a second plexus in the mucous coat; this plexus communicates with small venous trunks that empty into the pulmonary veins. Others are distributed in the interlobular areolar tissue, and end partly in the deep, partly in the superficial, bronchial veins. 
 
 Lastly, some ramify upon the surface of the lung, beneath the pleura, where they form a capillary network.   32  The bronchial vein is formed at the root of the lung, receiving superficial and deep veins corresponding to branches of the bronchial artery. It does not, however, receive all the blood supplied by the artery, as some of it passes into the pulmonary veins. It ends on the right side in the azygos vein, and on the left side in the highest intercostal or in the accessory hemiazygos vein.   33  The lymphatics are described on page 718.   34 Nerves.—The lungs are supplied from the anterior and posterior pulmonary plexuses, formed chiefly by branches from the sympathetic and vagus. The filaments from these plexuses accompany the bronchial tubes, supplying efferent fibers to the bronchial muscle and afferent fibers to the bronchial mucous membrane and probably to the alveoli of the lung. Small ganglia are found upon these nerves.
-Decomposition Tool – Lung Bronchi & Brochioles
+
+###Decomposition Tool – Lung Bronchi & Brochioles
 BioMight presents an internal
 
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/SegmentalBronchi.png)
 	
-## Decomposition Tool – Alveoli
+### Decomposition Tool – Alveoli
 BioMight presents an internal
 
 
-# Nervous System
+## Nervous System
 The Nervous System may be view as two parts, central and peripheral, with the central nervous system containing the brain, and spinal cord and the peripheral connecting with the rest of the body. 
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/NervousSystem.png)
@@ -867,36 +839,28 @@ The nerves may be arranged in two groups, cerebrospinal and sympathetic.  The ce
 
 ## Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window
-The Brain – Decomposition Tool
-Clicking on the brain from the top-level Nervous System view activates the brain detail view.  Here one can view different representations of BioMight’s model.  The illustration in the upper portion show the brain colored coded by major brain structures.  In the illustration appearing below, the user has selected a monochrome color scheme and has added enabled the detailed notation option.  
 
+
+### The Brain – Decomposition Tool
+Clicking on the brain from the top-level Nervous System view activates the brain detail view.  Here one can view different representations of BioMight’s model.  The illustration in the upper portion show the brain colored coded by major brain structures.  In the illustration appearing below, the user has selected a monochrome color scheme and has added enabled the detailed notation option.  
 
 Appearing below are two other representations of BioMight’s Brain model.  In the top view, one has used the “realism” theme and applied the cross section tool elucidate the inner structures, while in the lower model, the usr
 
-
-
-
-## Nerves – Decomposition Tool
+### Nerves – Decomposition Tool
 Selecting a nerve in the top-level model with the Decomposition tool allows one to see a detailed composition of a nerve.  Please note below that the annotation option has been enabled, which points out the various components.  The theme selected for the view is “fantasy”.
 
-##Nerves – Decomposition Tool
+### Nerves – Decomposition Tool
 Use the Decomposition Tool, one can further drill down into the model, observing how information exchange occurs in the synapse.
-
-
-
 
 ### Disease Tool
 Utilizing BioMight’s Disease Tool one can affect the Nervous System with physical aliments and view representations of BioMight’s models under diseased state. 
 
 
-
-
-
-# Reproductive System
+## Reproductive System
 BioMight’s Lymphatic system top-level
 
 
-# Skeletal System
+## Skeletal System
 The general framework of the body is built up mainly of a series of bones, supplemented, however, in certain regions by pieces of cartilage; the bony part of the framework constitutes the skeleton.  In the skeleton of the adult there are 206 distinct bones.  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/SkeletalSystem.png)
@@ -929,13 +893,10 @@ Total  206
 ## Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window 
 
-
 ## Decomposition Tool - Cranium
 Using the Decomposition the tool, one can view the details of the skull.  One can further drill down into the mode by selecting the segments that are currently annotated.
 
-
-
-The occipital bone (Figs. 129, 130), situated at the back and lower part of the cranium, is trapezoid in shape and curved on itself. It is pierced by a large oval aperture, the foramen magnum, through which the cranial cavity communicates with the vertebral canal.
+The occipital bone, situated at the back and lower part of the cranium, is trapezoid in shape and curved on itself. It is pierced by a large oval aperture, the foramen magnum, through which the cranial cavity communicates with the vertebral canal.
 
 # The Vertebral Column
 
@@ -958,6 +919,7 @@ The Extremeties
 The Lower Extremity
 
 ## The Foot
+
 ### The Tarsus
 ### The Metatarsus
 ### The Phalanges
@@ -978,15 +940,12 @@ BioMight will allow the user to dive into the details of Bone structure.
 Using the Disease Tool in a Bone Cross section view, one can introduce Osteoporosis as shown below.   The tool allows one to view the results of the disease at the onset as well as when progressed.
 
 
+## Urinary System
 
+### Decomposition Tool – Kidney
+BioMight’s kidney model.   Consists of two million nephrons.    The kidneys are located on the dorsal body wall in the superior lumbar region (near the lower vertebral costa). The right kidney is slightly lower than the left kidney because of the liver's size and position. Usually, adipose capsules attach the kidneys to the retroperitoneam (the space behind the peritoneum). The kidneys are located on the posterior wall of the abdomen at waist level. Each kidney is roughly 10 cm long and 5 cm wide, and is encased in a fibrous outer capsule called the renal capsule.
 
-# Urinary System
-
-
-Decomposition Tool – Kidney
-BioMight’s kidney model.   Consists of two million nephrons.    The kidneys are located on the dorsal body wall in the superior lumbar region (near the lower vertebral costa). The right kidney is slightly lower than the left kidney because of the liver's size and position. Usually, adipose capsules attach the kidneys to the retroperitoneam (the space behind the peritoneum). 
- 
-The kidneys are located on the posterior wall of the abdomen at waist level. Each kidney is roughly 10 cm long and 5 cm wide, and is encased in a fibrous outer capsule called the renal capsule.
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Kidneys.png)
 
 ### Decomposition Tool – Kidney Substructures
 BioMight’s Kidney model
@@ -996,13 +955,6 @@ BioMight’s Kidney model
 BioMight’s kidney model
 
 
-
-
-
-
-
-
-
 Sense Organs
 The Eye
 BioMight’s eye model can be rendered in a variety of ways based on the configuration and phenotypes being expressed.  In this model, the shade of the eyes is set to blue and the rendering is using a female form.  BioMight eye model can also be displayed in a animation that shows the administration of medicine.
@@ -1010,40 +962,20 @@ BioMight’s eye model can be rendered in a variety of ways based on the configu
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Eyes.png)
 
-
-
-
 Decomposition Tool – The Eye Tissue
 Moving behind the external view, BioMight models can reveal the eye’s underlying details.  
 
 
-
-
-
-
-
-The Ear
+# The Ear
 BioMight’s Ear model..
 
 
-
-
-
-
-
-
-Skin, Hair & Nails
+# Skin, Hair & Nails
 Next, one c
 
 
 
-
-
-
-
-
-
-## BioMight Composite View
+# BioMight Composite View
 BioMight’s composite view allows one to view the body by component, rather than by system.  Whereas you have the ability to view each of BioMight’s individual systems, one can also view the collection of systems and how the relate symbiotically to each other.
 
 Using a configuration menu, one can interactively choose the components one wishes to see.  For instance, if one is viewing the head, one can enable the skull, the muscle, the arteries, and veins, to get a view of how they weave together to make a functioning unit.   Based on the level of abstraction one is currently viewing the option menu choices will adapt accordingly.

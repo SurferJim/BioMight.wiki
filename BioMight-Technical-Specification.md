@@ -41,6 +41,7 @@ Users will be able to set the background colors and patterns, lighting, etc. the
 ## Deployment Diagram
 Appearing below is a simplified deployment diagram.  It portrays the basic system architecture minus firewalls, redundancy, etc.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
 
 # BioMight 3D Modeling
 To build a precise model of the human body, we would have to replicate it atom by atom, process by process, and essentially we would end up with such an exact simulation that it would be a replica.  Fortunately, for BioMight to be successful, it will only need to generate displays that are aesthetically pleasing to the perceptibility of the human eye.  

@@ -299,6 +299,8 @@ After reaching the Endoplasmic Reticulum, she decides to run through the cavern.
 # DNA
 Release 1.0 of BioMight will offer a near complete representation of the DNA and its constituent components.  One can view the classic ladder representation of the Helix model, and if desired create a virtual avatar that runs up the phosphate backbone pointing out the ACGT mathematical equations along the way.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DNA.png)
+
 ## DNA System Scenario
 A biotech company executive wishes to convey how a new biomarker will assist hospitals and doctors in diagnosing prostate cancer.  A radiated compound which attaches to errant prostate produced proteins (ligand), needs to be described such that insurance companies and hospitals understand the test and how to administer it.
 

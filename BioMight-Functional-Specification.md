@@ -1,10 +1,3 @@
-
-# BioMight
-## The Might of Biological Simulations
-### Functional Specification
-
-
-
 # Introduction
 **BioMight** is an internet-based biological animation engine that allows users to build detailed, interactive 3D models of the human body.  The animations are customizable and storable, allowing one to build models that reflect the attributes of particular individuals.  BioMight provides all the components you need to build a biological world, and then provides the tools to travel through and explore it.
 
@@ -349,6 +342,16 @@ Release 1.0 of BioMight will allow users to set up their accounts.    These acco
 
 # PWD Reset
 PWD Reset will feature will allow the user to reset their account.  It will use a three question scenario where if the user provides the information they will be given access.   The reset option via email will also be available.
+
+
+
+
+
+
+### BioMight
+**The Might of Biological Simulations**
+**Functional Specification**
+
 
 
 

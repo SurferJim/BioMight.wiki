@@ -348,7 +348,7 @@ Shown below is a representation of hormone interaction in a compartmentalized vi
 
 
 
-Building in BioMight
+# Building in BioMight
 BioMight is capable of building a variety of renditions simulating biological elements and processes.  Shown below is an example graphic that could be produced utilizing BioMight.  This graphic displays the how our red and white blood cells are manufactured in the marrow of a bone.
 
 To build this animation, one would start with a blank slate choosing their desired background color, dimensions, etc. The bone appearing at the left would be selected from BioMight’s Skeletal System models.   The user would then apply the Cross section tool to open the model to reveal the details within the bone.    
@@ -357,16 +357,18 @@ The various cells; Neutrophil, Basophil, Red Blood Cells, etc would be selected 
 
 
 Each image that appears in BioMight will have its height and width coordinates for rendering such that it does not distort under view and so it can be displayed as it should be
-Systems Library
+
+# Systems Library
+
 The Systems Library offers one a view into the body’s major life support systems.  Each library offers a variety of pre-built templates that one can pick and choose from to build their animations.  Each of the images appearing the Systems Library top-level view can be activated from this page with the animate option.  If one were to select the respiratory system and click animate, the associated model would be loaded and an animation would spawn to life detailing a working model.  
 
 
-Technical Details:
+## Technical Details:
 Each System is defined by a BioSystem object.  A BioSystem object is comprised of a collection of BioOrgan, BioGland, or BioStructure objects.  For example the Respiratory system would be comprised of the nose, trachea, lungs, etc.    If one were to release a pathogen into any part of the BMSystem, it would adversely effect the collection, not just the component for which it initially bound.
 
 
 
-Digestive System
+# Digestive System
 BioMight’s Digestive System model contains elements such as the trachea, esophagus, stomach, gall bladder, and intestines.  BioMight will have the ability to render images of the system in its entirety with each organ or gland occupying their designated 3D position within the human form, as presented below, and will also allow one to zoom into the independent components.   
 
 At the System Level of abstraction, BioMight presents a 3D working system that bends, stretches, and mimics the movements of the actual system correlated from biological data.  BioMight’s engine maintains the positions of the heart, stomach, intestine, gall bladder, and other component in 3D virtual world. 
@@ -376,120 +378,90 @@ Configuration parameters such as body type, weight, hair color, gender, and even
 BioMight will be able to render biological events such as a pill being swallowed and absorbed into the body, or an event such a food being digested and transported through the digestive channel.  The Disease and Pathogen tools can also be applied at this level such that one can observe the effects on the system and render customized images.
 
 
-
-Decomposition Tool – Mouth
+## Decomposition Tool – Mouth
 Food enters the digestive system via the mouth, which is mucous membrane lined. The lips protect its outer opening, cheeks form lateral walls, hard palate and soft palate form anterior/posterior roof.  Floor is muscular tongue. Tongue has bony attachments (styloid process, hyoid bone) attached to floor of mouth by frenulum.  Posterior exit from mouth guarded by a ring of palatine/lingual tonsils. 
 
 Food is first processed (bitten off) by teeth, especially the anterior incisors. Suitably sized portions then retained in closed mouth and chewed or masticated (especially by cheek teeth, premolars, molars) aided by saliva Ducted salivary glands open at various points into mouth. This process involves teeth (muscles of mastication move jaws) and tongue (extrinsic and intrinsic muscles). Mechanical breakdown, plus some chemical (ptyalin, enzyme in saliva). Taste buds allow appreciation, also sample potential hazards (chemicals, toxins)
 
 
-
-
-
-
-
-
-Decomposition Tool - Pharynx
+## Decomposition Tool - Pharynx
 BioMight’s Pharynx model is assembled from the subcomponents such as; the Langue, Larynx, Epiglottis, nasal conchae, etc.    Each model is generated based on the phylogeny of the individual as well as other configurable elements.
 
 The pharynx is that part of the digestive tube which is placed behind the nasal cavities, mouth, and larynx. It is a musculomembranous tube, somewhat conical in form, with the base upward, and the apex downward, extending from the under surface of the skull to the level of the cricoid cartilage in front, and that of the sixth cervical vertebra behind. The cavity of the pharynx is about 12.5 cm. long, and broader in the transverse than in the antero-posterior diameter.
 
-
-
-
-
-
-
-
 BioMight will allow one to view the model of the Pharynx as a whole, or separate it into it views of the constituent components.  
 
 
-
-
-
-
-
-
-
-Decomposition Tool – Esophagus Organ
+## Decomposition Tool – Esophagus Organ
 The esophagus is a muscular canal, about 23 to 25 cm. long, extending from the pharynx to the stomach. It begins in the neck at the lower border of the cricoid cartilage, opposite the sixth cervical vertebra, descends along the front of the vertebral column, through the superior and posterior mediastina, passes through the diaphragm, and, entering the abdomen, ends at the cardiac orifice of the stomach, opposite the eleventh thoracic vertebra. 
-
-
-
 
 The general direction of the esophagus is vertical; but it presents two slight curves in its course. At its commencement it is placed in the middle line; but it inclines to the left side as far as the root of the neck, gradually passes to the middle line again at the level of the fifth thoracic vertebra, and finally deviates to the left as it passes forward to the esophageal hiatus in the diaphragm. The esophagus also presents antero-posterior flexures corresponding to the curvatures of the cervical and thoracic portions of the vertebral column. It is the narrowest part of the digestive tube, and is most contracted at its commencement, and at the point where it passes through the diaphragm.
 
-Virtual Coordinates
+## Virtual Coordinates
 Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },  
 
-Mesh Coordinates
+### Mesh Coordinates
 
-Hues & Saturation
+### Hues & Saturation
 Abstracting
 
-Decomposition Tool – Esophagus Tissue
+## Decomposition Tool – Esophagus Tissue
 BioMight’s Esophagus model allows one to abstract to the tissue level, where one can view the layers within the model.  The esophagus consists of several distinct layers.  Covering the outside is a thin fibrous covering, followed by a coat made of divided fibers of longitudinal muscle. A layer of transverse or circular muscular fibers follow.    
 
 Next, is the submucous coat or areolar layer which connects loosely the mucous and muscular coat.  It contains blood vessels, nerves, and mucous glands.  The eMuscularis mucosæ follows.  At the commencement of the esophagus, the eMuscularis mucosæ are absent, or only represented by a few scattered bundles; lower down it forms a considerable stratum.
 
 The Mucous membrane follows and has vessels and part of lymphoid nodules.  The esophageal glands (glandulæ æsophageæ) are small compound racemose glands of the mucous type: they are lodged in the submucous tissue, and each opens upon the surface by a long excretory duct.  Lastly, on the innermost layer, one finds Striated muscular fibers
 
-
-
-
-
 When BioMight constructs a representation of the layers, it works by “growing” the layers from sections and then assembling them into a working whole.  For instance, BioMight does not maintain a model of each individual cell that comprises the longitudinal muscle layer.  BioMight, upon analyzing the dimensions of the slide one is constructing, and taking into the considerations the user’s viewpoint, constructs the tissue as a collection of cells glued together, each dynamically generated based on the configuration parameters for the given model.
 
-  Virtual Coordinates
+### Virtual Coordinates
 Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },  
 
-Mesh Coordinates
+### Mesh Coordinates
 
-Hues & Saturation
-Abstracting
+### Hues & Saturation
 
-Decomposition Tool – Stomach
+### Abstracting
+
+
+## Decomposition Tool – Stomach
 The stomach is the most dilated part of the digestive tube, and is situated between the end of the esophagus and the beginning of the small intestine. It lies in the epigastric, umbilical, and left hypochondriac regions of the abdomen, and occupies a recess bounded by the upper abdominal viscera, and completed in front and on the left side by the anterior abdominal wall and the diaphragm.  
 
 The shape and position of the stomach are so greatly modified by changes within itself and in the surrounding viscera that no one form can be described as typical. The chief modifications are determined by (1) the amount of the stomach contents, (2) the stage which the digestive process has reached, (3) the degree of development of the gastric musculature, and (4) the condition of the adjacent intestines. It is, however, possible by comparing a series of stomachs to determine certain markings more or less common to all models.  
 
 
-
-
-
-
-
-The lesser Curvature
+### The lesser Curvature
 The lesser curvature extends between the cardiac and pyloric orifices and forms the right or posterior border of the stomach.
 
-The Greater Curvature
+### The Greater Curvature
 The greater curvature is directed mainly forward, and is four or five times as long as the lesser curvature. Starting from the cardiac orifice at the incisura cardiaca, it forms an arch backward, upward, and to the left; the highest point of the convexity is on a level with the sixth left costal cartilage.
 
-Lower Esophageal Sphincter
+### Lower Esophageal Sphincter
 The lower esophageal sphincter is directed
 
-Pylorus
+### Pylorus
 The pylorus is where the stomach and the duodenum meet
 
 
-Virtual Coordinates
+### Virtual Coordinates
 Abstracting at the Organ Level the Stomach occupies grid blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },    
 
-Mesh Coordinates
+### Mesh Coordinates
 
-Natural Hues
+### Natural Hues
 
 
-Virtual Coordinates
+### Virtual Coordinates
 Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },  
 
-Mesh Coordinates
+### Mesh Coordinates
 
-Hues & Saturation
-Abstracting
+### Hues & Saturation
+
+### Abstracting
 
 
-Decomposition Tool – Stomach Tissue
+## Decomposition Tool – Stomach Tissue
 BioMight’s stomach lining is comprised of a mixture of tissues just as in a real life. The three major muscular layers; the longitudinal, the circular, and the oblique, as well as the detail in the gastric folds are renderable by BioMight.
 
 The layers of in a rendering are created based on parameters defined for the Stomach model.  By default, BioMight creates the layers based on anatomical data.  The user has the ability to adjust the configuration parameters such that the walls thickness can be increased or reduced as is seen when afflicted with disease or a genetic mutation.
@@ -498,154 +470,103 @@ Each layer in the stomach model is created as a separate unit.  The association 
 
 The stomach’s surface is thrown into some 3.5 million gastric pits.
 
-
-
- 
-
-
-Virtual Coordinates
+### Virtual Coordinates
 Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },  
 
-Mesh Coordinates
+### Mesh Coordinates
 
-Hues & Saturation
-Abstracting 
-Decomposition Tool – Small Intestine
+### Hues & Saturation
+
+### Abstracting 
+
+## Decomposition Tool – Small Intestine
 The small intestine is a convoluted tube, extending from the pylorus to the colic valve, where it ends in the large intestine. It is about 7 meters long and gradually diminishes in size from its commencement to its termination. It is contained in the central and lower part of the abdominal cavity, and is surrounded above and at the sides by the large intestine; a portion of it extends below the superior aperture of the pelvis and lies in front of the rectum. It is in relation, in front, with the greater omentum and abdominal parietes, and is connected to the vertebral column by a fold of peritoneum, the mesentery. The small intestine is divisible into three portions: the duodenum, the jejunum, and the ileum. 
 
-
-
-
-
-
-
-The duodenum
+### The duodenum
 The Duodenum has received its name from being about equal in length to the breadth of twelve fingers (25 cm.). It is the shortest, the widest, and the most fixed part of the small intestine, and has no mesentery, being only partially covered by peritoneum. Its course presents a remarkable curve, somewhat of the shape of an imperfect circle, so that its termination is not far removed from its starting-point.
 
-The jejunum 
+### The jejunum 
 The Jejunum is wider, its diameter being about 4 cm, and is thicker, more vascular, and of a deeper color than the ileum, so that a given length weighs more. The circular folds (valvulæ conniventes) of its mucous membrane are large and thickly set, and its villi are larger than in the ileum. The aggregated lymph nodules are almost absent in the upper part of the jejunum, and in the lower part are less frequently found than in the ileum, and are smaller and tend to assume a circular form. By grasping the jejunum between the finger and thumb the circular folds can be felt through the walls of the gut; these being absent in the lower part of the ileum, it is possible in this way to distinguish the upper from the lower part of the small intestine.
 
 
-The ileum
+### The ileum
 The ileum is narrower, its diameter being 3.75 cm., and its coats thinner and less vascular than those of the jejunum. It possesses but few circular folds, and they are small and disappear entirely toward its lower end, but aggregated lymph nodules (Peyer’s patches) are larger and more numerous. The jejunum for the most part occupies the umbilical and left iliac regions, while the ileum occupies chiefly the umbilical, hypogastric, right iliac, and pelvic regions. 
 
 The remainder of the small intestine from the end of the duodenum is named jejunum and ileum; the former term being given to the upper two-fifths and the latter to the lower three-fifths. There is no morphological line of distinction between the two, and the division is arbitrary; but at the same time the character of the intestine gradually undergoes a change from the commencement of the jejunum to the end of the ileum, so that a portion of the bowel taken from these two situations would present characteristic and marked differences.
 
 
-Virtual Coordinates
+### Virtual Coordinates
 Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },  
 
-Mesh Coordinates
+### Mesh Coordinates
 The Stomach model consists of ------------- data points….
-Hues & Saturation
-Abstracting 
-Cross Section Tool – Intestine Tissue
+
+###Hues & Saturation
+
+###Abstracting 
+
+###Cross Section Tool – Intestine Tissue
+
 Diving into BioMight’s intestinal model at the substructure layer of abstraction reveals the five layers of tissue wound together just as in the human body.
 
 
+### Decomposition Tool – Intestine Tissue
+
+###Diving into BioMight’s intestinal model 
 
 
-
-
-
-
-Decomposition Tool – Intestine Tissue
-Diving into BioMight’s intestinal model 
-
-
-
-
-
-
-Decomposition Tool – Large Intestine
+## Decomposition Tool – Large Intestine
 The large intestine extends from the end of the ileum to the anus. It is about 1.5 meters long, being one-fifth of the whole extent of the intestinal canal. Its caliber is largest at its commencement at the cecum, and gradually diminishes as far as the rectum, where there is a dilatation of considerable size just above the anal canal. It differs from the small intestine in its greater caliber, its more fixed position, its sacculated form, and in possessing certain appendages to its external coat, the appendices epiploicæ. Further, its longitudinal muscular fibers do not form a continuous layer around the gut, but are arranged in three longitudinal bands or tæniæ.
 
-
-
-
-
-The Cecum
+## The Cecum
 The Duodenum has 
 
-The Colon
+## The Colon
 The Duodenum has 
 
-
-The Rectum
+##The Rectum
 The Duodenum has 
 
-
-The Anal Canal
+## The Anal Canal
 The Duodenum has 
 
-Decomposition Tool – Liver
+## Decomposition Tool – Liver
 The liver is the largest gland of the body, weighing 1200 -1600 g, it is wedge-shaped, and covered by a network of connective tissue (Glisson's capsule).  Situated in the upper right portion of the abdominal cavity, the liver is divided by fissures (fossae) into four lobes: the right (the largest lobe), left, quadrate and caudate lobes. 
 It is connected to the diaphragm and abdominal walls by five ligaments: the membranous falciform (also separates the right and left lobes), coronary, right and left triangular ligaments, and the fibrous round ligament (which is derived from the embryonic umbilical vein).  
 
-
-	
-
-
-
-
-
-Decomposition Tool – Liver Tissue
+## Decomposition Tool – Liver Tissue
 Abstracting to the tissue layer, one can see the substructures that make up the organ such as; the Bile Duct, the Portal vein branch, the hepatic artery branch, and hepatic tissue.  BioMight uses the patterns that occur in nature to generate its renderings.  
 
 
 
-
-
-
-
-Decomposition Tool – Gall Bladder
+## Decomposition Tool – Gall Bladder
 BioMight’s Gall Bladder is comprised of 
 
 
 
-
-
-
-
-
-
-
-Decomposition Tool – Pancreas
+## Decomposition Tool – Pancreas
 The pancreas is a compound racemose gland, analogous in its structures to the salivary glands, though softer and less compactly arranged than those organs. Its secretion, the pancreatic juice, carried by the pancreatic duct to the duodenum, is an important digestive fluid. In addition the pancreas has an important internal secretion, probably elaborated by the cells of Langerhans, which is taken up by the blood stream and is concerned with sugar metabolism. 
 
 It is long and irregularly prismatic in shape; its right extremity, being broad, is called the head, and is connected to the main portion of the organ, or body, by a slight constriction, the neck; while its left extremity gradually tapers to form the tail. It is situated transversely across the posterior wall of the abdomen, at the back of the epigastric and left hypochondriac regions. Its length varies from 12.5 to 15 cm., and its weight from 60 to 100 gm.
 
 
-
-
-
-Decomposition Tool – Pancreas Substructures
+## Decomposition Tool – Pancreas Substructures
 Going even deeper into the pancreas, we see the underlying structures called acini.  As the pancreas is an exocrine organ, it is exuding various chemicals out of its innards.  
 
 
-
-
-
-
-Endocrine System
+## Endocrine System
 For our example, one wishes to work with Endocrine System library.  A view will appear that displays the components of selected system.  From here, one can further drill down into the individual organs and glands or interact with the entire model.   
 
 Here, one is examining pancreatic functioning.  As one scrolls over the parts, the details associated with each appears in the details window appearing at the base of the page providing access to the next level of abstraction.
 
 
-
-
-Decomposition Tool – Adrenal Gland
+## Decomposition Tool – Adrenal Gland
 The pair of adrenal glands are located on top of both kidneys. Adrenal glands work hand-in-hand with the hypothalamus and pituitary gland.
 
 
+Can we scan the images in?  Apply an algorithm to render them?  Grab the Biological data points from the Adam project.  
 
-
-
-
-
-**** can we scan the images in?  Apply an algorithm to render them?  Grab the Biological data points from the Adam project.  
-Decomposition Tool –Hypothalamus
+## Decomposition Tool – Hypothalamus
 BioMight’s 
 
 
@@ -654,22 +575,12 @@ BioMight’s
 
 
 
-Decomposition Tool –Hypothalamus Structures
+## Decomposition Tool – Hypothalamus Structures
 BioMight’s 
 
 
 
-
-
-Decomposition Tool –Pituitary
-BioMight’s 
-
-
-
-
-
-
-Decomposition Tool –Pituitary Structures
+## Decomposition Tool –Pituitary
 BioMight’s 
 
 
@@ -677,7 +588,12 @@ BioMight’s
 
 
 
-Decomposition Tool – Thyroid 
+## Decomposition Tool –Pituitary Structures
+BioMight’s 
+
+
+
+## Decomposition Tool – Thyroid 
 BioMight’s 
 
 
@@ -685,104 +601,60 @@ BioMight’s
 
 
 
-Decomposition Tool – Thyroid Tissue
+## Decomposition Tool – Thyroid Tissue
+BioMight’s 
+
+
+
+## Decomposition Tool – ParaThyroids
+BioMight’s 
+
+
+## Decomposition Tool – Testis Gland
 BioMight’s 
 
 
 
 
-
-
-Decomposition Tool – ParaThyroids
+## Decomposition Tool – Ovary
 BioMight’s 
 
 
 
+# Pathways, Processes and Cascades
 
 
 
-Decomposition Tool – Testis Gland
-BioMight’s 
-
-
-
-
-
-
-Decomposition Tool – Ovary
-BioMight’s 
-
-
-
-
-
-
-
-
-Pathways, Processes and Cascades
-
-
-
-Lymphatic System
+# Lymphatic System
 BioMight’s Lymphatic system top-level view allows one to see the major components of the system.  Shown below is a presentation of BioMight’s ------ theme.  Also, in this theme, the user has applied BioMight’s Phenotype tool to select a middle aged Caucasian woman,  with dark brown hair. The Phenotype tool allows one to select items such as gender, age, ethnicity, body type, metabolism, etc.
 
 
+## Decomposition Tool - Lymph Node
 
 
 
- 
-Decomposition Tool - Lymph Node
-
-
-
-
-
-
-
-Decomposition Tool - Spleen
+## Decomposition Tool - Spleen
 The spleen is situated principally in the left hypochondriac region, but its superior extremity extends into the epigastric region; it lies between the fundus of the stomach and the diaphragm. It is the largest of the ductless glands, and is of an oblong, flattened form, soft, of very friable consistence, highly vascular, and of a dark purplish color.
 
 The size and weight of the spleen are liable to very extreme variations at different periods of life, in different individuals, and in the same individual under different conditions. In the adult it is usually about 12 cm. in length, 7 cm. in breadth, and 3 or 4 cm. in thickness, and weighs about 200 grams
 
 
-
-
-
-
-
-Decomposition Tool – Spleen Tissue
+## Decomposition Tool – Spleen Tissue
 The Spleen
 
 
-
-
-
-
-
-Decomposition Tool – Thoractic Duct
+## Decomposition Tool – Thoractic Duct
 The thoracic duct conveys the greater part of the lymph and chyle into the blood. It is the common trunk of all the lymphatic vessels of the body, excepting those on the right side of the head, neck, and thorax, and right upper extremity, the right lung, right side of the heart, and the convex surface of the liver. In the adult it varies in length from 38 to 45 cm. and extends from the second lumbar vertebra to the root of the neck. It begins in the abdomen by a triangular dilatation, the cisterna chyli, which is situated on the front of the body of the second lumbar vertebra, to the right side of and behind the aorta, by the side of the right crus of the diaphragm. 
 
-
-
-
-
-
-
-Decomposition Tool – Thymus
+## Decomposition Tool – Thymus
 The thymus is a temporary organ, attaining its largest size at the time of puberty, when it ceases to grow, gradually dwindles, and almost disappears. If examined when its growth is most active, it will be found to consist of two lateral lobes placed in close contact along the middle line, situated partly in the thorax, partly in the neck, and extending from the fourth costal cartilage upward, as high as the lower border of the thyroid gland. 
 
 It is covered by the sternum, and by the origins of the Sternohyoidei and Sternothyreoidei. Below, it rests upon the pericardium, being separated from the aortic arch and great vessels by a layer of fascia. In the neck it lies on the front and sides of the trachea, behind the Sternohyoidei and Sternothyreoidei. The two lobes generally differ in size; they are occasionally united, so as to form a single mass; and sometimes separated by an intermediate lobe. The thymus is of a pinkish-gray color, soft, and lobulated on its surfaces. It is about 5 cm. in length, 4 cm. in breadth below, and about 6 mm. in thickness. At birth it weighs about 15 grams, at puberty it weighs about 35 grams; after this it gradually decreases to 25 grams at twenty-five years, less than 15 grams at sixty, and about 6 grams at seventy years.
 
-
-
-
-Vascular System
+# Vascular System
 From the top-level vascular system view, one can observe the major components that comprise the system.  Below, one can see that the notation property of BioMight enabled.  When turned on, text descriptions and connecting lines are shown depicting the respective parts of the diagram.    
 
 From this view, one can also animate the model using the animate tool, or manipulate its orientation in 3D space, or even use the Sizing tool to affect the representations dimensions.  
-
-
-
 
 For each of the components, the user will be able to enable, disable, or accent their view.  For instance, if one wishes to view only the veins, the artery view can be disabled.  If one wishes to accent a certain component, they can choose from a range of graphic effects in which one attention can be drawn.  
 
@@ -791,33 +663,20 @@ For each of the components, the user will be able to enable, disable, or accent 
 
 
 
-
-
-Decomposition Tool (Arteries/Veins)
+## Decomposition Tool (Arteries/Veins)
 If the user was to click on one of the arteries or veins in the model using the Decomposition Tool, an illustration presented below may be displayed, based on the theme configuration parameter.  
-
-
 
 In addition, one can apply effects to the model.  For instance, one can use a puncture tool to punch a hole in an artery and observe the effects.  From this detail level, one would be able to see the seepage of blood into the surrounding fluids, obviously, based on the configuration of the current model.
 Using the syringe tool, one can also affect the working model by injecting substances into the model.  Whether these, be poisons, toxins, medicines, pharmaceuticals.
 
-
 By choosing another theme in combination with the Decomposition tool and Cross Section tool, one can get also get a view similar to the one depicted below.
 
 
-
-
-
-
-
-
-Fly Through Tool 
+## Fly Through Tool 
 Using the FlyThrough Tool, one can dynamically change the view perspective.  Activating this tool and then clicking on the artery or vein subsystems will changing the perspective from outside to within, allowing one enter the vessel assembly and traverse the system.
 
 
-
-
-Travel the Vascular System
+### Travel the Vascular System
 Every component knows where it is
 The cell will know where it is. 
 The Component should keep its semantic tree within it
@@ -846,192 +705,135 @@ There will be a section of endothelium cells that surround the cell
 Get the, previous section, current section, and the forward section
 
 
-
-
-The Pericardium
+## The Pericardium
 The inner sac, or serous pericardium, is a delicate membrane which lies within the fibrous sac and lines its walls; it is composed of a single layer of flattened cells resting on loose connective tissue. The heart invaginates the wall of the serous sac from above and behind, and practically obliterates its cavity, the space being merely a potential one.
-The Heart 
+
+## The Heart 
 Clicking on the heart with the zoom tool opens a variety of illustrations produced through the application of various BioMight’s themes.
   
 
-
-
-
-
-
-Cross Section Tool (Heart)
+## Cross Section Tool (Heart)
 While viewing the heart in detail mode, one can use the cross section tool to open a window to the organs inner workings.
 	
 	
-
-
-
-
-Coronary Arteries
+## Coronary Arteries
 The coronary arteries are the network of blood vessels that carry oxygen- and nutrient-rich blood to the cardiac muscle tissue.  The blood leaving the left ventricle exits through the aorta, the body’s main artery. Two coronary arteries, referred to as the "left" and "right" coronary arteries, emerge from the beginning of the aorta, near the top of the heart.
 The initial segment of the left coronary artery is called the left main coronary. This blood vessel is approximately the width of a soda straw and is less than an inch long. It branches into two slightly smaller arteries: the left anterior descending coronary artery and the left circumflex coronary artery. The left anterior descending coronary artery is embedded in the surface of the front side of the heart. The left circumflex coronary artery circles around the left side of the heart and is embedded in the surface of the back of the heart.
 Just like branches on a tree, the coronary arteries branch into progressively smaller vessels. The larger vessels travel along the surface of the heart; however, the smaller branches penetrate the heart muscle. The smallest branches, called capillaries, are so narrow that the red blood cells must travel in single file. 
-Superior Vena Cava
+
+
+## Superior Vena Cava
+
 The superior vena cava is one of the two main veins bringing de-oxygenated blood from the body to the heart. Veins from the head and upper body feed into the superior vena cava, which empties into the right atrium of the heart.
 Inferior Vena Cava
 The inferior vena cava is one of the two main veins bringing de-oxygenated blood from the body to the heart. Veins from the legs and lower torso feed into the inferior vena cava, which empties into the right atrium of the heart.
-Aorta
+
+## Aorta
 The aorta is the main trunk of a series of vessels which convey the oxygenated blood to the tissues of the body for their nutrition. It commences at the upper part of the left ventricle, where it is about 3 cm. in diameter, and after ascending for a short distance, arches backward and to the left side, over the root of the left lung; it then descends within the thorax on the left side of the vertebral column, passes into the abdominal cavity through the aortic hiatus in the diaphragm, and ends, considerably diminished in size (about 1.75 cm. in diameter), opposite the lower border of the fourth lumbar vertebra, by dividing into the right and left common iliac arteries. Hence it is described in several portions, viz., the ascending aorta, the arch of the aorta, and the descending aorta, which last is again divided into the thoracic and abdominal aortæ.
 
 
-Pulmonary Artery
+## Pulmonary Artery
 The pulmonary artery is the vessel transporting de-oxygenated blood from the right ventricle to the lungs. A common misconception is that all arteries carry oxygen-rich blood. It is more appropriate to classify arteries as vessels carrying blood away from the heart.
 Pulmonary Vein
 The pulmonary vein is the vessel transporting oxygen-rich blood from the lungs to the left atrium. A common misconception is that all veins carry de-oxygenated blood. It is more appropriate to classify veins as vessels carrying blood to the heart.
-Right Atrium
+
+##Right Atrium
 The right atrium receives de-oxygenated blood from the body through the superior vena cava (head and upper body) and inferior vena cava (legs and lower torso). The sinoatrial node sends an impulse that causes the cardiac muscle tissue of the atrium to contract in a coordinated, wave-like manner. The tricuspid valve, which separates the right atrium from the right ventricle, opens to allow the de-oxygenated blood collected in the right atrium to flow into the right ventricle.
-Right Ventricle
+
+## Right Ventricle
+
 The right ventricle receives de-oxygenated blood as the right atrium contracts. The pulmonary valve leading into the pulmonary artery is closed, allowing the ventricle to fill with blood. Once the ventricles are full, they contract. As the right ventricle contracts, the tricuspid valve closes and the pulmonary valve opens. The closure of the tricuspid valve prevents blood from backing into the right atrium and the opening of the pulmonary valve allows the blood to flow into the pulmonary artery toward the lungs.
-Left Atrium
+## Left Atrium
+
 The left atrium receives oxygenated blood from the lungs through the pulmonary vein. As the contraction triggered by the sinoatrial node progresses through the atria, the blood passes through the mitral valve into the left ventricle.
-Left Ventricle
+## Left Ventricle
+
 The left ventricle receives oxygenated blood as the left atrium contracts. The blood passes through the mitral valve into the right ventricle. The aortic valve leading into the aorta is closed, allowing the ventricle to fill with blood. Once the ventricles are full, they contract. As the left ventricle contracts, the mitral valve closes and the aortic valve opens. The closure of the mitral valve prevents blood from backing into the left atrium and the opening of the aortic valve allows the blood to flow into the aorta and flow throughout the body.
-Papillary Muscles
+## Papillary Muscles
+
 The papillary muscles attach to the lower portion of the interior wall of the ventricles. They connect to the chordae tendineae, which attach to the tricuspid valve in the right ventricle and the mitral valve in the left ventricle. The contraction of the papillary muscles opens these valves. When the papillary muscles relax, the valves close.
-Chordae Tendineae
+##Chordae Tendineae
+
 The chordae tendineae are tendons linking the papillary muscles to the tricuspid valve in the right ventricle and the mitral valve in the left ventricle. As the papillary muscles contract and relax, the chordae tendineae transmit the resulting increase and decrease in tension to the respective valves, causing them to open and close. The chordae tendineae are string-like in appearance and are sometimes referred to as "heart strings."
-Tricuspid Valve
+## Tricuspid Valve
+
 The tricuspid valve separates the right atrium from the right ventricle. It opens to allow the de-oxygenated blood collected in the right atrium to flow into the right ventricle. It closes as the right ventricle contracts, preventing blood from returning to the right atrium; thereby, forcing it to exit through the pulmonary valve into the pulmonary artery.
-Mitral Value
+## Mitral Value
+
 The mitral valve separates the left atrium from the left ventricle. It opens to allow the oxygenated blood collected in the left atrium to flow into the left ventricle. It closes as the left ventricle contracts, preventing blood from returning to the left atrium; thereby, forcing it to exit through the aortic valve into the aorta.
-Pulmonary Valve
+## Pulmonary Valve
+
 The pulmonary valve separates the right ventricle from the pulmonary artery. As the ventricles contract, it opens to allow the de-oxygenated blood collected in the right ventricle to flow to the lungs. It closes as the ventricles relax, preventing blood from returning to the heart.
-Aortic Valve
+## Aortic Valve
+
 The aortic valve separates the left ventricle from the aorta. As the ventricles contract, it opens to allow the oxygenated blood collected in the left ventricle to flow throughout the body. It closes as the ventricles relax, preventing blood from returning to the heart.
-Decomposition Tool – Pericardium
+##Decomposition Tool – Pericardium
+
 The pericardium is a conical fibro-serous sac, in which the heart and the roots of the great vessels are contained. It is placed behind the sternum and the cartilages of the third, fourth, fifth, sixth, and seventh ribs of the left side, in the mediastinal cavity. The Blood Composition Tool
 When the user drills into the vascular assembly, the Blood Composition Tool will be enabled.  Here, one can specify through configuration parameters, the concentration of the blood, from the serum albumin, to white and red blood cells.  
 
-
-The Disease Tool
+## The Disease Tool
 There are several diseases that plague the vascular system, the number one being heart disease.  Using BioMight’s disease tool, one can clog an artery with plaques, wear down the heart muscles from a Staph infection, and apply a number of aliments.
 
 
-
-
-
-
-
-
-Cross Section Tool (Vascular)
+### Cross Section Tool (Vascular)
 Shown below is a cross section representation of a vascular channel.   The user has annotated the channel with various elements from BioMight’s libraries to show what happens when an injury occurs.  Using the Pathogen tool, bacteria has been added and from the Cellular library, leukocytes have been added.   From the structure library, fibrin strands have been incorporated as well.  
 
 
-
-
-
-
-Vessel Assembler
+## Vessel Assembler
 For our example, the user would select smooth muscle tissue and then drill down to the Vessels Assembler library.  From here, they can select the components they wish to include in their animation.
 
 
 
-Muscular System
+# Muscular System
 BioMight has knowledge of each muscle, muscle groups, their interactions, and their location in the human composition.  Shown below is a representation of the muscle groups with BioMight’s notion mode, toggled on.    
 
 
-
-
-Decomposition Tool- Head
+## Decomposition Tool- Head
 BioMight can render each of the facial muscles…
 
 
 
-Decomposition Tool- The Arm
+## Decomposition Tool- The Arm
 Activation the tool in this component of BioMight opens a window 
 
 
-
-
-
-
-
-
-
-
-
-
-
-Decomposition Tool – Muscle Tissue
+## Decomposition Tool – Muscle Tissue
 Using the Cross Section tool, one can drill down into the details of BioMight’s Muscle System model.  When activated, a library of views that allow one to choose the level of detail one wishes to use in their animation appears.  Using the BioMight animate one can animate the models, and the configuration engine can be used allow the user to change the colors and perspectives.
 	 
 
-
-
-
-
-Respiratory System
+# Respiratory System
 The BioMight Respiratory System will allow one to view and interact with details of the respiratory system.  Shown below is a top-level view of the organs and structures that comprise the system.  
 
-
-
-
-
-
-Encyclopedia Tool 
+## Encyclopedia Tool 
 Using BioMight’s Encyclopedia mode, one is delivered a plethora of information custom configured to the user’s level of expertise defined their profile, and stored as configuration parameters.   For example, the information delivered to the 
 
 
-
-Decomposition Tool –Nose External
+## Decomposition Tool –Nose External
 BioMight presents an external view of the nose as it does with 
 
 
 
-
-
-
-
-
-
-Decomposition Tool –Nose Internal
+## Decomposition Tool –Nose Internal
 BioMight presents an internal
 
 
-
-
-
-
-
-
-Decomposition Tool – The Trachea
+## Decomposition Tool – The Trachea
 The trachea is a central conducting airway between the larynx and principal bronchi.  It is 4.5 inches long and ¾ inches in diameter. Consists of a supporting layer of connective and muscular tissue in which are embedded from16 to 20 U-shaped rings of hard cartilage that encircle the front of the tube.  
 
-
-
-
-
-Decomposition Tool – Lungs
+## Decomposition Tool – Lungs
 Using the Cross Section tool…. The lungs are a pair of cone shaped, highly elastic and spongy organs located in the chest. They are the main organs of the respiratory system.  The lungs stretch from your collarbones down to the edge of your rib cage, and are composed of units called lobes.  The right lung has three lobes, while the left lung has only two.
 
 The lungs are the essential organs of respiration; they are two in number, placed one on either side within the thorax, and separated from each other by the heart and other contents of the mediastinum. The substance of the lung is of a light, porous, spongy texture; it floats in water, and crepitates when handled, owing to the presence of air in the alveoli; it is also highly elastic; hence the retracted state of these organs when they are removed from the closed cavity of the thorax. The surface is smooth, shining, and marked out into numerous polyhedral areas, indicating the lobules of the organ: each of these areas is crossed by numerous lighter lines.
 
+Each lung is conical in shape, and presents for examination an apex, a base, three borders, and two surfaces.   4  The apex (apex pulmonis) is rounded, and extends into the root of the neck, reaching from 2.5 to 4 cm.. The base (basis pulmonis) is broad, concave, and rests upon the convex surface of the diaphragm, which separates the right lung from the right lobe of the liver, and the left lung from the left lobe of the liver, the stomach, and the spleen. Since the diaphragm extends higher on the right than on the left side, the concavity on the base of the right lung is deeper than that on the left. Laterally and behind, the base is bounded by a thin, sharp margin which projects for some distance into the phrenicocostal sinus of the pleura, between the lower ribs and the costal attachment of the diaphragm. 
 
-
-
-
-
- Each lung is conical in shape, and presents for examination an apex, a base, three borders, and two surfaces.   4  The apex (apex pulmonis) is rounded, and extends into the root of the neck, reaching from 2.5 to 4 cm.. The base (basis pulmonis) is broad, concave, and rests upon the convex surface of the diaphragm, which separates the right lung from the right lobe of the liver, and the left lung from the left lobe of the liver, the stomach, and the spleen. Since the diaphragm extends higher on the right than on the left side, the concavity on the base of the right lung is deeper than that on the left. Laterally and behind, the base is bounded by a thin, sharp margin which projects for some distance into the phrenicocostal sinus of the pleura, between the lower ribs and the costal attachment of the diaphragm. 
-
-
-
-
-
-
-FIG. 974– Part of a secondary lobule from the depth of a human lung, showing parts of several primary lobules. 1, bronchiole; 2, respiratory bronchiole; 3, alveolar duct; 4, atria; 5, alveolar sac; 6, alveolus or air cell: m, smooth muscle; a, branch pulmonary artery; v, branch pulmonary vein; s, septum between secondary lobules. Camera drawing of one 50 μ section. X 20 diameters. (Miller.) (See enlarged image)
+Part of a secondary lobule from the depth of a human lung, showing parts of several primary lobules. 1, bronchiole; 2, respiratory bronchiole; 3, alveolar duct; 4, atria; 5, alveolar sac; 6, alveolus or air cell: m, smooth muscle; a, branch pulmonary artery; v, branch pulmonary vein; s, septum between secondary lobules. Camera drawing of one 50 μ section. X 20 diameters. (Miller.) (See enlarged image)
    Each bronchiole divides into two or more respiratory bronchioles, with scattered alveoli, and each of these again divides into several alveolar ducts, with a greater number of alveoli connected with them. Each alveolar duct is connected with a variable number of irregularly spherical spaces, which also possess alveoli, the atria. With each atrium a variable number (2–5) of alveolar sacs are connected which bear on all parts of their circumference alveoli or air sacs. (Miller.)   26  The alveoli are lined by a delicate layer of simple squamous epithelium, the cells of which are united at their edges by cement substance. Between the squames are here and there smaller, polygonal, nucleated cells. Outside the epithelial lining is a little delicate connective tissue containing numerous elastic fibers and a close net-work of blood capillaries, and forming a common wall to adjacent alveoli (Fig. 975).   27
 
-
-FIG. 975– Schematic longitudinal section of a primary lobule of the lung (anatomical unit); r. b., respiratory bronchiole; al. d., alveolar duct; at., atria; a. s., alveolar sac; a, alveolus or air cell; p. a.: pulmonary artery: p. v., pulmonary vein; l., lymphatic; l. n., lymph node. (Miller.) (See enlarged image)
+Schematic longitudinal section of a primary lobule of the lung (anatomical unit); r. b., respiratory bronchiole; al. d., alveolar duct; at., atria; a. s., alveolar sac; a, alveolus or air cell; p. a.: pulmonary artery: p. v., pulmonary vein; l., lymphatic; l. n., lymph node. (Miller.) (See enlarged image)
  
-
-
-FIG. 976– Section of lung of pig embryo, 13 cm. long, showing the glandular character of the developing alveoli (J. M. Flint.) X 70. a. Interstitial connective tissue. b. A bronchial tube. c. An Alveolus. l. lymphatic clefts. q. Pleura. (See enlarged image)
+Section of lung of pig embryo, 13 cm. long, showing the glandular character of the developing alveoli (J. M. Flint.) X 70. a. Interstitial connective tissue. b. A bronchial tube. c. An Alveolus. l. lymphatic clefts. q. Pleura. (See enlarged image)
    The fetal lung resembles a gland in that the alveoli have a small lumen and are lined by cubical epithelium (Fig. 976). After the first respiration the alveoli become distended, and the epithelium takes on the characters described above.   28 Vessels and Nerves.—The pulmonary artery conveys the venous blood to the lungs; it divides into branches which accompany the bronchial tubes and end in a dense capillary net-work in the walls of the alveoli. In the lung the branches of the pulmonary artery are usually above and in front of a bronchial tube, the vein below.   29  The pulmonary capillaries form plexuses which lie immediately beneath the lining epithelium, in the walls and septa of the alveoli and of the infundibula. In the septa between the alveoli the capillary net-work forms a single layer. The capillaries form a very minute net-work, the meshes of which are smaller than the vessels themselves; their walls are also exceedingly thin. The arteries of neighboring lobules are independent of each other, but the veins freely anastomose.   30  
 
 The pulmonary veins commence in the pulmonary capillaries, the radicles coalescing into larger branches which run through the substance of the lung, independently of the pulmonary arteries and bronchi. After freely communicating with other branches they form large vessels, which ultimately come into relation with the arteries and bronchial tubes, and accompany them to the hilus of the organ. Finally they open into the left atrium of the heart, conveying oxygenated blood to be distributed to all parts of the body by the aorta.   31  The bronchial arteries supply blood for the nutrition of the lung; they are derived from the thoracic aorta or from the upper aortic intercostal arteries, and, accompanying the bronchial tubes, are distributed to the bronchial glands and upon the walls of the larger bronchial tubes and pulmonary vessels. Those supplying the bronchial tubes form a capillary plexus in the muscular coat, from which branches are given off to form a second plexus in the mucous coat; this plexus communicates with small venous trunks that empty into the pulmonary veins. Others are distributed in the interlobular areolar tissue, and end partly in the deep, partly in the superficial, bronchial veins. 
@@ -1042,19 +844,11 @@ BioMight presents an internal
 
 
 	
-
-
-
-
-Decomposition Tool – Alveoli
+## Decomposition Tool – Alveoli
 BioMight presents an internal
 
 
-
-
-
-
-Nervous System
+# Nervous System
 The Nervous System may be view as two parts, central and peripheral, with the central nervous system containing the brain, and spinal cord and the peripheral connecting with the rest of the body. 
 
 The nerves may be arranged in two groups, cerebrospinal and sympathetic.  The cerebrospinal nerves are forty-three in number on either side—twelve cranial, attached to the brain, and thirty-one spinal, to the medulla spinalis. They are associated with the functions of the special and general senses and with the voluntary movements of the body.  The sympathetic nerves transmit the impulses which regulate the movements of the viscera, determine the caliber of the blood vessels, and control the phenomena of secretion..  Appearing below is a representation of the human’s nervous system.  
@@ -1064,7 +858,7 @@ The nerves may be arranged in two groups, cerebrospinal and sympathetic.  The ce
 
 
 
-Encyclopedia Tool
+## Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window
 The Brain – Decomposition Tool
 Clicking on the brain from the top-level Nervous System view activates the brain detail view.  Here one can view different representations of BioMight’s model.  The illustration in the upper portion show the brain colored coded by major brain structures.  In the illustration appearing below, the user has selected a monochrome color scheme and has added enabled the detailed notation option.  
@@ -1079,60 +873,38 @@ Appearing below are two other representations of BioMight’s Brain model.  In t
 
 
 
-Nerves – Decomposition Tool
+## Nerves – Decomposition Tool
 Selecting a nerve in the top-level model with the Decomposition tool allows one to see a detailed composition of a nerve.  Please note below that the annotation option has been enabled, which points out the various components.  The theme selected for the view is “fantasy”.
 
-
-
-
-
-
-Nerves – Decomposition Tool
+##Nerves – Decomposition Tool
 Use the Decomposition Tool, one can further drill down into the model, observing how information exchange occurs in the synapse.
 
 
 
 
-
-
-
-
-
-Disease Tool
+### Disease Tool
 Utilizing BioMight’s Disease Tool one can affect the Nervous System with physical aliments and view representations of BioMight’s models under diseased state. 
 
 
 
 
 
-Reproductive System
+# Reproductive System
 BioMight’s Lymphatic system top-level
 
 
-Skeletal System
+# Skeletal System
 The general framework of the body is built up mainly of a series of bones, supplemented, however, in certain regions by pieces of cartilage; the bony part of the framework constitutes the skeleton.  In the skeleton of the adult there are 206 distinct bones.  
 
 
-
-
-
-  
 Axial 
 Skeleton
 Vertebral column
 26
 
-
-Skull
-22
-Hyoid bone
-1
-Ribs and sternum
-25
-
-
-
-
+Skull (22)
+Hyoid bone (1)
+Ribs and sternum (25)
 —
 74
 Appendicular 
@@ -1140,40 +912,21 @@ Skeleton
 Upper extremities
 64
 
-
 Lower extremities
 62
-
-
-
-
 —
 126
 Auditory ossicles
+6—
+
+Total  206
 
 
-
-
-6
-
-
-
-
-
-
-—
-
-
-Total
-
-
-206
-
-Encyclopedia Tool
+## Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window 
 
 
-Decomposition Tool - Cranium
+## Decomposition Tool - Cranium
 Using the Decomposition the tool, one can view the details of the skull.  One can further drill down into the mode by selecting the segments that are currently annotated.
 
 

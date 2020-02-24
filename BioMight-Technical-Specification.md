@@ -430,6 +430,9 @@ Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,
 ## Decomposition Tool – Stomach
 The stomach is the most dilated part of the digestive tube, and is situated between the end of the esophagus and the beginning of the small intestine. It lies in the epigastric, umbilical, and left hypochondriac regions of the abdomen, and occupies a recess bounded by the upper abdominal viscera, and completed in front and on the left side by the anterior abdominal wall and the diaphragm.  
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Stomach.png)
+
 The shape and position of the stomach are so greatly modified by changes within itself and in the surrounding viscera that no one form can be described as typical. The chief modifications are determined by (1) the amount of the stomach contents, (2) the stage which the digestive process has reached, (3) the degree of development of the gastric musculature, and (4) the condition of the adjacent intestines. It is, however, possible by comparing a series of stomachs to determine certain markings more or less common to all models.  
 
 
@@ -485,6 +488,9 @@ Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,
 ## Decomposition Tool – Small Intestine
 The small intestine is a convoluted tube, extending from the pylorus to the colic valve, where it ends in the large intestine. It is about 7 meters long and gradually diminishes in size from its commencement to its termination. It is contained in the central and lower part of the abdominal cavity, and is surrounded above and at the sides by the large intestine; a portion of it extends below the superior aperture of the pelvis and lies in front of the rectum. It is in relation, in front, with the greater omentum and abdominal parietes, and is connected to the vertebral column by a fold of peritoneum, the mesentery. The small intestine is divisible into three portions: the duodenum, the jejunum, and the ileum. 
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/SmallIntestine.png)
+
 ### The duodenum
 The Duodenum has received its name from being about equal in length to the breadth of twelve fingers (25 cm.). It is the shortest, the widest, and the most fixed part of the small intestine, and has no mesentery, being only partially covered by peritoneum. Its course presents a remarkable curve, somewhat of the shape of an imperfect circle, so that its termination is not far removed from its starting-point.
 
@@ -521,6 +527,8 @@ Diving into BioMight’s intestinal model at the substructure layer of abstracti
 ## Decomposition Tool – Large Intestine
 The large intestine extends from the end of the ileum to the anus. It is about 1.5 meters long, being one-fifth of the whole extent of the intestinal canal. Its caliber is largest at its commencement at the cecum, and gradually diminishes as far as the rectum, where there is a dilatation of considerable size just above the anal canal. It differs from the small intestine in its greater caliber, its more fixed position, its sacculated form, and in possessing certain appendages to its external coat, the appendices epiploicæ. Further, its longitudinal muscular fibers do not form a continuous layer around the gut, but are arranged in three longitudinal bands or tæniæ.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/LargeIntestine.png)
+
 ## The Cecum
 The Duodenum has 
 
@@ -545,6 +553,8 @@ Abstracting to the tissue layer, one can see the substructures that make up the 
 ## Decomposition Tool – Gall Bladder
 BioMight’s Gall Bladder is comprised of 
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Bladder.png)
 
 
 ## Decomposition Tool – Pancreas

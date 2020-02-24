@@ -400,6 +400,8 @@ BioMight will allow one to view the model of the Pharynx as a whole, or separate
 ## Decomposition Tool – Esophagus Organ
 The esophagus is a muscular canal, about 23 to 25 cm. long, extending from the pharynx to the stomach. It begins in the neck at the lower border of the cricoid cartilage, opposite the sixth cervical vertebra, descends along the front of the vertebral column, through the superior and posterior mediastina, passes through the diaphragm, and, entering the abdomen, ends at the cardiac orifice of the stomach, opposite the eleventh thoracic vertebra. 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Esophagus.png)
+
 The general direction of the esophagus is vertical; but it presents two slight curves in its course. At its commencement it is placed in the middle line; but it inclines to the left side as far as the root of the neck, gradually passes to the middle line again at the level of the fifth thoracic vertebra, and finally deviates to the left as it passes forward to the esophageal hiatus in the diaphragm. The esophagus also presents antero-posterior flexures corresponding to the curvatures of the cervical and thoracic portions of the vertebral column. It is the narrowest part of the digestive tube, and is most contracted at its commencement, and at the point where it passes through the diaphragm.
 
 ## Virtual Coordinates

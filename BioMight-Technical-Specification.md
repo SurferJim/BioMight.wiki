@@ -16,32 +16,26 @@ The JEE application components running on application servers will add knowledge
 
 The JEE application will also maintain one’s orientation in the BioMight virtual world.  What one views is based ones perception.  For instance, if I were to look at calcium and potassium ions interacting with the muscle cells of the heart, I would only see other atoms, ions, and macromolecules as they circle as behemoths about me.  
 
-The first release of BioMight will encompass the human model.  It will provide all the basic anatomical features of the human body.   
-
-BioMight does not portend to create a completely 100% accurate simulation.  BioMight’s goal is communication.  It is to show, to teach, to explain and elaborate.  The model is built around these principals.
-
-Drug companies are interested in animations that show their medication entering the body, traveling the route with the body, and acting on the disease.  They want to show the consumer in an easy to explain way how the drug works.  
+The first release of BioMight will encompass the human model.  It will provide all the basic anatomical features of the human body.  BioMight does not portend to create a completely 100% accurate simulation.  BioMight’s goal is communication.  It is to show, to teach, to explain and elaborate.  The model is built around these principals.  Drug companies are interested in animations that show their medication entering the body, traveling the route with the body, and acting on the disease.  They want to show the consumer in an easy to explain way how the drug works.  
 
 When one wants to run an animation, they select the characters, such as the white blood cells, a pill, etc. They then set the path that the object of perception takes through the BioMight model.  For instance, if a drug works on cancer tumors and the medication is injected intravenously then the path it will take is through the bloodstream to and then it will coalesce around the site of the tumor maybe interacting in angiogenesis.
 
 BioMight will compute the pathway and display it for the user.  They will have the ability to skip through the points of the model and add finer grain of detail whey they desire.  BioMight will see that the drug will travel by through the bloodstream.  
 
-
 The Simulation could show the drug moving through a 3D representation of a vein.  The perspective would give on the perception of riding in a roller coaster bloodstream.  A hallow tube filled with erythrocytes, platelets, white blood cells, and antibodies.  In this view, one would be able to select from the libraries various representations to add uniqueness to their simulation, and to personalize it to their liking.
    
 One could set the erythrocyte count higher or lower, select the color and texture of the platelets, the white blood cells, from the many models stored in the BioMight database. One could also wish to view the drug working its way through a transparent body, looking as you would see a person in real perspective.  The model could zoom in when the drug reaches its target
 
-
 ## Future Release
 The BioMight engine has the ability to visualize normal human body processes, as well as portray the body under the attack from injury and disease.  The engine has the ability to inflict, and it knows how pharmacological agents act upon repressing or curing.
-
 
 Users will be able to set the background colors and patterns, lighting, etc. thereby customizing their animations.  BioMight will never generate duplicate content.  One can program the same simulation, but chaos and chance will produce subtle differences in the model.  For example, the program could use the position of the Sun and Moon to produce gravitational effects on the molecules in your body as in day to day life processes.
 
 ## Deployment Diagram
 Appearing below is a simplified deployment diagram.  It portrays the basic system architecture minus firewalls, redundancy, etc.  
 
-B
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
+
 # BioMight 3D Modeling
 To build a precise model of the human body, we would have to replicate it atom by atom, process by process, and essentially we would end up with such an exact simulation that it would be a replica.  Fortunately, for BioMight to be successful, it will only need to generate displays that are aesthetically pleasing to the perceptibility of the human eye.  
 
@@ -94,55 +88,32 @@ When working at the abstraction level of the human body, BioMight’s default co
 
 When the transparency tool is applied, the BioMight engine recalculates the display exposing the 3D representations underlying the top level.  At this level of abstraction, will be about 150 x 150 pixels.   
 
-Using the view window, one can also use reveal/un-reveal tool to allow one to see deeper into the model.  For instance, one can turn off the muscle detail, and that portion of the model will not be rendered.
+Using the view window, one can also use reveal/un-reveal tool to allow one to see deeper into the model.  For instance, one can turn off the muscle detail, and that portion of the model will not be rendered. The human body model will allow for human models from 1 foot in length to 11 feet tall.  The center point is the bridge of the nose, where it meets the forehead.  
 
-
-
-The human body model will allow for human models from 1 foot in length to 11 feet tall.  
-
-The center point is the bridge of the nose, where it meets the forehead.  
-
-Specifications for Me
+Specifications for Me;
 
 Face 9 inches (4 forhead, 2 nose, 1 to lips, 2 to chin)
-
 Neck is 2.5 inches
-
 Clavicle rests at 10.5
-
 Bottom part of chest at 17.0
-
 Chest to Pelvis span is 11 inches
-
 Hip runs from 28 to 44 to top of knee
-
 44 to 48 is knee
-
 48 to 63 takes me from lower knee to ankle
-
 
 ## Abstracting the System Level 
 When one drills down to the System level of abstraction, one can view components such as the organs such as the stomach or liver, and be able to make out the larger arteries, folds, ridges, and other surface structures that comprise it.  
 
-
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body100.png)
 
-If one applies the translucent tool at this level, the view one receives depends upon the organ one is viewing.  In the case of the digestive system, where many of organs are hallow tubes, one will see the inside wall of the respective organ.  When one is looking a solid structure such as the liver, one will receive a cross sectional view.
-
-From this System level of modeling and abstraction, one is not able to discern the details in the individual cells, but one is able to clearly distinguish between the various tissue types based on appearance and histology.
-
+If one applies the translucent tool at this level, the view one receives depends upon the organ one is viewing.  In the case of the digestive system, where many of organs are hallow tubes, one will see the inside wall of the respective organ.  When one is looking a solid structure such as the liver, one will receive a cross sectional view. From this System level of modeling and abstraction, one is not able to discern the details in the individual cells, but one is able to clearly distinguish between the various tissue types based on appearance and histology.
 
 ## Abstracting the Tissue Level
 When one zooms into the tissue level, one can view variations on the four basic tissue types; Epithelial, Connective, Muscle and Nerve. At the maximum level of detail, one can make out the collection of cells that comprise the tissue.  When one is working in the Systems model, one can also abstract to the Tissue level in order to see the details of how an organ is comprised.  
+
 BioMight will not have a single representation of a Stomach wall; it will on the other hand dynamically create representations based on configuration parameters.  It will use a genetic model to create a balance and structure that flows through the organ as invivio.
 
-
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body1000.png)
-
-
-
-
-
 
 
 ## Abstracting the Cells
@@ -161,76 +132,40 @@ BioMight can render each of the basic periodic elements that are part of the hum
 ## Assembling and Traversing the Models
 “Just picking objects from a palette does not an animation make.”  Even though BioMight will offer a database pack full of representations from which one can build their custom animations, it will also be intelligent enough to assist the user in assembling accurate animations.  It will use its underlying knowledge base and expert system awareness to put all the BioMight objects into the proper context.
 
-
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body11.png)
 
 Each of the layers of abstraction will have several models for a component depending up the current size, resolution and distance (camera distance from actual objects being viewed) parameters.  As the zoom tool is used, BioMight will respond by selecting the set of 3D mesh coordinates, that satisfy the view parameters.  Each of these models will be very similar to each other due to the fact that they are materializing the same object.   The difference is in the
 
-Say we put hundred of these pieces in a database.  Each one will have a scale associated with it.  For instance, the stomach will be able to be seen a different magnifications and levels. 
-
-The elements that render on the Flash UI must be able to have some intelligence in the way they interact.  As the user constructs their model, the workspace state will be maintained on the application servers running at the central hub.  
-
-Upon each submit (server trip) the images that are appearing on the Flash UI will have their consistency checked against BioMight’s model to render accurate depictions.
+Say we put hundred of these pieces in a database.  Each one will have a scale associated with it.  For instance, the stomach will be able to be seen a different magnifications and levels. The elements that render on the Flash UI must be able to have some intelligence in the way they interact.  As the user constructs their model, the workspace state will be maintained on the application servers running at the central hub.  Upon each submit (server trip) the images that are appearing on the Flash UI will have their consistency checked against BioMight’s model to render accurate depictions.
 
 From a technical perspective, the UI can only present data.  From a Flash or Java 3D perspective, these objects are just a bunch of coordinates, nothing more.  To add intelligence to these objects would not be technically infeasible in Flash.  Each object in the simulation has an intelligent object behind it running on the application server, keeping everything in check. 
 
 BioMight also allows one artistic expression.  For instance, if one wishes to create a scene of a virus attaching to the cellular membrane, one has the freedom to make the virus 100 times larger than the cell, by overriding BioMight’s integrity mechanism. 
 
- 
-
-
-To construct a model of an eye, do we need to construct the entire virtual world?  Each layer under makes solidity so eventually you fill every data point with something.  Based on where you are the model, BioMight will have a rendering based on the viewings camera position.  
-
-We cannot create any of the models in the human body based on mathematical formulas.  Each object will have to hand plotted.  
- 
-
-The human body is a composite.  Nerves, blood vessels, and lymph course throughout the body, interlacing soft tissue and following the canals laid out by the hard tissue.  
-
+To construct a model of an eye, do we need to construct the entire virtual world?  Each layer under makes solidity so eventually you fill every data point with something.  Based on where you are the model, BioMight will have a rendering based on the viewings camera position.  We cannot create any of the models in the human body based on mathematical formulas.  Each object will have to hand plotted.  The human body is a composite.  Nerves, blood vessels, and lymph course throughout the body, interlacing soft tissue and following the canals laid out by the hard tissue.  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Body101.png) 
 
 Determine the number of cubes BioMight will have, and then you’ll know the scope.  
 
-
-
-
-
-Body by 1
-Body Level of Abstraction
-Body by 10
-Organ Level of Abstraction
-Body by100
-Tissue Level of Abstraction
-Body by 100,000
-Cellular Level of Abstraction
-Body by 100,000,000
-Molecular Level of Abstraction
-Body by 100,000
-
-
-
-
-
-
-
-
-
-
-
-
-
+Body by 1  Body Level of Abstraction
+Body by 10 Organ Level of Abstraction
+Body by 100 Tissue Level of Abstraction
+Cellular Level of Abstraction by 1,000
+Molecular Level of Abstraction by 10,000
 
 Rather than building by a mesh of triangles, we should build from the base.  First assemble a cell and replicate.  If one wants a stomach, we need several hundred million cells.   Several hundred million cells will not fit on the screen, so must compress down to their size, and then it basically looks like the color of all the cells, appearing as a dot.  
 
 We have to apply a biological rendering model rather than rely on that used for commercial purposes.  BioMight should be able to assemble the cells into patterns, which present the distinct features of the organ based on a DNA pattern, as in humans.   Let the DNA assemble the organism rather than drawing the model based on predefined coordinates.  Changes in the BioMightic DNA reflect changes in the model.
 
-During Construction BioMightic DNA defines;
+_**During Construction BioMightic DNA defines;**_
 
 the size of the component.  
 the shape of the component
 the location of the component
 
-During Activation BioMightic DNA defines;
+_**During Activation BioMightic DNA defines;**_
+
 the components function
 the components that are associated with
 
@@ -238,43 +173,30 @@ BioMightic DNA defines that a capillaries pass through tissue and that a vein an
 
 Why do trees that branch up into the sky resemble the patterns of our nerves and arteries?  Everything reaches into space but fills it delicately.  It reaches to fill the cavities likes an artists brush on canvas.  BioMight has an AI algorithm that uses the patterns in a way 
 
-Basically we are just looking at color.  The models wire mesh coordinates will have to overlayed with a pattern.  The mesh work defines the shape and the color overlays it.  In the real world of flat computer screens, there is no three dimensional shape only an illusion of.  BioMight translates the real object into a bunch of pixels.  As you ascend upon an object, more and more detail is revealed as your range of vision decreases.  
+Basically we are just looking at color.  The models wire mesh coordinates will have to overlayed with a pattern.  The mesh work defines the shape and the color overlays it.  In the real world of flat computer screens, there is no three dimensional shape only an illusion of.  BioMight translates the real object into a bunch of pixels.  As you ascend upon an object, more and more detail is revealed as your range of vision decreases.  The BioMightic DNA will dictate that the thalamus grows and then shrinks with age, practically disappearing when one makes it to their seventies.
 
-The BioMightic DNA will dictate that the thalamus grows and then shrinks with age, practically disappearing when one makes it to their seventies.
-
-
-
-
-How do I show attachment?
+### How do I show attachment?
 There is side by side attachment as in epidermal layers.  There is attachment between muscles and bones, and there is attachment between the spleen and 
 
 Does every object extend an attachment object?  Or do I create an attachment object when working with unified pieces.  Or do I use the coordinate positions and see if one object comes in contact with another in 3D?  The program could look for common vectors and vertices and actually compute the intersection of the two objects.
 
 
-How does BioMight do disease?  
+### How does BioMight do disease?  
 Does the disease have the intelligence to seek its host and reservoir?  Or does the body know where the disease?  Does the Lung know it can get cancer, or does cancer know it can permeate the lungs?
 
-How do I show secretion?   
+### How do I show secretion?   
 Do I create a secretion object?  Or do I place the property right into the cell that creates it?  
 
-
-How do I do name aliasing?  
+### How do I do name aliasing?  
 If there are several names for a component, then BioMight should be able to recognize them as one as the same.  They are not subclasses, they are one in the same.  
 
-How do I distinguish Tissue & Cells, and Layers & Membranes 
+### How do I distinguish Tissue & Cells, and Layers & Membranes 
 A group of cells form tissue.  So does my collection of cells satisfy the equation?  Not really, because tissues are usually stratified and contain cartilages, various cell types,   
 
-Every BioMight object will have the ability to be inspected and manipulated from the user interface.  For instance, when one instantiates a Nervous System object, the user interface will list the components such as the brain, spinal chord, thoracic nerves, the various plexuses..   The user will have the ability to turn on or off pieces in the model by clicking on checkboxes to enable or disable features.
+Every BioMight object will have the ability to be inspected and manipulated from the user interface.  For instance, when one instantiates a Nervous System object, the user interface will list the components such as the brain, spinal chord, thoracic nerves, the various plexuses..   The user will have the ability to turn on or off pieces in the model by clicking on checkboxes to enable or disable features.  The user will also be able to dynamically change the model through the interface as well. 
 
-The user will also be able to dynamically change the model through the interface as well.    kr-v5560
-
-
-Map Questing/Body Questing
-This system must be able to traverse from point to point.  And one can pick the vehicle and methods for traversal.  For instance, one should be able to; traverse the digestive tract, should be able to traverse the nervous system, traverse the circulatory system; traverse through tissue and bone.  If one is using one system, the start and end points can be easily defined.  
-
-They need to set the zoom such that they see cells, or tissues, or assemblies.
-
-
+### Map Questing/Body Questioning
+This system must be able to traverse from point to point.  And one can pick the vehicle and methods for traversal.  For instance, one should be able to; traverse the digestive tract, should be able to traverse the nervous system, traverse the circulatory system; traverse through tissue and bone.  If one is using one system, the start and end points can be easily defined.  They need to set the zoom such that they see cells, or tissues, or assemblies.
 
 People will want to show injections.  BioMight must have a collection of tools, hypodermic needles, scapulas, cotton balls, and representations of a number of popular medical devices.  The tools can be manipulated and moved around the in the 3D representation.  
 
@@ -298,23 +220,12 @@ Show a pill traversing the digestive tract
 
 Show Medicine Saturating various systems
 
-
-
 ***************************
 This system must be message driven.  It will communicate by nervous system, chemical messengers, pressure, heat, etc.  If I poke a needle into someone’s arm, then the cells that get destroyed emit pain as they die or are injured, and this message travels to the nervous system, which forwards the messages along the axons until it reaches the brain, where the pain message is received and registered.  Every message will spawn multiple messages.
 Not yet, dude, let the interface set the parameters.
 
-
-
-
-
-Property Data vs Database Data?
+### Property Data vs Database Data?
 When does BioMight store a property rather than place in a database?  If its in the object it is readily usable .  Once it’s in a database the system becomes more complex to use.  Storing the data in the objects especially vertices, chemical formulas, maybe best take a place in the DB.
-
-
-
-
-
 
 The focus is always on the object one is looking at.    If we are looking at a drug, one will see the drug pass the where it entered the body albeit from a patch, a shot, nasal, or oral medication.  The model will use the size of the object that you are looking at to render the scene based on the size of perception.  If taken orally, it will pass through the digestive tract, until it is absorbed into the body and migrates to its site of action.
 
@@ -322,20 +233,13 @@ If I am looking at acetlycholine as in interacts in a nerve cell, then I am work
 
 
 We just need a number of different sized renderings for each level of the conceptualizations and we will be golden 
-
-
-
 To create the pinna, one has to place cells side by side, and top on top, stacking them into a shape that makes the pinna a pinna.  In the DNA, there must be a mechanism for determining how many cells to create, and into which position to place them.  Is this done by distance, as cells are stacked, do they create an ohm circuit between them.
-
-
-
 
 Is the nose the skin, bones and arteries, or are the skin, bones, and arteries the nose.  Everything we see , we see a wrapped up conglomerate.  
 
 
 For creating the intestine-
 We just can’t let it go random. It has to be directed randomness.  It needs to go to certain places, and it cannot go others.  It has a box in which it can play, and in that box there are rules.   We can lay down templates, general constructs that allow for improvisation, sometimes rarely, we can flip the world and survive.  
-
 
 X2 + y2 = r2
 BioMight Builder
@@ -344,10 +248,6 @@ The BioMight Builder provides users with the ability to construct graphics, slid
 From the BioMight Builder workspace, one can work with objects individually, or apply an operation across a group of objects. Associated with each of the renderings in the BioFrame will be a set of attributes contained in configuration mode that define how the object is to be presented. These values allow one to define color, shade, texture, overlapping characteristics, etc.
 	
 Shown below is a representation of hormone interaction in a compartmentalized view of basic elements.  At the base of the slide appear images, when clicked; take one into one of BioMight’s Systems libraries.
-
-
-
-
 
 
 # Building in BioMight
@@ -364,13 +264,12 @@ Each image that appears in BioMight will have its height and width coordinates f
 
 The Systems Library offers one a view into the body’s major life support systems.  Each library offers a variety of pre-built templates that one can pick and choose from to build their animations.  Each of the images appearing the Systems Library top-level view can be activated from this page with the animate option.  If one were to select the respiratory system and click animate, the associated model would be loaded and an animation would spawn to life detailing a working model.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MainViewNoComps.png)
 
 ## Technical Details:
 Each System is defined by a BioSystem object.  A BioSystem object is comprised of a collection of BioOrgan, BioGland, or BioStructure objects.  For example the Respiratory system would be comprised of the nose, trachea, lungs, etc.    If one were to release a pathogen into any part of the BMSystem, it would adversely effect the collection, not just the component for which it initially bound.
 
-
-
-# Digestive System
+## Digestive System
 BioMight’s Digestive System model contains elements such as the trachea, esophagus, stomach, gall bladder, and intestines.  BioMight will have the ability to render images of the system in its entirety with each organ or gland occupying their designated 3D position within the human form, as presented below, and will also allow one to zoom into the independent components.   
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DigestiveSystem.png)
 
@@ -389,22 +288,21 @@ Food enters the digestive system via the mouth, which is mucous membrane lined. 
 Food is first processed (bitten off) by teeth, especially the anterior incisors. Suitably sized portions then retained in closed mouth and chewed or masticated (especially by cheek teeth, premolars, molars) aided by saliva Ducted salivary glands open at various points into mouth. This process involves teeth (muscles of mastication move jaws) and tongue (extrinsic and intrinsic muscles). Mechanical breakdown, plus some chemical (ptyalin, enzyme in saliva). Taste buds allow appreciation, also sample potential hazards (chemicals, toxins)
 
 
-## Decomposition Tool - Pharynx
+### Decomposition Tool - Pharynx
 BioMight’s Pharynx model is assembled from the subcomponents such as; the Langue, Larynx, Epiglottis, nasal conchae, etc.    Each model is generated based on the phylogeny of the individual as well as other configurable elements.
 
-The pharynx is that part of the digestive tube which is placed behind the nasal cavities, mouth, and larynx. It is a musculomembranous tube, somewhat conical in form, with the base upward, and the apex downward, extending from the under surface of the skull to the level of the cricoid cartilage in front, and that of the sixth cervical vertebra behind. The cavity of the pharynx is about 12.5 cm. long, and broader in the transverse than in the antero-posterior diameter.
-
+The pharynx is that part of the digestive tube which is placed behind the nasal cavities, mouth, and larynx. It is a musculomembranous tube, somewhat conical in form, with the base upward, and the apex downward, extending from the under surface of the skull to the level of the cricoid cartilage in front, and that of the sixth cervical vertebra behind. The cavity of the pharynx is about 12.5 cm. long, and broader in the transverse than in the antero-posterior diameter. 
 BioMight will allow one to view the model of the Pharynx as a whole, or separate it into it views of the constituent components.  
 
 
-## Decomposition Tool – Esophagus Organ
+### Decomposition Tool – Esophagus Organ
 The esophagus is a muscular canal, about 23 to 25 cm. long, extending from the pharynx to the stomach. It begins in the neck at the lower border of the cricoid cartilage, opposite the sixth cervical vertebra, descends along the front of the vertebral column, through the superior and posterior mediastina, passes through the diaphragm, and, entering the abdomen, ends at the cardiac orifice of the stomach, opposite the eleventh thoracic vertebra. 
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Esophagus.png)
 
 The general direction of the esophagus is vertical; but it presents two slight curves in its course. At its commencement it is placed in the middle line; but it inclines to the left side as far as the root of the neck, gradually passes to the middle line again at the level of the fifth thoracic vertebra, and finally deviates to the left as it passes forward to the esophageal hiatus in the diaphragm. The esophagus also presents antero-posterior flexures corresponding to the curvatures of the cervical and thoracic portions of the vertebral column. It is the narrowest part of the digestive tube, and is most contracted at its commencement, and at the point where it passes through the diaphragm.
 
-## Virtual Coordinates
+### Virtual Coordinates
 Abstracting at the Organ Level the Esophagus resides in blocks {{X1,Y1,Z1}, {X1,Y1,Z1},… },  
 
 ### Mesh Coordinates
@@ -549,6 +447,9 @@ The Duodenum has
 The liver is the largest gland of the body, weighing 1200 -1600 g, it is wedge-shaped, and covered by a network of connective tissue (Glisson's capsule).  Situated in the upper right portion of the abdominal cavity, the liver is divided by fissures (fossae) into four lobes: the right (the largest lobe), left, quadrate and caudate lobes. 
 It is connected to the diaphragm and abdominal walls by five ligaments: the membranous falciform (also separates the right and left lobes), coronary, right and left triangular ligaments, and the fibrous round ligament (which is derived from the embryonic umbilical vein).  
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Liver.png)
+
 ## Decomposition Tool – Liver Tissue
 Abstracting to the tissue layer, one can see the substructures that make up the organ such as; the Bile Duct, the Portal vein branch, the hepatic artery branch, and hepatic tissue.  BioMight uses the patterns that occur in nature to generate its renderings.  
 
@@ -607,8 +508,6 @@ BioMight’s
 
 ### Decomposition Tool – Testis Gland
 BioMight’s 
-
-
 
 
 ### Decomposition Tool – Ovary

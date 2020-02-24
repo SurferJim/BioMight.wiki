@@ -384,6 +384,8 @@ BioMight will be able to render biological events such as a pill being swallowed
 ## Decomposition Tool – Mouth
 Food enters the digestive system via the mouth, which is mucous membrane lined. The lips protect its outer opening, cheeks form lateral walls, hard palate and soft palate form anterior/posterior roof.  Floor is muscular tongue. Tongue has bony attachments (styloid process, hyoid bone) attached to floor of mouth by frenulum.  Posterior exit from mouth guarded by a ring of palatine/lingual tonsils. 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Mouth.png)
+
 Food is first processed (bitten off) by teeth, especially the anterior incisors. Suitably sized portions then retained in closed mouth and chewed or masticated (especially by cheek teeth, premolars, molars) aided by saliva Ducted salivary glands open at various points into mouth. This process involves teeth (muscles of mastication move jaws) and tongue (extrinsic and intrinsic muscles). Mechanical breakdown, plus some chemical (ptyalin, enzyme in saliva). Taste buds allow appreciation, also sample potential hazards (chemicals, toxins)
 
 

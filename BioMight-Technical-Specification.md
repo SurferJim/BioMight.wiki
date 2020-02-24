@@ -1,10 +1,4 @@
 
-
-# BioMight
-## Technical Spec
-
-
-
 # Introduction
 This specification lays out the details for implementing **BioMight**, an enterprise class software application that allows an Internet user to build biological simulations.  Rather than contracting the work out a professional medical animation firm, a novice can build life-like, custom-made animations in a few hours utilizing BioMight’s intuitive interface and modeling engine.  
 	
@@ -479,12 +473,12 @@ Here, one is examining pancreatic functioning.  As one scrolls over the parts, t
 
 
 ## Decomposition Tool – Adrenal Gland
-The pair of adrenal glands are located on top of both kidneys. Adrenal glands work hand-in-hand with the hypothalamus and pituitary gland.  Can we scan the images in?  Apply an algorithm to render them?  Grab the Biological data points from the Adam project.  
+The pair of adrenal glands are located on top of both kidneys. Adrenal glands work hand-in-hand with the hypothalamus and pituitary gland.  Can we scan the images in?  Apply an algorithm to render them? 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/AdrenalGlands.png)
 
 ## Decomposition Tool – Hypothalamus
 BioMight’s 
-
 
 ### Decomposition Tool – Hypothalamus Structures
 BioMight’s 
@@ -519,21 +513,19 @@ BioMight’s
 
 
 
-## Lymphatic System2
+## Lymphatic System
 BioMight’s Lymphatic system top-level view allows one to see the major components of the system.  Shown below is a presentation of BioMight’s ------ theme.  Also, in this theme, the user has applied BioMight’s Phenotype tool to select a middle aged Caucasian woman,  with dark brown hair. The Phenotype tool allows one to select items such as gender, age, ethnicity, body type, metabolism, etc.
 
 
 ### Decomposition Tool - Lymph Node
 
 
-
 ### Decomposition Tool - Spleen
 The spleen is situated principally in the left hypochondriac region, but its superior extremity extends into the epigastric region; it lies between the fundus of the stomach and the diaphragm. It is the largest of the ductless glands, and is of an oblong, flattened form, soft, of very friable consistence, highly vascular, and of a dark purplish color.
 
-The size and weight of the spleen are liable to very extreme variations at different periods of life, in different individuals, and in the same individual under different conditions. In the adult it is usually about 12 cm. in length, 7 cm. in breadth, and 3 or 4 cm. in thickness, and weighs about 200 grams
-
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Spleen.png)
 
+The size and weight of the spleen are liable to very extreme variations at different periods of life, in different individuals, and in the same individual under different conditions. In the adult it is usually about 12 cm. in length, 7 cm. in breadth, and 3 or 4 cm. in thickness, and weighs about 200 grams
 
 ### Decomposition Tool – Spleen Tissue
 The Spleen
@@ -551,17 +543,13 @@ From the top-level vascular system view, one can observe the major components th
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VascularSystem.png)
 
-From this view, one can also animate the model using the animate tool, or manipulate its orientation in 3D space, or even use the Sizing tool to affect the representations dimensions.  
-
-For each of the components, the user will be able to enable, disable, or accent their view.  For instance, if one wishes to view only the veins, the artery view can be disabled.  If one wishes to accent a certain component, they can choose from a range of graphic effects in which one attention can be drawn.  
+From this view, one can also animate the model using the animate tool, or manipulate its orientation in 3D space, or even use the Sizing tool to affect the representations dimensions.  For each of the components, the user will be able to enable, disable, or accent their view.  For instance, if one wishes to view only the veins, the artery view can be disabled.  If one wishes to accent a certain component, they can choose from a range of graphic effects in which one attention can be drawn.  
 
 ### Decomposition Tool (Arteries/Veins)
 If the user was to click on one of the arteries or veins in the model using the Decomposition Tool, an illustration presented below may be displayed, based on the theme configuration parameter.  
 
 In addition, one can apply effects to the model.  For instance, one can use a puncture tool to punch a hole in an artery and observe the effects.  From this detail level, one would be able to see the seepage of blood into the surrounding fluids, obviously, based on the configuration of the current model.
-Using the syringe tool, one can also affect the working model by injecting substances into the model.  Whether these, be poisons, toxins, medicines, pharmaceuticals.
-
-By choosing another theme in combination with the Decomposition tool and Cross Section tool, one can get also get a view similar to the one depicted below.
+Using the syringe tool, one can also affect the working model by injecting substances into the model.  Whether these, be poisons, toxins, medicines, pharmaceuticals.  By choosing another theme in combination with the Decomposition tool and Cross Section tool, one can get also get a view similar to the one depicted below.
 
 
 ## Fly Through Tool 
@@ -603,10 +591,10 @@ The inner sac, or serous pericardium, is a delicate membrane which lies within t
 ### The Heart 
 Clicking on the heart with the zoom tool opens a variety of illustrations produced through the application of various BioMight’s themes.
   
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Heart.png)
 
 ### Cross Section Tool (Heart)
 While viewing the heart in detail mode, one can use the cross section tool to open a window to the organs inner workings.
-	
 	
 ### Coronary Arteries
 The coronary arteries are the network of blood vessels that carry oxygen- and nutrient-rich blood to the cardiac muscle tissue.  The blood leaving the left ventricle exits through the aorta, the body’s main artery. Two coronary arteries, referred to as the "left" and "right" coronary arteries, emerge from the beginning of the aorta, near the top of the heart.
@@ -627,7 +615,7 @@ The aorta is the main trunk of a series of vessels which convey the oxygenated b
 ### Pulmonary Artery
 The pulmonary artery is the vessel transporting de-oxygenated blood from the right ventricle to the lungs. A common misconception is that all arteries carry oxygen-rich blood. It is more appropriate to classify arteries as vessels carrying blood away from the heart.
 
-###Pulmonary Vein
+### Pulmonary Vein
 The pulmonary vein is the vessel transporting oxygen-rich blood from the lungs to the left atrium. A common misconception is that all veins carry de-oxygenated blood. It is more appropriate to classify veins as vessels carrying blood to the heart.
 
 ### Right Atrium
@@ -919,20 +907,23 @@ Moving behind the external
 # Tissues
 Next, one could venture to the Tissue Knowledge Library to specify the type of tissues they wish their selected hormones to interact with.    In our BioMight animation, one would have selected smooth muscle tissue.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/TissueSystem.png)
+
 
 # Cellular System
-BioMight’s Cellular System allows one to select from BioMight’s library of cell representations.  From here, user’s will be able to add individual cells to their animations/illustrations or a bind them into a collective that represents a portion of cells bound in the body.     BioMight offers numerous cell types and color schemes, containing varying levels of detail, such that one can create professional quality work that best fits the presentation or animation being developed.
+BioMight’s Cellular System allows one to select from BioMight’s library of cell representations.  From here, user’s will be able to add individual cells to their animations/illustrations or a bind them into a collective that represents a portion of cells bound in the body.     
 
-BioMight will be able to render all cell types found in the human body.   If one wishes to zoom in Encyclopedia Tool
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioMightView.png)
+
+BioMight offers numerous cell types and color schemes, containing varying levels of detail, such that one can create professional quality work that best fits the presentation or animation being developed.  BioMight will be able to render all cell types found in the human body.   If one wishes to zoom in Encyclopedia Tool
 Activation the tool in this component of BioMight opens a window 
 
-### Decomposition Tool
-Drilling down into the White Blood Cell collection, one can select from a variety of themes applied to BioMight’s representative cellular models.  Shown in the top frame, is a science theme, while below illustrative cartoon is presented.
 
-BioMight also understands the hierarchy 
+## Decomposition Tool
+Drilling down into the White Blood Cell collection, one can select from a variety of themes applied to BioMight’s representative cellular models.  Shown in the top frame, is a science theme, while below illustrative cartoon is presented.  BioMight also understands the hierarchy 
 
 
-# The Cell
+### The Cell
 In addition to selecting, constructing, and adapting from the cell collection, BioMight also allows one to drill down into the Cellular model.  Shown below, BioMight’s cross section tool has been used to open up the model.  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/CellImage.png)
@@ -942,20 +933,7 @@ In addition to selecting, constructing, and adapting from the cell collection, B
 ## The Cellular Membrane
 The Cellular membrane is a selectively permeable layer that surrounds cells.  BioMight’s Cellular membrane model is comprised of a number of components, just as in vivio.  
 
-BioMight’s cellular membrane model can assume different appearances through the application of themes.   Themes are pre-built color schemes as well as look and feel elements that change the appearance of the model, but not the underlying data model.  
-
-Shown below, one sees several representations of the cellular membrane model.  Using BioMight’s transformation tool, one can also adapt the structure to take on a variety of orientations the structure could assume under normal conditions.
-
-
-
-
-
-To display a model that takes on a more detailed animation, one can 
-
-
-
-
-
+BioMight’s cellular membrane model can assume different appearances through the application of themes.   Themes are pre-built color schemes as well as look and feel elements that change the appearance of the model, but not the underlying data model.  Shown below, one sees several representations of the cellular membrane model.  Using BioMight’s transformation tool, one can also adapt the structure to take on a variety of orientations the structure could assume under normal conditions.  To display a model that takes on a more detailed animation, one can 
 
 
 
@@ -964,25 +942,22 @@ To display a model that takes on a more detailed animation, one can
 BioMight’s Endoplasmic Reticulum model can be used to show processes such as assembly of proteins and their movement through the ER’s assembly line.  Utilizing the Configuration tool, one can set parameters, such as the number of ribosome’s that appear, the size and depth of the channels, and the number of grooved chambers.  Using the palette tool, one can also adjust the colors and hues presented in the model.
 
 
-
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EndoPlasmicReticulum.png)
 
 
 ## The Golgi 
 Shown below are a few representations of the Golgi themes that may be selected. 
 
-
-
-
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/GolgiApparatus.png)
 
 ## The Mitochondrion
 BioMight offers several pre-built templates of mitochondria that allow the user to get up and running quickly.  Each of these can further adapted by the user by utilizing BioMight tools and configurability options.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Mitochondrian.png)
+
 Show below, are two representations. In the top illustration, the user has chosen to color the “powerhouse of the cell”, a transparent purple.   Also, the user has only applied the cross section tool to a section of the model, versus the bottom depiction where it was applied symmetrically across the horizontal plane.  
 
 In the lower illustration, the user has enabled BioMight’s scale tool, which adds dimensional detail labeling to the model.  Also note that the Cristae configurations in each of the representations differ.  In this instance, the user has ‘upped’ the number of Cristae in the model, and BioMight has applied the transformation.
-
 
 
 ### The Nuclear Envelope
@@ -993,15 +968,13 @@ BioMight offers
 BioMight offers
 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/CalciumIonChannel.png)
+
 
 ## The Cellular Assembler
-The Cellular Assembler allows one to construct and group cells using a variety of cell types.  One will be able to create a single cell, or group of independent cells, or even assemble them into tissues.  
-
-
-For instance, if one creates a few hundred thousand muscle cells, one can utilize BioMight tools to assemble them into a collective such as they resemble a particular muscle structure in the body.  
+The Cellular Assembler allows one to construct and group cells using a variety of cell types.  One will be able to create a single cell, or group of independent cells, or even assemble them into tissues.  For instance, if one creates a few hundred thousand muscle cells, one can utilize BioMight tools to assemble them into a collective such as they resemble a particular muscle structure in the body.  
 
 As with other areas of BioMight, filtering may be applied such that the data sets only need represent that which the animator is truly interested in.  For example, if one is interested in how the mitochondrion in a muscle cell works, then BioMight can apply filtering to screen out the golgi, peroxisomes, etc.
-
 
 
 ### Cell Types

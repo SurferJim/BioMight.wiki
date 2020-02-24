@@ -370,6 +370,7 @@ Each System is defined by a BioSystem object.  A BioSystem object is comprised o
 
 # Digestive System
 BioMight’s Digestive System model contains elements such as the trachea, esophagus, stomach, gall bladder, and intestines.  BioMight will have the ability to render images of the system in its entirety with each organ or gland occupying their designated 3D position within the human form, as presented below, and will also allow one to zoom into the independent components.   
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DigestiveSystem.png)
 
 At the System Level of abstraction, BioMight presents a 3D working system that bends, stretches, and mimics the movements of the actual system correlated from biological data.  BioMight’s engine maintains the positions of the heart, stomach, intestine, gall bladder, and other component in 3D virtual world. 
 
@@ -808,6 +809,8 @@ Using the Cross Section tool, one can drill down into the details of BioMight’
 # Respiratory System
 The BioMight Respiratory System will allow one to view and interact with details of the respiratory system.  Shown below is a top-level view of the organs and structures that comprise the system.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/RespiratorySystem.png)
+
 ## Encyclopedia Tool 
 Using BioMight’s Encyclopedia mode, one is delivered a plethora of information custom configured to the user’s level of expertise defined their profile, and stored as configuration parameters.   For example, the information delivered to the 
 
@@ -893,6 +896,7 @@ BioMight’s Lymphatic system top-level
 # Skeletal System
 The general framework of the body is built up mainly of a series of bones, supplemented, however, in certain regions by pieces of cartilage; the bony part of the framework constitutes the skeleton.  In the skeleton of the adult there are 206 distinct bones.  
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/SkeletalSystem.png)
 
 Axial 
 Skeleton
@@ -1001,7 +1005,7 @@ The Eye
 BioMight’s eye model can be rendered in a variety of ways based on the configuration and phenotypes being expressed.  In this model, the shade of the eyes is set to blue and the rendering is using a female form.  BioMight eye model can also be displayed in a animation that shows the administration of medicine.
 	
 
-
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Eyes.png)
 
 
 

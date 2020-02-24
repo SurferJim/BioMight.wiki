@@ -76,7 +76,7 @@ When the configurations have been completed, BioMight will assemble the time-seq
 # BioMight Viewer
 BioMight components are available through the BioMight view page.   This web page allows the user to view components, set their characteristics, and instruct them to carry out actions.  Appearing just above the 3D object are a set of icons that take the user to the various libraries; Body, Systems, Organs, Tissues, Cells, Bacteria, Viruses, Pathways, DNA, Chemistry, and Elements.
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioMightView.png)
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BiomightView.png)
 
 ## X3D View
 In the left pane appears the X3D rendered object.  The user can invoke a full screen view from within the X3D viewer allowing for more aesthetic viewing.  Controls are provided for movement through the virtual world.   

@@ -8,6 +8,8 @@
 # Introduction
 This specification lays out the details for implementing **BioMight**, an enterprise class software application that allows an Internet user to build biological simulations.  Rather than contracting the work out a professional medical animation firm, a novice can build life-like, custom-made animations in a few hours utilizing BioMight’s intuitive interface and modeling engine.  
 	
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioMightView.png)
+
 BioMight’s engine will serve the needs of a few hundred thousand simultaneous users.  They will interact with BioMight via a web browser using the industry standard OpenGL graphics engine.   BioMight’s core processor is built on JEE technology and is capable of running on a variety of Application Servers.  
 
 The JEE application components running on application servers will add knowledge and context to the objects being rendered on the integrated UI.  This knowledge will be used to set parameters and behaviors on the objects portraying their physical and logical properties. 

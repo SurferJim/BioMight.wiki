@@ -1030,6 +1030,7 @@ Next, one could venture to
 # Bacteria
 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BacteriaView.png)
 
 
 
@@ -1037,6 +1038,7 @@ Next, one could venture to
 The virus tool…
 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BioVirus.png)
 
 
 

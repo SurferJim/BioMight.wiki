@@ -814,10 +814,23 @@ The occipital bone, situated at the back and lower part of the cranium, is trape
 
 # The Vertebral Column
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VertebraeAll.png)
+
 ## The Cervical Vertebrae
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VertebraeCervical.png)
+
 ## The Thoracic Vertebrae
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VertebraeThoracic.png)
+
 ## The Lumbar Vertebrae
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VertebraeLumbar.png)
+
 ## The Sacral and Coccygeal Vertebrae
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/VertebraeSacral.png)
 
 ## The Thorax
 ## The Sternum

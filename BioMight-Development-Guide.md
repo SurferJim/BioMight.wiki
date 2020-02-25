@@ -38,28 +38,21 @@ All Web Client classes also have a _generate()_ method.   This calls upon the as
 ## BioMight WebClient
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/WebClient.png)
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/WebClientJava.png)
 
 
 ## BioMight Utilities
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
-
-
-
-
-## BioMight EJB Client
-In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
-
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/UtilityView.png)
 
 
 ## BioMight EJBs
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
-
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+  
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EJBCodeView.png)
 
 
 

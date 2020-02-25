@@ -12,11 +12,15 @@ The EJB component runs under the JEE Application server and contains the core pr
 ## BioMight Process Model
 Below, we show the Java projects, or libraries that comprise the application.  There are 4 projects.  The **BioMightWeb** project contains the Java client classes such as Arm, Leg, Stomach, Cell, DNA, etc.  These classes define the starting coordinates for the biological component and attributes such as color, shape, texture that are gathered from the user via the web pages.  This provides the capability to set the values for the component properties providing a way for the BioMight engine to generate uniqueness.
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DevSlides.png)
+
 The **BioMightEJBClient** contains the glue that allows the client code to talk with the code on the JEE Application Server.   It contains declarations for each method that exists in the corresponding EJBs.  It is a way to present a listing of what’s available.  
 
 The **BioMightUtility** project has methods that are used by the Web and EJB projects such as drawing graphics, and defining common data objects that are used to pass information between the two application layers. As one is aware, these objects are _Serializable_ as they are transmitted across the network.  Lastly, the **BioMightEJB** project which contains the code to create the 3D objects by generating and persisting the datapoints to the database.
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DevSlides.png)
+Below is a snapshot view of how the projects are organized in the Eclipse IDE;
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EclipseView.png)
 
 **BioMight** organizes its components into parent-child hierarchial relationship.  For instance, in the _Body_ view, the **Body** Java class sits at the top, with **Head, Neck, Chest,** and **Stomach** as child objects, as the **Head** Java class has child objects such as **Eyes, Ears, Nose, Eyebrow, Hair,** etc.
   
@@ -31,12 +35,35 @@ All Java classes in the Web Client library contain a call to the _getComponents(
 All Web Client classes also have a _generate()_ method.   This calls upon the associated _generateXXXX()_ method that resides in one of the EJB Java objects (Server Code) that run in the EJB container such as the **BioMightVascularBean**, **BioMightSkeletalBean**, or the **BioMightMuscularBean**.   
 
 
-## BioMight Web Snapshot
+## BioMight WebClient
 In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
 
-## **Creating Muscles**
+
+
+## BioMight Utilities
+In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+
+
+
+
+## BioMight EJB Client
+In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+
+
+## BioMight EJBs
+In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BrachialArteryLocation.png)
+
+
+
+## **Create Muscle Example**
 Let's jump in and take a look at how BioMight assembles the Adductor Magnus muscles, and the underlying muscle tissues.  As there are a pair of **AdductorMagnus** muscles in the human body, one in each leg, we create a collection Class and make the call to the EJB (Enterprise Java Bean) from the collection Class, **AdductorMagnusMuscles** .
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusClass.png)
@@ -57,7 +84,7 @@ For this example, more than one row will come back from the database.  As you ca
  
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MagnusCreateDBRecords.png)
 
-### AdductorMagnus Object Creation
+### Muscle Object Creation
 Whereas, the **AdductorMagnusMuscles** class creates a bunch of AdductorMagnus Muscle objects.  The **AdductorMagnusMuscle** class builds the actual muscle by calling upon the MuscleTissue class.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/class2.png)

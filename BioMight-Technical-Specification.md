@@ -139,7 +139,7 @@ Each of the layers of abstraction will have several models for a component depen
 
 Say we put hundred of these pieces in a database.  Each one will have a scale associated with it.  For instance, the stomach will be able to be seen a different magnifications and levels. The elements that render on the Flash UI must be able to have some intelligence in the way they interact.  As the user constructs their model, the workspace state will be maintained on the application servers running at the central hub.  Upon each submit (server trip) the images that are appearing on the Flash UI will have their consistency checked against BioMight’s model to render accurate depictions.
 
-From a technical perspective, the UI can only present data.  From a Flash or Java 3D perspective, these objects are just a bunch of coordinates, nothing more.  To add intelligence to these objects would not be technically infeasible in Flash.  Each object in the simulation has an intelligent object behind it running on the application server, keeping everything in check. 
+From a technical perspective, the UI can only present data.  From a Flash or Java 3D perspective, these objects are just a bunch of coordinates, nothing more.  To add intelligence to these objects would not be technically infeasible in Flash.  Each object in the simulation has an intelligent object behind it running on the application server, keeping everything in check.  If one were to select the respiratory system and click animate in BioMight, the associated model would be loaded and an animation would spawn to life detailing a working model. 
 
 BioMight also allows one artistic expression.  For instance, if one wishes to create a scene of a virus attaching to the cellular membrane, one has the freedom to make the virus 100 times larger than the cell, by overriding BioMight’s integrity mechanism. 
 
@@ -263,7 +263,7 @@ Each image that appears in BioMight will have its height and width coordinates f
 
 # Systems Library
 
-The Systems Library offers one a view into the body’s major life support systems.  Each library offers a variety of pre-built templates that one can pick and choose from to build their animations.  Each of the images appearing in the Systems Library top-level view can be activated from this page with the animate option.  If one were to select the respiratory system and click animate, the associated model would be loaded and an animation would spawn to life detailing a working model.  From left to right across the top bar, we see Elements, Molecules, DNA, Processes/Pathways, Viruses, Bateria, Cells, Organs, Systems, and at the top, the Human Body.  Clicking on the icon, directs one to the appropriate perspective.
+The Systems Library offers one a view into the body’s major life support systems.  Each library offers a variety of pre-built templates that one can pick and choose from to build their animations.  Each of the images appearing in the Systems Library top-level view can be activated from this page with the animate option.  From left to right across the top bar, we see Elements, Molecules, DNA, Processes/Pathways, Viruses, Bateria, Cells, Organs, Systems, and at the top, the Human Body.  Clicking on the icon, directs one to the appropriate perspective.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MainViewNoComps.png)
 

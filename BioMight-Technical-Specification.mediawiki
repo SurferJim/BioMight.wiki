@@ -123,6 +123,9 @@ BioMight provides a toolset that is similar to the functionality found in RasMol
 ## Abstracting the Basic Elements
 BioMight can render each of the basic periodic elements that are part of the human conglomerate; Nitrogen, Oxygen, Carbon, Hydrogen, Iron, Magnesium, Calcium, Potassium, Phosphorous, Zinc.  BioMight does not provide a cross section, or decomposition tool for the Basic elements.  The application stops at the atom, leaving the world of quarks and antiprotons in the hands of the physicists.
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BasicElements.png)
+
 ## Assembling and Traversing the Models
 “Just picking objects from a palette does not an animation make.”  Even though BioMight will offer a database pack full of representations from which one can build their custom animations, it will also be intelligent enough to assist the user in assembling accurate animations.  It will use its underlying knowledge base and expert system awareness to put all the BioMight objects into the proper context.
 
@@ -453,7 +456,7 @@ Abstracting to the tissue layer, one can see the substructures that make up the 
 BioMight’s Gall Bladder is comprised of 
 
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Bladder.png)
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/GallBladder.png)
 
 
 ## Decomposition Tool – Pancreas
@@ -461,6 +464,8 @@ The pancreas is a compound racemose gland, analogous in its structures to the sa
 
 It is long and irregularly prismatic in shape; its right extremity, being broad, is called the head, and is connected to the main portion of the organ, or body, by a slight constriction, the neck; while its left extremity gradually tapers to form the tail. It is situated transversely across the posterior wall of the abdomen, at the back of the epigastric and left hypochondriac regions. Its length varies from 12.5 to 15 cm., and its weight from 60 to 100 gm.
 
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Pancreas.png)
 
 ## Decomposition Tool – Pancreas Substructures
 Going even deeper into the pancreas, we see the underlying structures called acini.  As the pancreas is an exocrine organ, it is exuding various chemicals out of its innards.  
@@ -486,11 +491,13 @@ BioMight’s
 ### Decomposition Tool –Pituitary
 BioMight’s 
 
-### Decomposition Tool –Pituitary Structures
-BioMight’s 
+### Decomposition Tool –Pituitary StructuresGall
 
 ### Decomposition Tool – Thyroid 
 BioMight’s 
+
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/Thyroid.png)
 
 ### Decomposition Tool – Thyroid Tissue
 BioMight’s 
@@ -609,9 +616,11 @@ The superior vena cava is one of the two main veins bringing de-oxygenated blood
 The inferior vena cava is one of the two main veins bringing de-oxygenated blood from the body to the heart. Veins from the legs and lower torso feed into the inferior vena cava, which empties into the right atrium of the heart.
 
 ### Aorta
-The aorta is the main trunk of a series of vessels which convey the oxygenated blood to the tissues of the body for their nutrition. It commences at the upper part of the left ventricle, where it is about 3 cm. in diameter, and after ascending for a short distance, arches backward and to the left side, over the root of the left lung; it then descends within the thorax on the left side of the vertebral column, passes into the abdominal cavity through the aortic hiatus in the diaphragm, and ends, considerably diminished in size (about 1.75 cm. in diameter), opposite the lower border of the fourth lumbar vertebra, by dividing into the right and left common iliac arteries. Hence it is described in several portions, viz., the ascending aorta, the arch of the aorta, and the descending aorta, which last is again divided into the thoracic and abdominal aortæ.
+The aorta is the main trunk of a series of vessels which convey the oxygenated blood to the tissues of the body for their nutrition. It commences at the upper part of the left ventricle, where it is about 3 cm. in diameter, and after ascending for a short distance, arches backward and to the left side, over the root of the left lung; it then descends within the thorax on the left side of the vertebral column, passes into the abdominal cavity through the aortic hiatus in the diaphragm, and ends, considerably diminished in size (about 1.75 cm. in diameter), opposite the lower border of the fourth lumbar vertebra, b
+y dividing into the right and left common iliac arteries. Hence it is described in several portions, viz., the ascending aorta, the arch of the aorta, and the descending aorta, which last is again divided into the thoracic and abdominal aortæ.
 
 
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/AortaArtery.png)
 ### Pulmonary Artery
 The pulmonary artery is the vessel transporting de-oxygenated blood from the right ventricle to the lungs. A common misconception is that all arteries carry oxygen-rich blood. It is more appropriate to classify arteries as vessels carrying blood away from the heart.
 
@@ -664,7 +673,7 @@ For our example, the user would select smooth muscle tissue and then drill down 
 ## Muscular System
 BioMight has knowledge of each muscle, muscle groups, their interactions, and their location in the human composition.  Shown below is a representation of the muscle groups with BioMight’s notion mode, toggled on.    
 
-![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MuscularSystem.png)
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MuscularSys.png)
 
 ## Decomposition Tool- Head
 BioMight can render each of the facial muscles…

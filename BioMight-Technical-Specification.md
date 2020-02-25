@@ -29,6 +29,10 @@ Users will be able to set the background colors and patterns, lighting, etc. the
 Appearing below is a simplified deployment diagram.  It portrays the basic system architecture minus firewalls, redundancy, etc.  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/DeployMod.png)
+ 
+The project snapshot, as it appears in Eclipse is displayed below.  We see that the project is comprised of a WebClient, Utilities project, and EJBs.  The utility contains classes that are shared between the Web and EJB components. The EJB hierarchy is expanded displaying a collection of Enterprise Beans which generate the biological models and persist the data currently, into an MySQL database.
+
+![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EclipseView.png)
 
 # BioMight 3D Modeling
 To build a precise model of the human body, we would have to replicate it atom by atom, process by process, and essentially we would end up with such an exact simulation that it would be a replica.  Fortunately, for BioMight to be successful, it will only need to generate displays that are aesthetically pleasing to the perceptibility of the human eye.  
@@ -121,7 +125,7 @@ Based on the method of accessing the cellular abstraction mode, BioMight will of
 BioMight provides a toolset that is similar to the functionality found in RasMol and Chime, the shareware applications that render atoms, proteins, and small molecules.  It will allow one to display as; wireframe, backbone, stick, spacefill, and ball & stick.  As RasMol also does with proteins, one can view as ribbons, strands, and cartoons. 
 
 ## Abstracting the Basic Elements
-BioMight can render each of the basic periodic elements that are part of the human conglomerate; Nitrogen, Oxygen, Carbon, Hydrogen, Iron, Magnesium, Calcium, Potassium, Phosphorous, Zinc.  BioMight does not provide a cross section, or decomposition tool for the Basic elements.  The application stops at the atom, leaving the world of quarks and antiprotons in the hands of the physicists.
+BioMight can render each of the basic periodic elements that are part of the human conglomerate; _Nitrogen, Oxygen, Carbon, Hydrogen, Iron, Magnesium, Calcium, Potassium, Phosphorous, Zinc_.  BioMight does not provide a cross section, or decomposition tool for the Basic elements.  The application stops at the atom, leaving the world of quarks and antiprotons in the hands of the physicists.
 
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/BasicElements.png)
@@ -259,7 +263,7 @@ Each image that appears in BioMight will have its height and width coordinates f
 
 # Systems Library
 
-The Systems Library offers one a view into the body’s major life support systems.  Each library offers a variety of pre-built templates that one can pick and choose from to build their animations.  Each of the images appearing the Systems Library top-level view can be activated from this page with the animate option.  If one were to select the respiratory system and click animate, the associated model would be loaded and an animation would spawn to life detailing a working model.  
+The Systems Library offers one a view into the body’s major life support systems.  Each library offers a variety of pre-built templates that one can pick and choose from to build their animations.  Each of the images appearing in the Systems Library top-level view can be activated from this page with the animate option.  If one were to select the respiratory system and click animate, the associated model would be loaded and an animation would spawn to life detailing a working model.  From left to right across the top bar, we see Elements, Molecules, DNA, Processes/Pathways, Viruses, Bateria, Cells, Organs, Systems, and at the top, the Human Body.  Clicking on the icon, directs one to the appropriate perspective.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MainViewNoComps.png)
 

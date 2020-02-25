@@ -264,7 +264,7 @@ The Systems Library offers one a view into the body’s major life support syste
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/MainViewNoComps.png)
 
 ## Technical Details:
-Each System is defined by a BioSystem object.  A BioSystem object is comprised of a collection of BioOrgan, BioGland, or BioStructure objects.  For example the Respiratory system would be comprised of the nose, trachea, lungs, etc.    If one were to release a pathogen into any part of the BMSystem, it would adversely effect the collection, not just the component for which it initially bound.
+Each System is defined by a BioSystem object.  A BioSystem object is comprised of a collection of BioOrgan, BioGland, or BioStructure objects.  For example the Respiratory system would be comprised of the nose, trachea, lungs, etc.    If one were to release a pathogen into any part of the BioMight System, it would adversely effect the collection, not just the component for which it initially bound.
 
 ## Digestive System
 BioMight’s Digestive System model contains elements such as the trachea, esophagus, stomach, gall bladder, and intestines.  BioMight will have the ability to render images of the system in its entirety with each organ or gland occupying their designated 3D position within the human form, as presented below, and will also allow one to zoom into the independent components.   

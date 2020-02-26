@@ -22,23 +22,29 @@ Below is a snapshot view of how the projects are organized in the Eclipse IDE;
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EclipseView.png)
 
+
+### Parent-Child Hierarchy 
 **BioMight** organizes its components into parent-child hierarchial relationship.  For instance, in the _Body_ view, the **Body** Java class sits at the top, with **Head, Neck, Chest,** and **Stomach** as child objects, as the **Head** Java class has child objects such as **Eyes, Ears, Nose, Eyebrow, Hair,** etc.
   
 In this hierarchy there are also pairs.  For instance, most humans have a pair of arms and legs, and a multitude of thoracic vertebrae.  When there is one instance of an object, that object does all the needed work, for example, retrieving and writing the data for the object to/from the database.  Where there is a pair, or a collection of objects, the collection class gets the data and then calls upon the Java object to be created using that data.     
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/classParenrChild.png)
 
-There are just over five-thousand Java client-based classes in the **BioMightWeb** library.  Fortunately, they all work the same.   Each has a set of methods; _constructors(), create(), generate(), getX3D()_ and an _execute()_ methods/functions.
+There are just over five-thousand Java client-based classes in the **BioMightWeb** library.  Fortunately, they all work the same.   Each has a set of methods; _constructors(), create(), generate(), getX3D()_ and an _execute()_ .
 
 All Java classes in the Web Client library contain a call to the _getComponents()_ method that is contained in the **BioMightBean** EJB.  This method gets the data from the database that it uses to construct itself, based on its peroperties, as well as data for its X3D representation. 
 
 All Web Client classes also have a _generate()_ method.   This calls upon the associated _generateXXXX()_ method that resides in one of the EJB Java objects (Server Code) that run in the EJB container such as the **BioMightVascularBean**, **BioMightSkeletalBean**, or the **BioMightMuscularBean**.   
 
 
-## BioMight WebClient
-In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
+## BioMight WebClient Content
+In the screen capture below, we see how the WebContent portion of the WebClient is organized.    
+The **images ** folder contains buttons, and icons that are used in the BioMight apps, and appear in the Web Browser as the user views a web page.  We see that Login.jsp page is highlighted.  This is the entry point into the application and where one's session object is established for the conversational exchange.  The BioMightPalette is where one assembles components into a 3D animation, while the BioMightView page is the central page for navigating through, and viewing, and manipulating the models.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/WebClient.png)
+
+## BioMight WebClient Code
+The WebClient contains an abundance of Java Objects (classes) which model the real life biological component.
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/WebClientJava.png)
 

@@ -50,16 +50,15 @@ The WebClient contains an abundance of Java Objects (classes) which model the re
 
 
 ## BioMight Utilities
-In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
+In the screen capture below, we see some examples of BioMight’s Utility classes. These are shared between the EJBClient and EJBServer portions of the Enterprise Application.  They are implemented as Serializable, as the data within them is transported across the network, and used to create the EJB on the other side.  
 
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/UtilityView.png)
 
 
 ## BioMight EJBs
-In the screen capture below, we see some examples of BioMight’s client Java classes.  Highlighted is a sampling of the arteries that reside in the arm, such as **BrachialArtery, DeepBrachailArtery,** and **AnteriorUlnarRecurrentArtery** .  
+In the screen capture below, we see some examples of BioMight’s EJBs (Enterprise Java Beans).  The **BioMightBean ** was the first EJB in the project to be created, so it contains a mix of organs and base code.  In a future release, the Organs should be moved into a **BioMightOrganBean**.  One can infer that muscles are generated in the **BioMightMuscularBean**, while arteries and veins are found in the **BioMightVascularBean**.  
   
 ![](https://github.com/SurferJim/BioMight/blob/master/docs/images/EJBCodeView.png)
-
 
 
 ## **Create Muscle Example**
